@@ -1,0 +1,18 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
+         Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: ../tvbins/sqlite3/sqlite3_O0.gtirb
+[INFO]   [!] Removed all PC-related statements
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 1147 functions (2105 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   tv-eval-marker: before-stmt-count=739225
+[INFO]   tv-eval-marker: before-guard-total-count=31894
+[INFO]   tv-eval-marker: before-guard-simple-count=340
+[INFO]   tv-eval-marker: before-guard-complex-unique-count=31554
+[INFO]   tv-eval-marker: before-guard-complex-VarsTooMany-count=2506
+[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=31554

@@ -1,0 +1,31 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
+         Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: ../tvbins/cntlm-noduk/cntlm-noduk.gtirb
+[INFO]   [!] Removed all PC-related statements
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 140 functions (204 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   tv-eval-marker: before-stmt-count=69353
+[INFO]   tv-eval-marker: before-guard-total-count=2622
+[INFO]   tv-eval-marker: before-guard-simple-count=1854
+[INFO]   tv-eval-marker: before-guard-complex-unique-count=768
+[INFO]   tv-eval-marker: before-guard-complex-VarsTooMany-count=142
+[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=768
+[INFO]   tv-eval-marker: after-guard-total-count=2778
+[INFO]   tv-eval-marker: after-guard-simple-count=2770
+[INFO]   tv-eval-marker: after-guard-complex-unique-count=8
+[INFO]   tv-eval-marker: after-guard-complex-OpsTooMany-count=2
+[INFO]   tv-eval-marker: after-guard-complex-VarsTooMany-count=6
+List((assume boolor(boolnot(eq(NF_322:bv1, VF_322:bv1)), eq(ZF_330:bv1, 0x1:bv1))None,List(VarsTooMany(Set(NF_322:bv1, VF_322:bv1, ZF_330:bv1)))), (assume booland(eq(NF_322:bv1, VF_322:bv1), boolnot(eq(ZF_330:bv1, 0x1:bv1)))None,List(VarsTooMany(Set(NF_322:bv1, VF_322:bv1, ZF_330:bv1)))), (assume booland(boolor(bvuge(R19_109:bv64, 0xfffffffffffffffe:bv64), bvult(R19_109:bv64, 0x1:bv64)), boolnot(eq(R19_109:bv64, 0xfffffffffffffffe:bv64)))None,List(OpsTooMany(List(&&, ||, uge, ult, !, ==)))), (assume booland(boolor(bvuge(R19_102:bv64, 0xfffffffffffffffe:bv64), bvult(R19_102:bv64, 0x1:bv64)), boolnot(eq(R19_102:bv64, 0xfffffffffffffffe:bv64)))None,List(OpsTooMany(List(&&, ||, uge, ult, !, ==)))), (assume boolor(boolnot(eq(NF_73:bv1, VF_73:bv1)), eq(ZF_81:bv1, 0x1:bv1))None,List(VarsTooMany(Set(NF_73:bv1, VF_73:bv1, ZF_81:bv1)))), (assume booland(eq(NF_73:bv1, VF_73:bv1), boolnot(eq(ZF_81:bv1, 0x1:bv1)))None,List(VarsTooMany(Set(NF_73:bv1, VF_73:bv1, ZF_81:bv1)))), (assume booland(eq(NF_90:bv1, VF_90:bv1), boolnot(eq(ZF_100:bv1, 0x1:bv1)))None,List(VarsTooMany(Set(NF_90:bv1, VF_90:bv1, ZF_100:bv1)))), (assume boolor(boolnot(eq(NF_93:bv1, VF_93:bv1)), eq(ZF_107:bv1, 0x1:bv1))None,List(VarsTooMany(Set(NF_93:bv1, VF_93:bv1, ZF_107:bv1)))))
+[INFO]   tv-eval-marker: after-stmt-count=52447
+[ERROR]   Broken header structure for csv metrics file [csv@SimplifyPipeline.scala:313]
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 1 functions (204 remaining)
+[INFO]   [!] Translating to Boogie
+[INFO]   [!] Typecheck Passed
+[INFO]   Writing output

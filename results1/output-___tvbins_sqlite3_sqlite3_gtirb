@@ -1,0 +1,51 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
+         Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: ../tvbins/sqlite3/sqlite3.gtirb
+[INFO]   [!] Removed all PC-related statements
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 1003 functions (1110 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   tv-eval-marker: before-stmt-count=679387
+[INFO]   tv-eval-marker: before-guard-total-count=48020
+[INFO]   tv-eval-marker: before-guard-simple-count=28000
+[INFO]   tv-eval-marker: before-guard-complex-unique-count=20020
+[INFO]   tv-eval-marker: before-guard-complex-VarsTooMany-count=3760
+[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=20020
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+	at scala.collection.immutable.BitmapIndexedMapNode.copyAndSetNode(HashMap.scala:971)
+	at scala.collection.immutable.BitmapIndexedMapNode.updated(HashMap.scala:769)
+	at scala.collection.immutable.BitmapIndexedMapNode.updated(HashMap.scala:619)
+	at scala.collection.immutable.BitmapIndexedMapNode.updated(HashMap.scala:767)
+	at scala.collection.immutable.HashMap.updated(HashMap.scala:152)
+	at scala.collection.immutable.HashMap.updated(HashMap.scala:39)
+	at scala.collection.immutable.MapOps.$plus(Map.scala:132)
+	at scala.collection.immutable.MapOps.$plus$(Map.scala:132)
+	at scala.collection.immutable.AbstractMap.$plus(Map.scala:659)
+	at analysis.solvers.IDESolver.analysis$solvers$IDESolver$Phase2$$_$restructure$$anonfun$1(IDESolver.scala:240)
+	at analysis.solvers.IDESolver$Phase2$$Lambda/0x00007fa3082a07f0.apply(Unknown Source)
+	at scala.collection.IterableOnceOps.foldLeft(IterableOnce.scala:727)
+	at scala.collection.IterableOnceOps.foldLeft$(IterableOnce.scala:721)
+	at scala.collection.AbstractIterable.foldLeft(Iterable.scala:935)
+	at analysis.solvers.IDESolver$Phase2.restructure(IDESolver.scala:238)
+	at analysis.solvers.IDESolver.analyze(IDESolver.scala:250)
+	at analysis.InterLiveVarsAnalysis$package$.interLiveVarsAnalysis$$anonfun$5(InterLiveVarsAnalysis.scala:190)
+	at analysis.InterLiveVarsAnalysis$package$$$Lambda/0x00007fa308285598.applyVoid(Unknown Source)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+	at scala.collection.immutable.List.foreach(List.scala:334)
+	at analysis.InterLiveVarsAnalysis$package$.interLiveVarsAnalysis(InterLiveVarsAnalysis.scala:189)
+	at ir.transforms.ProcedureParameters$package$.liftProcedureCallAbstraction(ProcedureParameters.scala:123)
+	at ir.transforms.validate.SimplifyPipeline$package$.$anonfun$10(SimplifyPipeline.scala:193)
+	at ir.transforms.validate.SimplifyPipeline$package$$$Lambda/0x00007fa308279720.apply(Unknown Source)
+	at ir.transforms.validate.TranslationValidator$.forTransform$$anonfun$1(TranslationValidate.scala:1423)
+	at ir.transforms.validate.TranslationValidator$$$Lambda/0x00007fa308279ae0.apply(Unknown Source)
+	at ir.transforms.validate.SimplifyPipeline$package$.parameters(SimplifyPipeline.scala:195)
+	at ir.transforms.validate.SimplifyPipeline$package$.validatedSimplifyPipeline(SimplifyPipeline.scala:271)
+	at util.RunUtils$.loadAndTranslate(RunUtils.scala:121)
+	at util.RunUtils$.run(RunUtils.scala:38)
+	at Main$.$anonfun$15(Main.scala:495)

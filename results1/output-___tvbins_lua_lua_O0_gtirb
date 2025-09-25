@@ -1,0 +1,66 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
+         Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: ../tvbins/lua/lua_O0.gtirb
+[INFO]   [!] Removed all PC-related statements
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 937 functions (309 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   tv-eval-marker: before-stmt-count=82801
+[INFO]   tv-eval-marker: before-guard-total-count=3282
+[INFO]   tv-eval-marker: before-guard-simple-count=28
+[INFO]   tv-eval-marker: before-guard-complex-unique-count=3254
+[INFO]   tv-eval-marker: before-guard-complex-VarsTooMany-count=332
+[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=3254
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[WARN]   Large join count on block luaV_execute_4167, no fix point? (-v for more info) [solve@AbsInt.scala:233]
+[INFO]   tv-eval-marker: after-guard-total-count=3282
+[INFO]   tv-eval-marker: after-guard-simple-count=3250
+[INFO]   tv-eval-marker: after-guard-complex-unique-count=32
+[INFO]   tv-eval-marker: after-guard-complex-OpsTooMany-count=32
+List((assume boolor(boolnot(eq(extract(2, 1, var1_4446552_bv4_32:bv4), 0x1:bv1)), eq(extract(3, 2, var1_4446552_bv4_32:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(2, 1, var1_4446552_bv4_32:bv4), 0x1:bv1), boolnot(eq(extract(3, 2, var1_4446552_bv4_32:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume booland(eq(extract(4, 3, var1_4447024_bv4_32:bv4), extract(1, 0, var1_4447024_bv4_32:bv4)), boolnot(eq(extract(3, 2, var1_4447024_bv4_32:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4447024_bv4_32:bv4), extract(1, 0, var1_4447024_bv4_32:bv4))), eq(extract(3, 2, var1_4447024_bv4_32:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4419464_bv4_8:bv4), extract(1, 0, var1_4419464_bv4_8:bv4))), eq(extract(3, 2, var1_4419464_bv4_8:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(4, 3, var1_4419464_bv4_8:bv4), extract(1, 0, var1_4419464_bv4_8:bv4)), boolnot(eq(extract(3, 2, var1_4419464_bv4_8:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4419440_bv4_8:bv4), extract(1, 0, var1_4419440_bv4_8:bv4))), eq(extract(3, 2, var1_4419440_bv4_8:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(4, 3, var1_4419440_bv4_8:bv4), extract(1, 0, var1_4419440_bv4_8:bv4)), boolnot(eq(extract(3, 2, var1_4419440_bv4_8:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(2, 1, var1_4412812_bv4_2:bv4), 0x1:bv1)), eq(extract(3, 2, var1_4412812_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(2, 1, var1_4412812_bv4_2:bv4), 0x1:bv1), boolnot(eq(extract(3, 2, var1_4412812_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(2, 1, var1_4412836_bv4_2:bv4), 0x1:bv1)), eq(extract(3, 2, var1_4412836_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(2, 1, var1_4412836_bv4_2:bv4), 0x1:bv1), boolnot(eq(extract(3, 2, var1_4412836_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4413240_bv4_2:bv4), extract(1, 0, var1_4413240_bv4_2:bv4))), eq(extract(3, 2, var1_4413240_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(4, 3, var1_4413240_bv4_2:bv4), extract(1, 0, var1_4413240_bv4_2:bv4)), boolnot(eq(extract(3, 2, var1_4413240_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(2, 1, var1_4415516_bv4_2:bv4), 0x1:bv1)), eq(extract(3, 2, var1_4415516_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(2, 1, var1_4415516_bv4_2:bv4), 0x1:bv1), boolnot(eq(extract(3, 2, var1_4415516_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume booland(eq(extract(4, 3, var1_4414816_bv4_2:bv4), extract(1, 0, var1_4414816_bv4_2:bv4)), boolnot(eq(extract(3, 2, var1_4414816_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4414816_bv4_2:bv4), extract(1, 0, var1_4414816_bv4_2:bv4))), eq(extract(3, 2, var1_4414816_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume boolor(boolnot(eq(extract(2, 1, var1_4415084_bv4_2:bv4), 0x1:bv1)), eq(extract(3, 2, var1_4415084_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(2, 1, var1_4415084_bv4_2:bv4), 0x1:bv1), boolnot(eq(extract(3, 2, var1_4415084_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(eq(zero_extend(64, var1_4419328_bv64_2:bv64), bvadd(zero_extend(64, bvadd(var1_4419328_bv64_2:bv64, 0x1:bv64)), 0xffffffffffffffff:bv128)), eq(var1_4419328_bv64_2:bv64, 0x0:bv64))None,List(OpsTooMany(List(||, ==, add, ==)))), (assume booland(boolnot(eq(zero_extend(64, var1_4419328_bv64_2:bv64), bvadd(zero_extend(64, bvadd(var1_4419328_bv64_2:bv64, 0x1:bv64)), 0xffffffffffffffff:bv128))), boolnot(eq(var1_4419328_bv64_2:bv64, 0x0:bv64)))None,List(OpsTooMany(List(&&, !, ==, add, !, ==)))), (assume boolor(eq(zero_extend(64, var1_4419144_bv64_2:bv64), bvadd(zero_extend(64, bvadd(var1_4419144_bv64_2:bv64, 0x1:bv64)), 0xffffffffffffffff:bv128)), eq(var1_4419144_bv64_2:bv64, 0x0:bv64))None,List(OpsTooMany(List(||, ==, add, ==)))), (assume booland(boolnot(eq(zero_extend(64, var1_4419144_bv64_2:bv64), bvadd(zero_extend(64, bvadd(var1_4419144_bv64_2:bv64, 0x1:bv64)), 0xffffffffffffffff:bv128))), boolnot(eq(var1_4419144_bv64_2:bv64, 0x0:bv64)))None,List(OpsTooMany(List(&&, !, ==, add, !, ==)))), (assume booland(eq(extract(4, 3, var1_4414676_bv4_2:bv4), extract(1, 0, var1_4414676_bv4_2:bv4)), boolnot(eq(extract(3, 2, var1_4414676_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4414676_bv4_2:bv4), extract(1, 0, var1_4414676_bv4_2:bv4))), eq(extract(3, 2, var1_4414676_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(4, 3, var1_4414664_bv4_2:bv4), extract(1, 0, var1_4414664_bv4_2:bv4)), boolnot(eq(extract(3, 2, var1_4414664_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4414664_bv4_2:bv4), extract(1, 0, var1_4414664_bv4_2:bv4))), eq(extract(3, 2, var1_4414664_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4412472_bv4_2:bv4), extract(1, 0, var1_4412472_bv4_2:bv4))), eq(extract(3, 2, var1_4412472_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(4, 3, var1_4412472_bv4_2:bv4), extract(1, 0, var1_4412472_bv4_2:bv4)), boolnot(eq(extract(3, 2, var1_4412472_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))), (assume boolor(boolnot(eq(extract(4, 3, var1_4411652_bv4_2:bv4), extract(1, 0, var1_4411652_bv4_2:bv4))), eq(extract(3, 2, var1_4411652_bv4_2:bv4), 0x1:bv1))None,List(OpsTooMany(List(||, !, ==, ==)))), (assume booland(eq(extract(4, 3, var1_4411652_bv4_2:bv4), extract(1, 0, var1_4411652_bv4_2:bv4)), boolnot(eq(extract(3, 2, var1_4411652_bv4_2:bv4), 0x1:bv1)))None,List(OpsTooMany(List(&&, ==, !, ==)))))
+[INFO]   tv-eval-marker: after-stmt-count=51161
+[ERROR]   Broken header structure for csv metrics file [csv@SimplifyPipeline.scala:313]
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 0 functions (310 remaining)
+[INFO]   [!] Translating to Boogie
+[INFO]   [!] Typecheck Passed
+[INFO]   Writing output

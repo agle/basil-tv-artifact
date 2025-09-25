@@ -1,0 +1,7 @@
+[submodule "basilbench"]
+	path = basilbench
+	url = git@github.com:agle/basilbench.git
+[submodule "BASIL"]
+	path = BASIL
+	url = git@github.com:UQ-PAC/BASIL.git
+	branch = tv-stats
