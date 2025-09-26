@@ -12,7 +12,8 @@ headers = ["fname", "before-stmt-count",
     "after-guard-complex-unique-count",
     "after-guard-complex-OpsTooMany-count",
     "after-guard-complex-VarsTooMany-count",
-    "after-stmt-count"]
+    "after-stmt-count",
+    "queries"]
 
 
 if (sys.argv[1] == "header"):
@@ -25,6 +26,7 @@ for i in headers:
     rs[i] = "0"
 
 rs["fname"] = sys.argv[1]
+rs["queries"] = sys.argv[2]
 
 
 for line in fileinput.input(encoding='utf-8', errors='ignore', files=('-')):
@@ -33,7 +35,6 @@ for line in fileinput.input(encoding='utf-8', errors='ignore', files=('-')):
         line = line.split(":")[1].strip()
         rc = line.split("=")
         rs[rc[0].strip()] = rc[1].strip()
-
 
 
 
