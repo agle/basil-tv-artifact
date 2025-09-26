@@ -2,7 +2,11 @@
 #!/bin/bash
 
 i=$1
-oname=$(echo "$i" | sed  -E 's/[\.-\/]/_/g')
-jar=BASIL/out/assembly.dest/out.jar:
+#oname=$2
+oname="out-$(echo "$i" | sed  -E 's/[\.-\/]//g')"
+pwd
+jar=BASIL/out/assembly.dest/out.jar
 
-java -jar $jar -i $i --lifter --trim-early --simplify-tv boop --simplify-tv-dryrun  2>&1 | tee "output-$oname"
+mkdir -p $oname
+
+java -jar $jar -i $i --pc assert --trim-early --simplify-tv $oname 2>&1 | tee $oname/output
