@@ -1,5 +1,5 @@
 [INFO]   Basil
-         Version: 0.1.2-alpha-1252-ga3ef17ed3
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
          Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
 [INFO]   [!] Loading Program
 [INFO]   [!] Using ELF data from GTIRB: basilbench/lua/lua.gts
@@ -4613,6 +4613,9 @@
 [INFO]   Write query out-basilbenchlualuagts/GuardCleanup-luaV_concat.part.0_4359364-split-4.smt2
 [INFO]   Generating TV for : GuardCleanup-luaV_concat.part.0_4359364-split-5
 [INFO]   Write query out-basilbenchlualuagts/GuardCleanup-luaV_concat.part.0_4359364-split-5.smt2
+[INFO]   Splitting luaV_concat_4363876 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-luaV_concat_4363876-split-1
+[INFO]   Write query out-basilbenchlualuagts/GuardCleanup-luaV_concat_4363876-split-1.smt2
 [INFO]   Splitting pushstr_4300456 into 1 elements
 [INFO]   Generating TV for : GuardCleanup-pushstr_4300456-split-1
 [INFO]   Write query out-basilbenchlualuagts/GuardCleanup-pushstr_4300456-split-1.smt2

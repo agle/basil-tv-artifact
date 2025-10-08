@@ -1,5 +1,5 @@
 [INFO]   Basil
-         Version: 0.1.2-alpha-1252-ga3ef17ed3
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
          Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
 [INFO]   [!] Loading Program
 [INFO]   [!] Using ELF data from GTIRB: basilbench/cntlm-noduk/cntlm-noduk_O0.gts
