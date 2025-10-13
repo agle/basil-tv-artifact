@@ -16,10 +16,8 @@ size=$(stat -c "%s" "$file")
 hard_timeout="60m"
 
 simp_start=$(date +%s.%N)
-simp_outcome=$(timeout $hard_timeout tv-sanity --timeout $timeout "$file")
+simp_outcome=$(timeout $hard_timeout tv-sanity --timeout $timeout "$file" | tail -n 1)
 simp_end=$(date +%s.%N)
 simp_runtime=$(echo "$simp_end - $simp_start" | bc)
-
-echo "$simp_outcome"
 
 flock  -w 1 -x "lockfile" echo "$file,$size,$simp_outcome,$simp_runtime" | tee -a $ofile
