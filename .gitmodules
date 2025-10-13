@@ -5,3 +5,6 @@
 	path = BASIL
 	url = git@github.com:UQ-PAC/BASIL.git
 	branch = tv-stats
+[submodule "coreutils"]
+	path = coreutils
+	url = https://github.com/coreutils/coreutils.git
