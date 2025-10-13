@@ -586,8 +586,7 @@
 ./out-basilbenchgzipgzipgts/DSA-exchange_4202384-split-3.smt2,453975,unsat,38.101954307
 ./out-basilbenchgzipgzipgts/DSA-exchange_4202384-split-4.smt2,205613,unsat,.144954959
 ./out-basilbenchgzipgzipgts/DSA-treat_file.part.0_4238380-split-3.smt2,3526210,unsat,945.589880780
-./out-basilbenchgzipgzipgts/Parameters-_getopt_internal_4207208-split-1.smt2,3337625,CVC5 Error: 
-unknown,2313.287570891
+./out-basilbenchgzipgzipgts/Parameters-_getopt_internal_4207208-split-1.smt2,3337625,unknown,2313.287570891
 ./out-basilbenchgzipgzipgts/DSA-_getopt_internal_4207208-split-2.smt2,4488902,unsat,55.140084016
 ./out-basilbenchgzipgzipgts/DSA-_getopt_internal_4207208-split-4.smt2,3449578,unsat,16.442107993
 ./out-basilbenchgzipgzipgts/DSA-_getopt_internal_4207208-split-3.smt2,3634318,unsat,22.572274642
@@ -634,12 +633,8 @@ unknown,2313.287570891
 ./out-basilbenchgzipgzipgts/AssumeCallPreserved-_getopt_internal_4207208-split-1.smt2,3374687,unsat,2249.655334536
 ./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-5.smt2,140146,unsat,.082118957
 ./out-basilbenchgzipgzipgts/simplifyCFG-_getopt_internal_4207208-split-1.smt2,3345287,unsat,2536.730465527
-./out-basilbenchgzipgzipgts/DSA-_getopt_internal_4207208-split-1.smt2,5657703,CVC5 Error: 
-unknown,1857.820056327
-./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-3.smt2,786549,CVC5 Error: 
-CVC5 Error: 
-CVC5 Error: 
-unknown,1803.893955114
+./out-basilbenchgzipgzipgts/DSA-_getopt_internal_4207208-split-1.smt2,5657703,unknown,1857.820056327
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-3.smt2,786549,unknown,1803.893955114
 ./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-9.smt2,246530,unsat,.372365686
 ./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-10.smt2,316786,unsat,.384929907
 ./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-11.smt2,387348,unsat,3.307026407
@@ -651,18 +646,12 @@ unknown,1803.893955114
 ./out-basilbenchgzipgzipgts/CopyProp-send_tree_4216864-split-2.smt2,562839,unsat,3.552331918
 ./out-basilbenchgzipgzipgts/CopyProp-send_tree_4216864-split-3.smt2,468822,unsat,3.091404621
 ./out-basilbenchgzipgzipgts/CopyProp-send_tree_4216864-split-4.smt2,453238,unsat,2.316735679
-./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-4.smt2,778803,CVC5 Error: 
-CVC5 Error: 
-CVC5 Error: 
-unknown,1806.807555219
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-4.smt2,778803,unknown,1806.807555219
 ./out-basilbenchgzipgzipgts/CopyProp-init_block_4202596-split-1.smt2,128508,unsat,.051432962
 ./out-basilbenchgzipgzipgts/CopyProp-init_block_4202596-split-2.smt2,57100,unsat,.053123433
 ./out-basilbenchgzipgzipgts/CopyProp-init_block_4202596-split-3.smt2,88863,unsat,.061892792
 ./out-basilbenchgzipgzipgts/CopyProp-init_block_4202596-split-4.smt2,120066,unsat,.069452094
-./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-6.smt2,595253,CVC5 Error: 
-CVC5 Error: 
-CVC5 Error: 
-unknown,1802.427126537
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-6.smt2,595253,unknown,1802.427126537
 ./out-basilbenchgzipgzipgts/CopyProp-scan_tree_4204288-split-2.smt2,245627,unsat,.386539750
 ./out-basilbenchgzipgzipgts/CopyProp-scan_tree_4204288-split-1.smt2,788393,unsat,9.767756914
 ./out-basilbenchgzipgzipgts/CopyProp-scan_tree_4204288-split-3.smt2,671923,unsat,5.318544214
@@ -747,16 +736,10 @@ unknown,1802.427126537
 ./out-basilbenchgzipgzipgts/CopyProp-license_4205228-split-2.smt2,100132,unsat,.064659270
 ./out-basilbenchgzipgzipgts/CopyProp-treat_file.part.0_4238380-split-4.smt2,1357288,unsat,13.341787332
 ./out-basilbenchgzipgzipgts/CopyProp-exchange_4202384-split-2.smt2,189017,unsat,4.244589497
-./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-7.smt2,631595,CVC5 Error: 
-CVC5 Error: 
-CVC5 Error: 
-unknown,1805.084764593
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-7.smt2,631595,unknown,1805.084764593
 ./out-basilbenchgzipgzipgts/CopyProp-exchange_4202384-split-4.smt2,182001,unsat,2.056720541
 ./out-basilbenchgzipgzipgts/CopyProp-exchange_4202384-split-3.smt2,381512,unsat,511.287853099
-./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-8.smt2,1296282,CVC5 Error: 
-CVC5 Error: 
-CVC5 Error: 
-unknown,1834.581643581
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-8.smt2,1296282,unknown,1834.581643581
 ./out-basilbenchgzipgzipgts/CopyProp-_getopt_internal_4207208-split-2.smt2,4067342,unsat,191.908947475
 ./out-basilbenchgzipgzipgts/CopyProp-treat_file.part.0_4238380-split-3.smt2,3290248,unsat,1025.439848240
 ./out-basilbenchgzipgzipgts/CopyProp-treat_file.part.0_4238380-split-2.smt2,3282703,unsat,1032.171262651
@@ -904,8 +887,7 @@ unknown,1834.581643581
 ./out-basilbenchgzipgzipgts/GuardCleanup-usage_4205192-split-1.smt2,27510,unsat,.035399448
 ./out-basilbenchgzipgzipgts/GuardCleanup-license_4205228-split-1.smt2,102189,unsat,.068570789
 ./out-basilbenchgzipgzipgts/GuardCleanup-license_4205228-split-2.smt2,77147,unsat,.048745098
-./out-basilbenchgzipgzipgts/CopyProp-exchange_4202384-split-1.smt2,495108,CVC5 Error: 
-unknown,1733.998917135
+./out-basilbenchgzipgzipgts/CopyProp-exchange_4202384-split-1.smt2,495108,unknown,1733.998917135
 ./out-basilbenchgzipgzipgts/GuardCleanup-exchange_4202384-split-2.smt2,108750,unsat,.107394031
 ./out-basilbenchgzipgzipgts/GuardCleanup-exchange_4202384-split-3.smt2,200975,unsat,27.069614384
 ./out-basilbenchgzipgzipgts/GuardCleanup-exchange_4202384-split-4.smt2,104885,unsat,.106069630
