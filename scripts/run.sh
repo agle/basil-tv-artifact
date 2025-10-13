@@ -9,4 +9,4 @@ jar=BASIL/out/assembly.dest/out.jar
 
 mkdir -p $oname
 
-java -jar $jar -i $i --pc assert --trim-early --simplify-tv $oname 2>&1 | tee $oname/output
+java -jar $jar -i $i --lifter --pc keep --trim-early --simplify-tv $oname 2>&1 | tee $oname/output
