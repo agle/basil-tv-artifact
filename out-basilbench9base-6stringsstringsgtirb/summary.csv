@@ -1,0 +1,2 @@
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+out-basilbench9base-6stringsstringsgtirb/,8274,7826,5,506,99,461,461,0,0,0.440074005283,3.43658659223,0.157629375,17.3607200737,0.023623131,10.127908855,
