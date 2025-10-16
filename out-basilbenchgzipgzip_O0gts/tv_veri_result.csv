@@ -1006,8 +1006,8 @@
 ./out-basilbenchgzipgzip_O0gts/GuardCleanup-help_4215916-split-2.smt2,55187,unsat,.063257337
 ./out-basilbenchgzipgzip_O0gts/GuardCleanup-reset_times_4232140-split-1.smt2,122627,unsat,.197028890
 ./out-basilbenchgzipgzip_O0gts/GuardCleanup-copy_stat_4232392-split-1.smt2,268811,unsat,.904809062
-./out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_dir_4233004-split-1.smt2,344266,sat,.882746454
-./out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_dir_4233004-split-2.smt2,315285,sat,.928403665
+./out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_dir_4233004-split-1.smt2,379572,unsat,.241477477
+./out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_dir_4233004-split-2.smt2,349465,unsat,.213877895
 ./out-basilbenchgzipgzip_O0gts/GuardCleanup-strlwr_4264928-split-1.smt2,107360,unsat,.116321891
 ./out-basilbenchgzipgzip_O0gts/GuardCleanup-strlwr_4264928-split-2.smt2,101721,unsat,.122151383
 ./out-basilbenchgzipgzip_O0gts/GuardCleanup-get_suffix_4222892-split-1.smt2,243872,unsat,.687823639

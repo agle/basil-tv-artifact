@@ -4,7 +4,7 @@
 file="$1"
 ofile="$2"
 
-timeout=300000
+timeout=30000000
 size=$(stat -c "%s" "$file")
 #start=$(date +%s.%N)
 #outcome=$(cvc5 --tlimit $timeout "$file" 2>/dev/null)

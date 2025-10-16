@@ -1,6 +1,6 @@
 [INFO]   Basil
-         Version: 0.1.2-alpha-1266-g19f9e195e
-         Commit:  19f9e195e57d857079fc1548184d05a3ba80f81c
+         Version: 0.1.2-alpha-1267-g4173480d1
+         Commit:  4173480d16e3ea23f5a9abd2a05eea005bf10386
 [INFO]   [!] Loading Program
 [INFO]   [!] Using ELF data from GTIRB: basilbench/bzip2/bzip2.gts
 [INFO]   [!] Removing PC-tracking assertion statements, keeping PC assignments

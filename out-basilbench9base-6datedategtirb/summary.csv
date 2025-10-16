@@ -1,2 +1,2 @@
-case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),
-out-basilbench9base-6datedategtirb/,10170,8436,17,580,99,449,445,0,4,2.00962756438,16.1128267968,0.161886965,138.626099934,0.0261004162,21.0694722178,
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),T.O. proc/procs,
+out-basilbench9base-6datedategtirb,13935,9556,31,580,98,450,447,2,1,1.05027396988,8.40219175902,0.081608732,169.692098456,0.0265110533,1.48766342485,3/52,
