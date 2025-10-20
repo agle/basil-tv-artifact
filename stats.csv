@@ -1,0 +1,11 @@
+fname, before-stmt-count, before-guard-total-count, before-guard-simple-count, before-guard-complex-unique-count, before-guard-complex-VarsTooMany-count, before-guard-complex-HasFlagRegisters-count, after-guard-total-count, after-guard-simple-count, after-guard-complex-unique-count, after-guard-complex-OpsTooMany-count, after-guard-complex-VarsTooMany-count, after-stmt-count, queries
+out-basilbenchbzip2bzip2gts, 47201, 3094, 1036, 2058, 860, 2050, 0, 0, 0, 0, 0, 0, 1616
+out-basilbenchbzip2bzip2_O0gts, 73964, 2580, 2, 2578, 552, 2578, 0, 0, 0, 0, 0, 0, 1380
+out-basilbenchcntlm-nodukcntlm-nodukgts, 56505, 2522, 1754, 768, 142, 768, 2530, 2452, 78, 41, 22, 53811, 1392
+out-basilbenchcntlm-nodukcntlm-noduk_O0gts, 75473, 2414, 0, 2414, 148, 2414, 0, 0, 0, 0, 0, 0, 952
+out-basilbenchgzipgzipgts, 24892, 1632, 772, 860, 78, 860, 1652, 1624, 28, 22, 10, 26927, 918
+out-basilbenchgzipgzip_O0gts, 36284, 1436, 0, 1436, 140, 1436, 1436, 1436, 0, 0, 0, 25066, 1044
+out-basilbenchlualuagts, 44893, 3474, 1142, 2332, 248, 2332, 3498, 3432, 66, 53, 6, 69592, 1997
+out-basilbenchlualua_O0gts, 75347, 3282, 28, 3254, 332, 3254, 3282, 3249, 33, 33, 0, 53948, 2484
+out-basilbenchoggencoggencgts, 65232, 4286, 1688, 2598, 1068, 2598, 4310, 4085, 225, 200, 28, 52174, 3018
+out-basilbenchoggencoggenc_O0gts, 103522, 2836, 68, 2768, 584, 2768, 2836, 2650, 186, 186, 0, 57670, 3282

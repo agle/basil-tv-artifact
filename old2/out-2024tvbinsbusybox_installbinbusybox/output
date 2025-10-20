@@ -1,0 +1,5 @@
+Exception in thread "main" java.lang.Exception: input file name ../../2024/tvbins/busybox/_install/bin/busybox must be an .adt, .gts or .gtirb file
+	at util.ILLoadingConfig.frontendMode$lzyINIT1(BASILConfig.scala:53)
+	at util.ILLoadingConfig.frontendMode(BASILConfig.scala:44)
+	at Main$.main(Main.scala:398)
+	at Main.main(Main.scala)

@@ -1,0 +1,2 @@
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,mean,median,stddev,5th%,95th%,
+out-basilbenchcntlm-nodukcntlm-nodukgts/,56505,53811,4,2530,96,1391,1376,6,9,75.2988856906,0.285696931,261.684726699,0.0347810105,526.584864146,

@@ -1,0 +1,968 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1267-g4173480d1-dirty
+         Commit:  4173480d16e3ea23f5a9abd2a05eea005bf10386
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: basilbench/9base-6/tail/tail.gtirb
+[ERROR]   Lift failure d53b4420 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:131)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:121)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:121)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:56)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:95)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:951)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:958)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:958)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:162)
+            ir.IRLoading$.load(IRLoading.scala:95)
+            util.RunUtils$.$anonfun$1(RunUtils.scala:56)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:56)
+            util.RunUtils$.run(RunUtils.scala:38)
+            Main$.$anonfun$15(Main.scala:495)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+            Main$.main(Main.scala:496)
+            Main.main(Main.scala) [ins@OfflineLifter.scala:141]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:131)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:121)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:121)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:56)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:95)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:951)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:958)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:958)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:162)
+            ir.IRLoading$.load(IRLoading.scala:95)
+            util.RunUtils$.$anonfun$1(RunUtils.scala:56)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:56)
+            util.RunUtils$.run(RunUtils.scala:38)
+            Main$.$anonfun$15(Main.scala:495)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+            Main$.main(Main.scala:496)
+            Main.main(Main.scala) [ins@OfflineLifter.scala:141]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:131)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:121)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:121)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:56)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:95)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:951)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:958)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:162)
+            ir.IRLoading$.load(IRLoading.scala:95)
+            util.RunUtils$.$anonfun$1(RunUtils.scala:56)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:56)
+            util.RunUtils$.run(RunUtils.scala:38)
+            Main$.$anonfun$15(Main.scala:495)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+            Main$.main(Main.scala:496)
+            Main.main(Main.scala) [ins@OfflineLifter.scala:141]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:131)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:121)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:121)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:56)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:95)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:951)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:958)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:162)
+            ir.IRLoading$.load(IRLoading.scala:95)
+            util.RunUtils$.$anonfun$1(RunUtils.scala:56)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:56)
+            util.RunUtils$.run(RunUtils.scala:38)
+            Main$.$anonfun$15(Main.scala:495)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+            Main$.main(Main.scala:496)
+            Main.main(Main.scala) [ins@OfflineLifter.scala:141]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:131)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:121)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:121)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:56)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:95)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:951)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:958)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:162)
+            ir.IRLoading$.load(IRLoading.scala:95)
+            util.RunUtils$.$anonfun$1(RunUtils.scala:56)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:56)
+            util.RunUtils$.run(RunUtils.scala:38)
+            Main$.$anonfun$15(Main.scala:495)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+            Main$.main(Main.scala:496)
+            Main.main(Main.scala) [ins@OfflineLifter.scala:141]
+[ERROR]   Lift failure d53b4404 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:131)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:121)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:121)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:56)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:95)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:951)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:162)
+            ir.IRLoading$.load(IRLoading.scala:95)
+            util.RunUtils$.$anonfun$1(RunUtils.scala:56)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:56)
+            util.RunUtils$.run(RunUtils.scala:38)
+            Main$.$anonfun$15(Main.scala:495)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+            Main$.main(Main.scala:496)
+            Main.main(Main.scala) [ins@OfflineLifter.scala:141]
+[INFO]   [!] Removed all PC-related statements
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 113 functions (90 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   tv-eval-marker: before-stmt-count=12636
+[INFO]   tv-eval-marker: before-guard-total-count=774
+[INFO]   tv-eval-marker: before-guard-simple-count=294
+[INFO]   tv-eval-marker: before-guard-complex-unique-count=480
+[INFO]   tv-eval-marker: before-guard-complex-VarsTooMany-count=116
+[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=480
+[INFO]   Splitting .L_4011a0_4198816 into 1 elements
+[INFO]   Generating TV for : Parameters-.L_4011a0_4198816-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-.L_4011a0_4198816-split-1.smt2
+[INFO]   Splitting p9atol_4206576 into 1 elements
+[INFO]   Generating TV for : Parameters-p9atol_4206576-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9atol_4206576-split-1.smt2
+[INFO]   Splitting fmtlocaleinit_4217984 into 1 elements
+[INFO]   Generating TV for : Parameters-fmtlocaleinit_4217984-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-fmtlocaleinit_4217984-split-1.smt2
+[INFO]   Splitting fmtfdinit_4217796 into 1 elements
+[INFO]   Generating TV for : Parameters-fmtfdinit_4217796-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-fmtfdinit_4217796-split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4217888 into 1 elements
+[INFO]   Generating TV for : Parameters-__fmtFdFlush_4217888-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtFdFlush_4217888-split-1.smt2
+[INFO]   Splitting __flagfmt_4216544 into 1 elements
+[INFO]   Generating TV for : Parameters-__flagfmt_4216544-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__flagfmt_4216544-split-1.smt2
+[INFO]   Splitting getcallerpc_4220496 into 1 elements
+[INFO]   Generating TV for : Parameters-getcallerpc_4220496-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-getcallerpc_4220496-split-1.smt2
+[INFO]   Splitting lock_4208464 into 1 elements
+[INFO]   Generating TV for : Parameters-lock_4208464-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-lock_4208464-split-1.smt2
+[INFO]   Splitting __fmtlock_4218160 into 1 elements
+[INFO]   Generating TV for : Parameters-__fmtlock_4218160-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtlock_4218160-split-1.smt2
+[INFO]   Splitting __rfmtpad_4211456 into 2 elements
+[INFO]   Generating TV for : Parameters-__rfmtpad_4211456-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__rfmtpad_4211456-split-1.smt2
+[INFO]   Generating TV for : Parameters-__rfmtpad_4211456-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__rfmtpad_4211456-split-2.smt2
+[INFO]   Splitting __fmtpad_4211188 into 2 elements
+[INFO]   Generating TV for : Parameters-__fmtpad_4211188-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtpad_4211188-split-1.smt2
+[INFO]   Generating TV for : Parameters-__fmtpad_4211188-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtpad_4211188-split-2.smt2
+[INFO]   Splitting chartorune_4218576 into 1 elements
+[INFO]   Generating TV for : Parameters-chartorune_4218576-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-chartorune_4218576-split-1.smt2
+[INFO]   Splitting __fmtflush_4210464 into 1 elements
+[INFO]   Generating TV for : Parameters-__fmtflush_4210464-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtflush_4210464-split-1.smt2
+[INFO]   Splitting runetochar_4218752 into 1 elements
+[INFO]   Generating TV for : Parameters-runetochar_4218752-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-runetochar_4218752-split-1.smt2
+[INFO]   Splitting fullrune_4218976 into 1 elements
+[INFO]   Generating TV for : Parameters-fullrune_4218976-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-fullrune_4218976-split-1.smt2
+[INFO]   Splitting __fmtcpy_4211728 into 3 elements
+[INFO]   Generating TV for : Parameters-__fmtcpy_4211728-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtcpy_4211728-split-1.smt2
+[INFO]   Generating TV for : Parameters-__fmtcpy_4211728-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtcpy_4211728-split-2.smt2
+[INFO]   Generating TV for : Parameters-__fmtcpy_4211728-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtcpy_4211728-split-3.smt2
+[INFO]   Splitting __badfmt_4216832 into 1 elements
+[INFO]   Generating TV for : Parameters-__badfmt_4216832-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__badfmt_4216832-split-1.smt2
+[INFO]   Splitting __fmtinstall_4216896 into 2 elements
+[INFO]   Generating TV for : Parameters-__fmtinstall_4216896-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtinstall_4216896-split-1.smt2
+[INFO]   Generating TV for : Parameters-__fmtinstall_4216896-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtinstall_4216896-split-2.smt2
+[INFO]   Splitting unlock_4208676 into 1 elements
+[INFO]   Generating TV for : Parameters-unlock_4208676-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-unlock_4208676-split-1.smt2
+[INFO]   Splitting __fmtunlock_4218176 into 1 elements
+[INFO]   Generating TV for : Parameters-__fmtunlock_4218176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtunlock_4218176-split-1.smt2
+[INFO]   Splitting __fmtdispatch_4217120 into 8 elements
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-1.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-2.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-3.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-4.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-5.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-6
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-6.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-7
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-7.smt2
+[INFO]   Generating TV for : Parameters-__fmtdispatch_4217120-split-8
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-__fmtdispatch_4217120-split-8.smt2
+[INFO]   Splitting dofmt_4210608 into 5 elements
+[INFO]   Generating TV for : Parameters-dofmt_4210608-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-dofmt_4210608-split-1.smt2
+[INFO]   Generating TV for : Parameters-dofmt_4210608-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-dofmt_4210608-split-2.smt2
+[INFO]   Generating TV for : Parameters-dofmt_4210608-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-dofmt_4210608-split-3.smt2
+[INFO]   Generating TV for : Parameters-dofmt_4210608-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-dofmt_4210608-split-4.smt2
+[INFO]   Generating TV for : Parameters-dofmt_4210608-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-dofmt_4210608-split-5.smt2
+[INFO]   Splitting vfprint_4204736 into 1 elements
+[INFO]   Generating TV for : Parameters-vfprint_4204736-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-vfprint_4204736-split-1.smt2
+[INFO]   Splitting fprint_4204624 into 1 elements
+[INFO]   Generating TV for : Parameters-fprint_4204624-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-fprint_4204624-split-1.smt2
+[INFO]   Splitting exits_4206448 into 2 elements
+[INFO]   Generating TV for : Parameters-exits_4206448-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-exits_4206448-split-1.smt2
+[INFO]   Generating TV for : Parameters-exits_4206448-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-exits_4206448-split-2.smt2
+[INFO]   Splitting strecpy_4210224 into 1 elements
+[INFO]   Generating TV for : Parameters-strecpy_4210224-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-strecpy_4210224-split-1.smt2
+[INFO]   Splitting rerrstr_4207120 into 1 elements
+[INFO]   Generating TV for : Parameters-rerrstr_4207120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-rerrstr_4207120-split-1.smt2
+[INFO]   Splitting errstr_4207348 into 1 elements
+[INFO]   Generating TV for : Parameters-errstr_4207348-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-errstr_4207348-split-1.smt2
+[INFO]   Splitting getnumber_4203232 into 1 elements
+[INFO]   Generating TV for : Parameters-getnumber_4203232-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-getnumber_4203232-split-1.smt2
+[INFO]   Splitting p9write_4210320 into 2 elements
+[INFO]   Generating TV for : Parameters-p9write_4210320-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9write_4210320-split-1.smt2
+[INFO]   Generating TV for : Parameters-p9write_4210320-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9write_4210320-split-2.smt2
+[INFO]   Splitting Bwrite_4205872 into 4 elements
+[INFO]   Generating TV for : Parameters-Bwrite_4205872-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Bwrite_4205872-split-1.smt2
+[INFO]   Generating TV for : Parameters-Bwrite_4205872-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Bwrite_4205872-split-2.smt2
+[INFO]   Generating TV for : Parameters-Bwrite_4205872-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Bwrite_4205872-split-3.smt2
+[INFO]   Generating TV for : Parameters-Bwrite_4205872-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Bwrite_4205872-split-4.smt2
+[INFO]   Splitting p9realloc_4207984 into 1 elements
+[INFO]   Generating TV for : Parameters-p9realloc_4207984-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9realloc_4207984-split-1.smt2
+[INFO]   Splitting keep_4200820 into 5 elements
+[INFO]   Generating TV for : Parameters-keep_4200820-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-keep_4200820-split-1.smt2
+[INFO]   Generating TV for : Parameters-keep_4200820-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-keep_4200820-split-2.smt2
+[INFO]   Generating TV for : Parameters-keep_4200820-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-keep_4200820-split-3.smt2
+[INFO]   Generating TV for : Parameters-keep_4200820-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-keep_4200820-split-4.smt2
+[INFO]   Generating TV for : Parameters-keep_4200820-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-keep_4200820-split-5.smt2
+[INFO]   Splitting p9sleep_4209920 into 1 elements
+[INFO]   Generating TV for : Parameters-p9sleep_4209920-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9sleep_4209920-split-1.smt2
+[INFO]   Splitting .L_4010e0_4198624 into 1 elements
+[INFO]   Generating TV for : Parameters-.L_4010e0_4198624-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-.L_4010e0_4198624-split-1.smt2
+[INFO]   Splitting p9seek_4209904 into 1 elements
+[INFO]   Generating TV for : Parameters-p9seek_4209904-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9seek_4209904-split-1.smt2
+[INFO]   Splitting tseek_4202868 into 1 elements
+[INFO]   Generating TV for : Parameters-tseek_4202868-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-tseek_4202868-split-1.smt2
+[INFO]   Splitting suffix_4199632 into 2 elements
+[INFO]   Generating TV for : Parameters-suffix_4199632-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-suffix_4199632-split-1.smt2
+[INFO]   Generating TV for : Parameters-suffix_4199632-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-suffix_4199632-split-2.smt2
+[INFO]   Splitting vsnprint_4218432 into 1 elements
+[INFO]   Generating TV for : Parameters-vsnprint_4218432-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-vsnprint_4218432-split-1.smt2
+[INFO]   Splitting snprint_4218192 into 1 elements
+[INFO]   Generating TV for : Parameters-snprint_4218192-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-snprint_4218192-split-1.smt2
+[INFO]   Splitting _p9dir_4219280 into 1 elements
+[INFO]   Generating TV for : Parameters-_p9dir_4219280-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-_p9dir_4219280-split-1.smt2
+[INFO]   Splitting p9malloc_4207744 into 1 elements
+[INFO]   Generating TV for : Parameters-p9malloc_4207744-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9malloc_4207744-split-1.smt2
+[INFO]   Splitting mallocz_4208080 into 1 elements
+[INFO]   Generating TV for : Parameters-mallocz_4208080-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-mallocz_4208080-split-1.smt2
+[INFO]   Splitting dirfstat_4206944 into 1 elements
+[INFO]   Generating TV for : Parameters-dirfstat_4206944-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-dirfstat_4206944-split-1.smt2
+[INFO]   Splitting p9free_4207824 into 1 elements
+[INFO]   Generating TV for : Parameters-p9free_4207824-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9free_4207824-split-1.smt2
+[INFO]   Splitting tailtrunc_4199440 into 1 elements
+[INFO]   Generating TV for : Parameters-tailtrunc_4199440-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-tailtrunc_4199440-split-1.smt2
+[INFO]   Splitting Bflush_4204848 into 1 elements
+[INFO]   Generating TV for : Parameters-Bflush_4204848-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Bflush_4204848-split-1.smt2
+[INFO]   Splitting copy_4199952 into 2 elements
+[INFO]   Generating TV for : Parameters-copy_4199952-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-copy_4199952-split-1.smt2
+[INFO]   Generating TV for : Parameters-copy_4199952-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-copy_4199952-split-2.smt2
+[INFO]   Splitting skip_4200208 into 4 elements
+[INFO]   Generating TV for : Parameters-skip_4200208-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-skip_4200208-split-1.smt2
+[INFO]   Generating TV for : Parameters-skip_4200208-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-skip_4200208-split-2.smt2
+[INFO]   Generating TV for : Parameters-skip_4200208-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-skip_4200208-split-3.smt2
+[INFO]   Generating TV for : Parameters-skip_4200208-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-skip_4200208-split-4.smt2
+[INFO]   Splitting vseprint_4218304 into 1 elements
+[INFO]   Generating TV for : Parameters-vseprint_4218304-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-vseprint_4218304-split-1.smt2
+[INFO]   Splitting werrstr_4207588 into 1 elements
+[INFO]   Generating TV for : Parameters-werrstr_4207588-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-werrstr_4207588-split-1.smt2
+[INFO]   Splitting p9open_4208176 into 1 elements
+[INFO]   Generating TV for : Parameters-p9open_4208176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9open_4208176-split-1.smt2
+[INFO]   Splitting p9atexit_4206176 into 2 elements
+[INFO]   Generating TV for : Parameters-p9atexit_4206176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9atexit_4206176-split-1.smt2
+[INFO]   Generating TV for : Parameters-p9atexit_4206176-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9atexit_4206176-split-2.smt2
+[INFO]   Splitting Binits_4205120 into 3 elements
+[INFO]   Generating TV for : Parameters-Binits_4205120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Binits_4205120-split-1.smt2
+[INFO]   Generating TV for : Parameters-Binits_4205120-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Binits_4205120-split-2.smt2
+[INFO]   Generating TV for : Parameters-Binits_4205120-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Binits_4205120-split-3.smt2
+[INFO]   Splitting Binit_4205408 into 1 elements
+[INFO]   Generating TV for : Parameters-Binit_4205408-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-Binit_4205408-split-1.smt2
+[INFO]   Splitting reverse_4201696 into 3 elements
+[INFO]   Generating TV for : Parameters-reverse_4201696-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-reverse_4201696-split-1.smt2
+[INFO]   Generating TV for : Parameters-reverse_4201696-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-reverse_4201696-split-2.smt2
+[INFO]   Generating TV for : Parameters-reverse_4201696-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-reverse_4201696-split-3.smt2
+[INFO]   Splitting p9main_4203552 into 3 elements
+[INFO]   Generating TV for : Parameters-p9main_4203552-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9main_4203552-split-1.smt2
+[INFO]   Generating TV for : Parameters-p9main_4203552-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9main_4203552-split-2.smt2
+[INFO]   Generating TV for : Parameters-p9main_4203552-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-p9main_4203552-split-3.smt2
+[INFO]   Splitting main_4199104 into 1 elements
+[INFO]   Generating TV for : Parameters-main_4199104-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/Parameters-main_4199104-split-1.smt2
+[INFO]   Splitting .L_4011a0_4198816 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-.L_4011a0_4198816-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-.L_4011a0_4198816-split-1.smt2
+[INFO]   Splitting p9atol_4206576 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9atol_4206576-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9atol_4206576-split-1.smt2
+[INFO]   Splitting fmtlocaleinit_4217984 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fmtlocaleinit_4217984-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-fmtlocaleinit_4217984-split-1.smt2
+[INFO]   Splitting fmtfdinit_4217796 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fmtfdinit_4217796-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-fmtfdinit_4217796-split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4217888 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtFdFlush_4217888-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtFdFlush_4217888-split-1.smt2
+[INFO]   Splitting __flagfmt_4216544 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__flagfmt_4216544-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__flagfmt_4216544-split-1.smt2
+[INFO]   Splitting getcallerpc_4220496 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-getcallerpc_4220496-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-getcallerpc_4220496-split-1.smt2
+[INFO]   Splitting lock_4208464 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-lock_4208464-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-lock_4208464-split-1.smt2
+[INFO]   Splitting __fmtlock_4218160 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtlock_4218160-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtlock_4218160-split-1.smt2
+[INFO]   Splitting __rfmtpad_4211456 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__rfmtpad_4211456-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__rfmtpad_4211456-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__rfmtpad_4211456-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__rfmtpad_4211456-split-2.smt2
+[INFO]   Splitting __fmtpad_4211188 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtpad_4211188-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtpad_4211188-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtpad_4211188-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtpad_4211188-split-2.smt2
+[INFO]   Splitting chartorune_4218576 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-chartorune_4218576-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-chartorune_4218576-split-1.smt2
+[INFO]   Splitting __fmtflush_4210464 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtflush_4210464-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtflush_4210464-split-1.smt2
+[INFO]   Splitting runetochar_4218752 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-runetochar_4218752-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-runetochar_4218752-split-1.smt2
+[INFO]   Splitting fullrune_4218976 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fullrune_4218976-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-fullrune_4218976-split-1.smt2
+[INFO]   Splitting __fmtcpy_4211728 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtcpy_4211728-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtcpy_4211728-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtcpy_4211728-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtcpy_4211728-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtcpy_4211728-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtcpy_4211728-split-3.smt2
+[INFO]   Splitting __badfmt_4216832 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__badfmt_4216832-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__badfmt_4216832-split-1.smt2
+[INFO]   Splitting __fmtinstall_4216896 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtinstall_4216896-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtinstall_4216896-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtinstall_4216896-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtinstall_4216896-split-2.smt2
+[INFO]   Splitting unlock_4208676 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-unlock_4208676-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-unlock_4208676-split-1.smt2
+[INFO]   Splitting __fmtunlock_4218176 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtunlock_4218176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtunlock_4218176-split-1.smt2
+[INFO]   Splitting __fmtdispatch_4217120 into 8 elements
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-5.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-6
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-6.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-7
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-7.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-__fmtdispatch_4217120-split-8
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-__fmtdispatch_4217120-split-8.smt2
+[INFO]   Splitting dofmt_4210608 into 5 elements
+[INFO]   Generating TV for : AssumeCallPreserved-dofmt_4210608-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-dofmt_4210608-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-dofmt_4210608-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-dofmt_4210608-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-dofmt_4210608-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-dofmt_4210608-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-dofmt_4210608-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-dofmt_4210608-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-dofmt_4210608-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-dofmt_4210608-split-5.smt2
+[INFO]   Splitting vfprint_4204736 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-vfprint_4204736-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-vfprint_4204736-split-1.smt2
+[INFO]   Splitting fprint_4204624 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fprint_4204624-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-fprint_4204624-split-1.smt2
+[INFO]   Splitting exits_4206448 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-exits_4206448-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-exits_4206448-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-exits_4206448-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-exits_4206448-split-2.smt2
+[INFO]   Splitting strecpy_4210224 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-strecpy_4210224-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-strecpy_4210224-split-1.smt2
+[INFO]   Splitting rerrstr_4207120 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-rerrstr_4207120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-rerrstr_4207120-split-1.smt2
+[INFO]   Splitting errstr_4207348 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-errstr_4207348-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-errstr_4207348-split-1.smt2
+[INFO]   Splitting getnumber_4203232 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-getnumber_4203232-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-getnumber_4203232-split-1.smt2
+[INFO]   Splitting p9write_4210320 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9write_4210320-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9write_4210320-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-p9write_4210320-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9write_4210320-split-2.smt2
+[INFO]   Splitting Bwrite_4205872 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-Bwrite_4205872-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Bwrite_4205872-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-Bwrite_4205872-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Bwrite_4205872-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-Bwrite_4205872-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Bwrite_4205872-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-Bwrite_4205872-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Bwrite_4205872-split-4.smt2
+[INFO]   Splitting p9realloc_4207984 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9realloc_4207984-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9realloc_4207984-split-1.smt2
+[INFO]   Splitting keep_4200820 into 5 elements
+[INFO]   Generating TV for : AssumeCallPreserved-keep_4200820-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-keep_4200820-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-keep_4200820-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-keep_4200820-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-keep_4200820-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-keep_4200820-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-keep_4200820-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-keep_4200820-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-keep_4200820-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-keep_4200820-split-5.smt2
+[INFO]   Splitting p9sleep_4209920 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9sleep_4209920-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9sleep_4209920-split-1.smt2
+[INFO]   Splitting .L_4010e0_4198624 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-.L_4010e0_4198624-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-.L_4010e0_4198624-split-1.smt2
+[INFO]   Splitting p9seek_4209904 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9seek_4209904-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9seek_4209904-split-1.smt2
+[INFO]   Splitting tseek_4202868 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-tseek_4202868-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-tseek_4202868-split-1.smt2
+[INFO]   Splitting suffix_4199632 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-suffix_4199632-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-suffix_4199632-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-suffix_4199632-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-suffix_4199632-split-2.smt2
+[INFO]   Splitting vsnprint_4218432 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-vsnprint_4218432-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-vsnprint_4218432-split-1.smt2
+[INFO]   Splitting snprint_4218192 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-snprint_4218192-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-snprint_4218192-split-1.smt2
+[INFO]   Splitting _p9dir_4219280 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-_p9dir_4219280-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-_p9dir_4219280-split-1.smt2
+[INFO]   Splitting p9malloc_4207744 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9malloc_4207744-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9malloc_4207744-split-1.smt2
+[INFO]   Splitting mallocz_4208080 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-mallocz_4208080-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-mallocz_4208080-split-1.smt2
+[INFO]   Splitting dirfstat_4206944 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-dirfstat_4206944-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-dirfstat_4206944-split-1.smt2
+[INFO]   Splitting p9free_4207824 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9free_4207824-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9free_4207824-split-1.smt2
+[INFO]   Splitting tailtrunc_4199440 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-tailtrunc_4199440-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-tailtrunc_4199440-split-1.smt2
+[INFO]   Splitting Bflush_4204848 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-Bflush_4204848-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Bflush_4204848-split-1.smt2
+[INFO]   Splitting copy_4199952 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-copy_4199952-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-copy_4199952-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-copy_4199952-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-copy_4199952-split-2.smt2
+[INFO]   Splitting skip_4200208 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-skip_4200208-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-skip_4200208-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-skip_4200208-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-skip_4200208-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-skip_4200208-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-skip_4200208-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-skip_4200208-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-skip_4200208-split-4.smt2
+[INFO]   Splitting vseprint_4218304 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-vseprint_4218304-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-vseprint_4218304-split-1.smt2
+[INFO]   Splitting werrstr_4207588 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-werrstr_4207588-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-werrstr_4207588-split-1.smt2
+[INFO]   Splitting p9open_4208176 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9open_4208176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9open_4208176-split-1.smt2
+[INFO]   Splitting p9atexit_4206176 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9atexit_4206176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9atexit_4206176-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-p9atexit_4206176-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9atexit_4206176-split-2.smt2
+[INFO]   Splitting Binits_4205120 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-Binits_4205120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Binits_4205120-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-Binits_4205120-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Binits_4205120-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-Binits_4205120-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Binits_4205120-split-3.smt2
+[INFO]   Splitting Binit_4205408 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-Binit_4205408-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-Binit_4205408-split-1.smt2
+[INFO]   Splitting reverse_4201696 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-reverse_4201696-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-reverse_4201696-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-reverse_4201696-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-reverse_4201696-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-reverse_4201696-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-reverse_4201696-split-3.smt2
+[INFO]   Splitting p9main_4203552 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-p9main_4203552-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9main_4203552-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-p9main_4203552-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9main_4203552-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-p9main_4203552-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-p9main_4203552-split-3.smt2
+[INFO]   Splitting main_4199104 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-main_4199104-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/AssumeCallPreserved-main_4199104-split-1.smt2
+[INFO]   Splitting .L_4011a0_4198816 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-.L_4011a0_4198816-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-.L_4011a0_4198816-split-1.smt2
+[INFO]   Splitting p9atol_4206576 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9atol_4206576-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9atol_4206576-split-1.smt2
+[INFO]   Splitting fmtlocaleinit_4217984 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-fmtlocaleinit_4217984-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-fmtlocaleinit_4217984-split-1.smt2
+[INFO]   Splitting fmtfdinit_4217796 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-fmtfdinit_4217796-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-fmtfdinit_4217796-split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4217888 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtFdFlush_4217888-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtFdFlush_4217888-split-1.smt2
+[INFO]   Splitting __flagfmt_4216544 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-__flagfmt_4216544-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__flagfmt_4216544-split-1.smt2
+[INFO]   Splitting getcallerpc_4220496 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-getcallerpc_4220496-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-getcallerpc_4220496-split-1.smt2
+[INFO]   Splitting lock_4208464 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-lock_4208464-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-lock_4208464-split-1.smt2
+[INFO]   Splitting __fmtlock_4218160 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtlock_4218160-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtlock_4218160-split-1.smt2
+[INFO]   Splitting __rfmtpad_4211456 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-__rfmtpad_4211456-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__rfmtpad_4211456-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-__rfmtpad_4211456-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__rfmtpad_4211456-split-2.smt2
+[INFO]   Splitting __fmtpad_4211188 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtpad_4211188-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtpad_4211188-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtpad_4211188-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtpad_4211188-split-2.smt2
+[INFO]   Splitting chartorune_4218576 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-chartorune_4218576-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-chartorune_4218576-split-1.smt2
+[INFO]   Splitting __fmtflush_4210464 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtflush_4210464-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtflush_4210464-split-1.smt2
+[INFO]   Splitting runetochar_4218752 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-runetochar_4218752-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-runetochar_4218752-split-1.smt2
+[INFO]   Splitting fullrune_4218976 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-fullrune_4218976-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-fullrune_4218976-split-1.smt2
+[INFO]   Splitting __fmtcpy_4211728 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtcpy_4211728-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtcpy_4211728-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtcpy_4211728-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtcpy_4211728-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtcpy_4211728-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtcpy_4211728-split-3.smt2
+[INFO]   Splitting __badfmt_4216832 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-__badfmt_4216832-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__badfmt_4216832-split-1.smt2
+[INFO]   Splitting __fmtinstall_4216896 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtinstall_4216896-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtinstall_4216896-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtinstall_4216896-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtinstall_4216896-split-2.smt2
+[INFO]   Splitting unlock_4208676 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-unlock_4208676-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-unlock_4208676-split-1.smt2
+[INFO]   Splitting __fmtunlock_4218176 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtunlock_4218176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtunlock_4218176-split-1.smt2
+[INFO]   Splitting __fmtdispatch_4217120 into 8 elements
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-5.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-6
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-6.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-7
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-7.smt2
+[INFO]   Generating TV for : simplifyCFG-__fmtdispatch_4217120-split-8
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-__fmtdispatch_4217120-split-8.smt2
+[INFO]   Splitting dofmt_4210608 into 5 elements
+[INFO]   Generating TV for : simplifyCFG-dofmt_4210608-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-dofmt_4210608-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-dofmt_4210608-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-dofmt_4210608-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-dofmt_4210608-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-dofmt_4210608-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-dofmt_4210608-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-dofmt_4210608-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-dofmt_4210608-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-dofmt_4210608-split-5.smt2
+[INFO]   Splitting vfprint_4204736 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-vfprint_4204736-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-vfprint_4204736-split-1.smt2
+[INFO]   Splitting fprint_4204624 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-fprint_4204624-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-fprint_4204624-split-1.smt2
+[INFO]   Splitting exits_4206448 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-exits_4206448-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-exits_4206448-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-exits_4206448-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-exits_4206448-split-2.smt2
+[INFO]   Splitting strecpy_4210224 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-strecpy_4210224-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-strecpy_4210224-split-1.smt2
+[INFO]   Splitting rerrstr_4207120 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-rerrstr_4207120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-rerrstr_4207120-split-1.smt2
+[INFO]   Splitting errstr_4207348 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-errstr_4207348-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-errstr_4207348-split-1.smt2
+[INFO]   Splitting getnumber_4203232 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-getnumber_4203232-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-getnumber_4203232-split-1.smt2
+[INFO]   Splitting p9write_4210320 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-p9write_4210320-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9write_4210320-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-p9write_4210320-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9write_4210320-split-2.smt2
+[INFO]   Splitting Bwrite_4205872 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-Bwrite_4205872-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Bwrite_4205872-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-Bwrite_4205872-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Bwrite_4205872-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-Bwrite_4205872-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Bwrite_4205872-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-Bwrite_4205872-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Bwrite_4205872-split-4.smt2
+[INFO]   Splitting p9realloc_4207984 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9realloc_4207984-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9realloc_4207984-split-1.smt2
+[INFO]   Splitting keep_4200820 into 5 elements
+[INFO]   Generating TV for : simplifyCFG-keep_4200820-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-keep_4200820-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-keep_4200820-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-keep_4200820-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-keep_4200820-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-keep_4200820-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-keep_4200820-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-keep_4200820-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-keep_4200820-split-5
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-keep_4200820-split-5.smt2
+[INFO]   Splitting p9sleep_4209920 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9sleep_4209920-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9sleep_4209920-split-1.smt2
+[INFO]   Splitting .L_4010e0_4198624 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-.L_4010e0_4198624-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-.L_4010e0_4198624-split-1.smt2
+[INFO]   Splitting p9seek_4209904 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9seek_4209904-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9seek_4209904-split-1.smt2
+[INFO]   Splitting tseek_4202868 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-tseek_4202868-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-tseek_4202868-split-1.smt2
+[INFO]   Splitting suffix_4199632 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-suffix_4199632-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-suffix_4199632-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-suffix_4199632-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-suffix_4199632-split-2.smt2
+[INFO]   Splitting vsnprint_4218432 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-vsnprint_4218432-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-vsnprint_4218432-split-1.smt2
+[INFO]   Splitting snprint_4218192 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-snprint_4218192-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-snprint_4218192-split-1.smt2
+[INFO]   Splitting _p9dir_4219280 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-_p9dir_4219280-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-_p9dir_4219280-split-1.smt2
+[INFO]   Splitting p9malloc_4207744 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9malloc_4207744-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9malloc_4207744-split-1.smt2
+[INFO]   Splitting mallocz_4208080 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-mallocz_4208080-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-mallocz_4208080-split-1.smt2
+[INFO]   Splitting dirfstat_4206944 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-dirfstat_4206944-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-dirfstat_4206944-split-1.smt2
+[INFO]   Splitting p9free_4207824 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9free_4207824-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9free_4207824-split-1.smt2
+[INFO]   Splitting tailtrunc_4199440 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-tailtrunc_4199440-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-tailtrunc_4199440-split-1.smt2
+[INFO]   Splitting Bflush_4204848 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-Bflush_4204848-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Bflush_4204848-split-1.smt2
+[INFO]   Splitting copy_4199952 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-copy_4199952-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-copy_4199952-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-copy_4199952-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-copy_4199952-split-2.smt2
+[INFO]   Splitting skip_4200208 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-skip_4200208-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-skip_4200208-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-skip_4200208-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-skip_4200208-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-skip_4200208-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-skip_4200208-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-skip_4200208-split-4
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-skip_4200208-split-4.smt2
+[INFO]   Splitting vseprint_4218304 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-vseprint_4218304-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-vseprint_4218304-split-1.smt2
+[INFO]   Splitting werrstr_4207588 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-werrstr_4207588-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-werrstr_4207588-split-1.smt2
+[INFO]   Splitting p9open_4208176 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-p9open_4208176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9open_4208176-split-1.smt2
+[INFO]   Splitting p9atexit_4206176 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-p9atexit_4206176-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9atexit_4206176-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-p9atexit_4206176-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9atexit_4206176-split-2.smt2
+[INFO]   Splitting Binits_4205120 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-Binits_4205120-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Binits_4205120-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-Binits_4205120-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Binits_4205120-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-Binits_4205120-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Binits_4205120-split-3.smt2
+[INFO]   Splitting Binit_4205408 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-Binit_4205408-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-Binit_4205408-split-1.smt2
+[INFO]   Splitting reverse_4201696 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-reverse_4201696-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-reverse_4201696-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-reverse_4201696-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-reverse_4201696-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-reverse_4201696-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-reverse_4201696-split-3.smt2
+[INFO]   Splitting p9main_4203552 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-p9main_4203552-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9main_4203552-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-p9main_4203552-split-2
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9main_4203552-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-p9main_4203552-split-3
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-p9main_4203552-split-3.smt2
+[INFO]   Splitting main_4199104 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-main_4199104-split-1
+[INFO]   Write query out-basilbench9base-6tailtailgtirb/simplifyCFG-main_4199104-split-1.smt2
+[ERROR]   p9main_4203552
+             var1_4204496_bv64:bv64 uninitialised in statement R1:bv64 := var1_4204496_bv64:bv64 in block %p9main_13
+             var2_4204496_bv64:bv64 uninitialised in statement R1:bv64 := var2_4204496_bv64:bv64 in block %p9main_15 [readUninitialised@ReadUninitialised.scala:66]
+Exception in thread "main" java.lang.AssertionError: assertion failed
+	at scala.runtime.Scala3RunTime$.assertFailed(Scala3RunTime.scala:11)
+	at ir.transforms.validate.SimplifyPipeline$package$.validatedSimplifyPipeline(SimplifyPipeline.scala:283)
+	at util.RunUtils$.loadAndTranslate(RunUtils.scala:121)
+	at util.RunUtils$.run(RunUtils.scala:38)
+	at Main$.$anonfun$15(Main.scala:495)
+	at scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+	at gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:247)
+	at Main$.main(Main.scala:496)
+	at Main.main(Main.scala)

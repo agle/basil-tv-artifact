@@ -1,0 +1,2 @@
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),T.O. proc/procs,
+out-basilbenchcondscondsgtirb,47,40,14,2,100,12,12,0,0,0.0002152699925,0.06458099775,0.072205288,0.0183256953786,0.03025877865,0.08089604515,0/2,

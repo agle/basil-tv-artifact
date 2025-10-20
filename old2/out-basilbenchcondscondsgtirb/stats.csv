@@ -1,0 +1,7 @@
+pass,procedure,outcome,extract prog,passify,writesmtfile
+GuardCleanup,main_4196228,disabled,6,3,3
+CopyProp,main_4196228,disabled,9,8,3
+DSA,main_4196228,disabled,11,10,11
+simplifyCFG,main_4196228,disabled,10,4,4
+AssumeCallPreserved,main_4196228,disabled,12,5,6
+Parameters,main_4196228,disabled,39,27,23

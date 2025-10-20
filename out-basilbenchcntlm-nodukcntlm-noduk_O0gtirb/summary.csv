@@ -1,0 +1,2 @@
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),T.O. proc/procs,
+out-basilbenchcntlm-nodukcntlm-noduk_O0gtirb/,121284,57998,52,2414,100,1428,1358,0,70,62.1030054407,156.56219859,0.413614136,596.693295271,0.04539257555,2200.60613941,3/124,

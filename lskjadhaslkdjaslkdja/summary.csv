@@ -1,0 +1,2 @@
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+lskjadhaslkdjaslkdja/,56505,53811,4,2530,96,1379,1365,6,8,22.9980339766,60.0383773139,0.274567341,246.771273675,0.0330920934,204.234172692,

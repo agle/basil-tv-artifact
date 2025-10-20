@@ -1,0 +1,3 @@
+file,sizebytes,outcome cvc,timecvc, outcome tactics,time tactics
+unsat
+./out-basilbenchgzipgzipgts/Parameters-exchange_4202384-split-2.smt2,103855,unsat,.107988235

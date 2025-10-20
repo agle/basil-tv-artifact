@@ -1,0 +1,7 @@
+file,sizebytes,outcome,time
+out-basilbenchcondscondsgtirb/Parameters-main_4196228-split-1.smt2,40481,unsat,.058557704
+out-basilbenchcondscondsgtirb/GuardCleanup-main_4196228-split-1.smt2,25784,unsat,.054934958
+out-basilbenchcondscondsgtirb/DSA-main_4196228-split-1.smt2,49248,unsat,.064229808
+out-basilbenchcondscondsgtirb/AssumeCallPreserved-main_4196228-split-1.smt2,45250,unsat,.066085277
+out-basilbenchcondscondsgtirb/CopyProp-main_4196228-split-1.smt2,44757,unsat,.068605534
+out-basilbenchcondscondsgtirb/simplifyCFG-main_4196228-split-1.smt2,45250,unsat,.074999117

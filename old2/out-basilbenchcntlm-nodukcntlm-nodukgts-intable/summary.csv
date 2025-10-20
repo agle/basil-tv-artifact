@@ -1,0 +1,2 @@
+case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),T.O. proc/procs,
+oldbooger/out-basilbenchcntlm-nodukcntlm-nodukgts-intable/,69385,52488,24,2778,99,1391,1333,3,55,57.2118345676,148.068011821,0.276843666,559.808399305,0.0382757605,1172.38392668,1/110,

@@ -1,0 +1,2572 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1252-ga3ef17ed3-dirty
+         Commit:  a3ef17ed3f425e20b1358bba73c17d64fea517f6
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: basilbench/gzip/gzip_O0.gts
+[INFO]   [!] Inserting PC-tracking requires/ensures
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 100 functions (125 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   tv-eval-marker: before-stmt-count=36284
+[INFO]   tv-eval-marker: before-guard-total-count=1436
+[INFO]   tv-eval-marker: before-guard-simple-count=0
+[INFO]   tv-eval-marker: before-guard-complex-unique-count=1436
+[INFO]   tv-eval-marker: before-guard-complex-VarsTooMany-count=140
+[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=1436
+[INFO]   Splitting display_ratio_4266440 into 1 elements
+[INFO]   Generating TV for : Parameters-display_ratio_4266440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-display_ratio_4266440-split-1.smt2
+[INFO]   Splitting progerror_4216284 into 1 elements
+[INFO]   Generating TV for : Parameters-progerror_4216284-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-progerror_4216284-split-1.smt2
+[INFO]   Splitting do_exit_4233440 into 1 elements
+[INFO]   Generating TV for : Parameters-do_exit_4233440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-do_exit_4233440-split-1.smt2
+[INFO]   Splitting xunlink_4265136 into 1 elements
+[INFO]   Generating TV for : Parameters-xunlink_4265136-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-xunlink_4265136-split-1.smt2
+[INFO]   Splitting do_remove_4233600 into 1 elements
+[INFO]   Generating TV for : Parameters-do_remove_4233600-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-do_remove_4233600-split-1.smt2
+[INFO]   Splitting abort_gzip_4233668 into 1 elements
+[INFO]   Generating TV for : Parameters-abort_gzip_4233668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-abort_gzip_4233668-split-1.smt2
+[INFO]   Splitting read_error_4266180 into 1 elements
+[INFO]   Generating TV for : Parameters-read_error_4266180-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-read_error_4266180-split-1.smt2
+[INFO]   Splitting fprint_off_4266544 into 5 elements
+[INFO]   Generating TV for : Parameters-fprint_off_4266544-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fprint_off_4266544-split-1.smt2
+[INFO]   Generating TV for : Parameters-fprint_off_4266544-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fprint_off_4266544-split-2.smt2
+[INFO]   Generating TV for : Parameters-fprint_off_4266544-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fprint_off_4266544-split-3.smt2
+[INFO]   Generating TV for : Parameters-fprint_off_4266544-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fprint_off_4266544-split-4.smt2
+[INFO]   Generating TV for : Parameters-fprint_off_4266544-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fprint_off_4266544-split-5.smt2
+[INFO]   Splitting do_list_4228948 into 2 elements
+[INFO]   Generating TV for : Parameters-do_list_4228948-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-do_list_4228948-split-1.smt2
+[INFO]   Generating TV for : Parameters-do_list_4228948-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-do_list_4228948-split-2.smt2
+[INFO]   Splitting clear_bufs_4264032 into 1 elements
+[INFO]   Generating TV for : Parameters-clear_bufs_4264032-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-clear_bufs_4264032-split-1.smt2
+[INFO]   Splitting write_error_4266336 into 1 elements
+[INFO]   Generating TV for : Parameters-write_error_4266336-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-write_error_4266336-split-1.smt2
+[INFO]   Splitting write_buf_4264800 into 2 elements
+[INFO]   Generating TV for : Parameters-write_buf_4264800-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-write_buf_4264800-split-1.smt2
+[INFO]   Generating TV for : Parameters-write_buf_4264800-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-write_buf_4264800-split-2.smt2
+[INFO]   Splitting updcrc_4263876 into 2 elements
+[INFO]   Generating TV for : Parameters-updcrc_4263876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-updcrc_4263876-split-1.smt2
+[INFO]   Generating TV for : Parameters-updcrc_4263876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-updcrc_4263876-split-2.smt2
+[INFO]   Splitting flush_window_4264608 into 1 elements
+[INFO]   Generating TV for : Parameters-flush_window_4264608-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-flush_window_4264608-split-1.smt2
+[INFO]   Splitting fill_inbuf_4264124 into 2 elements
+[INFO]   Generating TV for : Parameters-fill_inbuf_4264124-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fill_inbuf_4264124-split-1.smt2
+[INFO]   Generating TV for : Parameters-fill_inbuf_4264124-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fill_inbuf_4264124-split-2.smt2
+[INFO]   Splitting input_eof_4218720 into 1 elements
+[INFO]   Generating TV for : Parameters-input_eof_4218720-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-input_eof_4218720-split-1.smt2
+[INFO]   Splitting flush_outbuf_4264464 into 1 elements
+[INFO]   Generating TV for : Parameters-flush_outbuf_4264464-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-flush_outbuf_4264464-split-1.smt2
+[INFO]   Splitting rsync_roll_4205104 into 3 elements
+[INFO]   Generating TV for : Parameters-rsync_roll_4205104-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-rsync_roll_4205104-split-1.smt2
+[INFO]   Generating TV for : Parameters-rsync_roll_4205104-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-rsync_roll_4205104-split-2.smt2
+[INFO]   Generating TV for : Parameters-rsync_roll_4205104-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-rsync_roll_4205104-split-3.smt2
+[INFO]   Splitting fill_window_4204436 into 3 elements
+[INFO]   Generating TV for : Parameters-fill_window_4204436-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fill_window_4204436-split-1.smt2
+[INFO]   Generating TV for : Parameters-fill_window_4204436-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fill_window_4204436-split-2.smt2
+[INFO]   Generating TV for : Parameters-fill_window_4204436-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-fill_window_4204436-split-3.smt2
+[INFO]   Splitting ct_tally_4249492 into 2 elements
+[INFO]   Generating TV for : Parameters-ct_tally_4249492-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_tally_4249492-split-1.smt2
+[INFO]   Generating TV for : Parameters-ct_tally_4249492-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_tally_4249492-split-2.smt2
+[INFO]   Splitting send_bits_4201000 into 1 elements
+[INFO]   Generating TV for : Parameters-send_bits_4201000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-send_bits_4201000-split-1.smt2
+[INFO]   Splitting send_tree_4247520 into 3 elements
+[INFO]   Generating TV for : Parameters-send_tree_4247520-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-send_tree_4247520-split-1.smt2
+[INFO]   Generating TV for : Parameters-send_tree_4247520-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-send_tree_4247520-split-2.smt2
+[INFO]   Generating TV for : Parameters-send_tree_4247520-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-send_tree_4247520-split-3.smt2
+[INFO]   Splitting send_all_trees_4248480 into 2 elements
+[INFO]   Generating TV for : Parameters-send_all_trees_4248480-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-send_all_trees_4248480-split-1.smt2
+[INFO]   Generating TV for : Parameters-send_all_trees_4248480-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-send_all_trees_4248480-split-2.smt2
+[INFO]   Splitting init_block_4243248 into 4 elements
+[INFO]   Generating TV for : Parameters-init_block_4243248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-init_block_4243248-split-1.smt2
+[INFO]   Generating TV for : Parameters-init_block_4243248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-init_block_4243248-split-2.smt2
+[INFO]   Generating TV for : Parameters-init_block_4243248-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-init_block_4243248-split-3.smt2
+[INFO]   Generating TV for : Parameters-init_block_4243248-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-init_block_4243248-split-4.smt2
+[INFO]   Splitting pqdownheap_4243572 into 2 elements
+[INFO]   Generating TV for : Parameters-pqdownheap_4243572-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-pqdownheap_4243572-split-1.smt2
+[INFO]   Generating TV for : Parameters-pqdownheap_4243572-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-pqdownheap_4243572-split-2.smt2
+[INFO]   Splitting bi_reverse_4201656 into 2 elements
+[INFO]   Generating TV for : Parameters-bi_reverse_4201656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-bi_reverse_4201656-split-1.smt2
+[INFO]   Generating TV for : Parameters-bi_reverse_4201656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-bi_reverse_4201656-split-2.smt2
+[INFO]   Splitting gen_codes_4245376 into 3 elements
+[INFO]   Generating TV for : Parameters-gen_codes_4245376-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_codes_4245376-split-1.smt2
+[INFO]   Generating TV for : Parameters-gen_codes_4245376-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_codes_4245376-split-2.smt2
+[INFO]   Generating TV for : Parameters-gen_codes_4245376-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_codes_4245376-split-3.smt2
+[INFO]   Splitting gen_bitlen_4244204 into 7 elements
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-1.smt2
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-2.smt2
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-3.smt2
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-4.smt2
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-5.smt2
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-6.smt2
+[INFO]   Generating TV for : Parameters-gen_bitlen_4244204-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-gen_bitlen_4244204-split-7.smt2
+[INFO]   Splitting build_tree_1_4245668 into 5 elements
+[INFO]   Generating TV for : Parameters-build_tree_1_4245668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_tree_1_4245668-split-1.smt2
+[INFO]   Generating TV for : Parameters-build_tree_1_4245668-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_tree_1_4245668-split-2.smt2
+[INFO]   Generating TV for : Parameters-build_tree_1_4245668-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_tree_1_4245668-split-3.smt2
+[INFO]   Generating TV for : Parameters-build_tree_1_4245668-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_tree_1_4245668-split-4.smt2
+[INFO]   Generating TV for : Parameters-build_tree_1_4245668-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_tree_1_4245668-split-5.smt2
+[INFO]   Splitting bi_windup_4201736 into 1 elements
+[INFO]   Generating TV for : Parameters-bi_windup_4201736-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-bi_windup_4201736-split-1.smt2
+[INFO]   Splitting set_file_type_4251112 into 4 elements
+[INFO]   Generating TV for : Parameters-set_file_type_4251112-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-set_file_type_4251112-split-1.smt2
+[INFO]   Generating TV for : Parameters-set_file_type_4251112-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-set_file_type_4251112-split-2.smt2
+[INFO]   Generating TV for : Parameters-set_file_type_4251112-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-set_file_type_4251112-split-3.smt2
+[INFO]   Generating TV for : Parameters-set_file_type_4251112-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-set_file_type_4251112-split-4.smt2
+[INFO]   Splitting compress_block_4250424 into 2 elements
+[INFO]   Generating TV for : Parameters-compress_block_4250424-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-compress_block_4250424-split-1.smt2
+[INFO]   Generating TV for : Parameters-compress_block_4250424-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-compress_block_4250424-split-2.smt2
+[INFO]   Splitting scan_tree_4246884 into 2 elements
+[INFO]   Generating TV for : Parameters-scan_tree_4246884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-scan_tree_4246884-split-1.smt2
+[INFO]   Generating TV for : Parameters-scan_tree_4246884-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-scan_tree_4246884-split-2.smt2
+[INFO]   Splitting build_bl_tree_4248240 into 2 elements
+[INFO]   Generating TV for : Parameters-build_bl_tree_4248240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_bl_tree_4248240-split-1.smt2
+[INFO]   Generating TV for : Parameters-build_bl_tree_4248240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-build_bl_tree_4248240-split-2.smt2
+[INFO]   Splitting copy_block_4202240 into 2 elements
+[INFO]   Generating TV for : Parameters-copy_block_4202240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-copy_block_4202240-split-1.smt2
+[INFO]   Generating TV for : Parameters-copy_block_4202240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-copy_block_4202240-split-2.smt2
+[INFO]   Splitting flush_block_4248696 into 1 elements
+[INFO]   Generating TV for : Parameters-flush_block_4248696-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-flush_block_4248696-split-1.smt2
+[INFO]   Splitting longest_match_4203704 into 3 elements
+[INFO]   Generating TV for : Parameters-longest_match_4203704-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-longest_match_4203704-split-1.smt2
+[INFO]   Generating TV for : Parameters-longest_match_4203704-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-longest_match_4203704-split-2.smt2
+[INFO]   Generating TV for : Parameters-longest_match_4203704-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-longest_match_4203704-split-3.smt2
+[INFO]   Splitting deflate_fast_4205496 into 4 elements
+[INFO]   Generating TV for : Parameters-deflate_fast_4205496-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_fast_4205496-split-1.smt2
+[INFO]   Generating TV for : Parameters-deflate_fast_4205496-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_fast_4205496-split-2.smt2
+[INFO]   Generating TV for : Parameters-deflate_fast_4205496-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_fast_4205496-split-3.smt2
+[INFO]   Generating TV for : Parameters-deflate_fast_4205496-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_fast_4205496-split-4.smt2
+[INFO]   Splitting deflate_4207060 into 4 elements
+[INFO]   Generating TV for : Parameters-deflate_4207060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_4207060-split-1.smt2
+[INFO]   Generating TV for : Parameters-deflate_4207060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_4207060-split-2.smt2
+[INFO]   Generating TV for : Parameters-deflate_4207060-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_4207060-split-3.smt2
+[INFO]   Generating TV for : Parameters-deflate_4207060-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-deflate_4207060-split-4.smt2
+[INFO]   Splitting error_4265960 into 1 elements
+[INFO]   Generating TV for : Parameters-error_4265960-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-error_4265960-split-1.smt2
+[INFO]   Splitting lm_init_4203052 into 3 elements
+[INFO]   Generating TV for : Parameters-lm_init_4203052-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-lm_init_4203052-split-1.smt2
+[INFO]   Generating TV for : Parameters-lm_init_4203052-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-lm_init_4203052-split-2.smt2
+[INFO]   Generating TV for : Parameters-lm_init_4203052-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-lm_init_4203052-split-3.smt2
+[INFO]   Splitting base_name_4265072 into 1 elements
+[INFO]   Generating TV for : Parameters-base_name_4265072-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-base_name_4265072-split-1.smt2
+[INFO]   Splitting bi_init_4200900 into 1 elements
+[INFO]   Generating TV for : Parameters-bi_init_4200900-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-bi_init_4200900-split-1.smt2
+[INFO]   Splitting ct_init_4242108 into 13 elements
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-1.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-2.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-3.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-4.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-5.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-6.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-7.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-8
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-8.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-9
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-9.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-10
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-10.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-11
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-11.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-12
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-12.smt2
+[INFO]   Generating TV for : Parameters-ct_init_4242108-split-13
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-ct_init_4242108-split-13.smt2
+[INFO]   Splitting zip_4267252 into 2 elements
+[INFO]   Generating TV for : Parameters-zip_4267252-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-zip_4267252-split-1.smt2
+[INFO]   Generating TV for : Parameters-zip_4267252-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-zip_4267252-split-2.smt2
+[INFO]   Splitting check_zipfile_4260636 into 1 elements
+[INFO]   Generating TV for : Parameters-check_zipfile_4260636-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-check_zipfile_4260636-split-1.smt2
+[INFO]   Splitting get_method_4224656 into 6 elements
+[INFO]   Generating TV for : Parameters-get_method_4224656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_method_4224656-split-1.smt2
+[INFO]   Generating TV for : Parameters-get_method_4224656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_method_4224656-split-2.smt2
+[INFO]   Generating TV for : Parameters-get_method_4224656-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_method_4224656-split-3.smt2
+[INFO]   Generating TV for : Parameters-get_method_4224656-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_method_4224656-split-4.smt2
+[INFO]   Generating TV for : Parameters-get_method_4224656-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_method_4224656-split-5.smt2
+[INFO]   Generating TV for : Parameters-get_method_4224656-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_method_4224656-split-6.smt2
+[INFO]   Splitting treat_stdin_4218876 into 2 elements
+[INFO]   Generating TV for : Parameters-treat_stdin_4218876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-treat_stdin_4218876-split-1.smt2
+[INFO]   Generating TV for : Parameters-treat_stdin_4218876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-treat_stdin_4218876-split-2.smt2
+[INFO]   Splitting reset_times_4232140 into 1 elements
+[INFO]   Generating TV for : Parameters-reset_times_4232140-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-reset_times_4232140-split-1.smt2
+[INFO]   Splitting copy_stat_4232392 into 1 elements
+[INFO]   Generating TV for : Parameters-copy_stat_4232392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-copy_stat_4232392-split-1.smt2
+[INFO]   Splitting do_stat_4222792 into 1 elements
+[INFO]   Generating TV for : Parameters-do_stat_4222792-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-do_stat_4222792-split-1.smt2
+[INFO]   Splitting strlwr_4264928 into 2 elements
+[INFO]   Generating TV for : Parameters-strlwr_4264928-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-strlwr_4264928-split-1.smt2
+[INFO]   Generating TV for : Parameters-strlwr_4264928-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-strlwr_4264928-split-2.smt2
+[INFO]   Splitting get_suffix_4222892 into 2 elements
+[INFO]   Generating TV for : Parameters-get_suffix_4222892-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_suffix_4222892-split-1.smt2
+[INFO]   Generating TV for : Parameters-get_suffix_4222892-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_suffix_4222892-split-2.smt2
+[INFO]   Splitting get_istat_4223248 into 2 elements
+[INFO]   Generating TV for : Parameters-get_istat_4223248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_istat_4223248-split-1.smt2
+[INFO]   Generating TV for : Parameters-get_istat_4223248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-get_istat_4223248-split-2.smt2
+[INFO]   Splitting make_ofname_4223884 into 1 elements
+[INFO]   Generating TV for : Parameters-make_ofname_4223884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-make_ofname_4223884-split-1.smt2
+[INFO]   Splitting treat_dir_4233004 into 2 elements
+[INFO]   Generating TV for : Parameters-treat_dir_4233004-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-treat_dir_4233004-split-1.smt2
+[INFO]   Generating TV for : Parameters-treat_dir_4233004-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-treat_dir_4233004-split-2.smt2
+[INFO]   Splitting same_file_4230448 into 1 elements
+[INFO]   Generating TV for : Parameters-same_file_4230448-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-same_file_4230448-split-1.smt2
+[INFO]   Splitting name_too_long_4230528 into 1 elements
+[INFO]   Generating TV for : Parameters-name_too_long_4230528-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-name_too_long_4230528-split-1.smt2
+[INFO]   Splitting shorten_name_4230772 into 4 elements
+[INFO]   Generating TV for : Parameters-shorten_name_4230772-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-shorten_name_4230772-split-1.smt2
+[INFO]   Generating TV for : Parameters-shorten_name_4230772-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-shorten_name_4230772-split-2.smt2
+[INFO]   Generating TV for : Parameters-shorten_name_4230772-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-shorten_name_4230772-split-3.smt2
+[INFO]   Generating TV for : Parameters-shorten_name_4230772-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-shorten_name_4230772-split-4.smt2
+[INFO]   Splitting rpmatch_4270664 into 1 elements
+[INFO]   Generating TV for : Parameters-rpmatch_4270664-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-rpmatch_4270664-split-1.smt2
+[INFO]   Splitting yesno_4267060 into 2 elements
+[INFO]   Generating TV for : Parameters-yesno_4267060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-yesno_4267060-split-1.smt2
+[INFO]   Generating TV for : Parameters-yesno_4267060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-yesno_4267060-split-2.smt2
+[INFO]   Splitting check_ofname_4231392 into 2 elements
+[INFO]   Generating TV for : Parameters-check_ofname_4231392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-check_ofname_4231392-split-1.smt2
+[INFO]   Generating TV for : Parameters-check_ofname_4231392-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-check_ofname_4231392-split-2.smt2
+[INFO]   Splitting create_outfile_4222280 into 2 elements
+[INFO]   Generating TV for : Parameters-create_outfile_4222280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-create_outfile_4222280-split-1.smt2
+[INFO]   Generating TV for : Parameters-create_outfile_4222280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-create_outfile_4222280-split-2.smt2
+[INFO]   Splitting treat_file_4220036 into 2 elements
+[INFO]   Generating TV for : Parameters-treat_file_4220036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-treat_file_4220036-split-1.smt2
+[INFO]   Generating TV for : Parameters-treat_file_4220036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-treat_file_4220036-split-2.smt2
+[INFO]   Splitting license_4216036 into 2 elements
+[INFO]   Generating TV for : Parameters-license_4216036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-license_4216036-split-1.smt2
+[INFO]   Generating TV for : Parameters-license_4216036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-license_4216036-split-2.smt2
+[INFO]   Splitting xmalloc_4267000 into 1 elements
+[INFO]   Generating TV for : Parameters-xmalloc_4267000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-xmalloc_4267000-split-1.smt2
+[INFO]   Splitting add_envopt_4265312 into 5 elements
+[INFO]   Generating TV for : Parameters-add_envopt_4265312-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-add_envopt_4265312-split-1.smt2
+[INFO]   Generating TV for : Parameters-add_envopt_4265312-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-add_envopt_4265312-split-2.smt2
+[INFO]   Generating TV for : Parameters-add_envopt_4265312-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-add_envopt_4265312-split-3.smt2
+[INFO]   Generating TV for : Parameters-add_envopt_4265312-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-add_envopt_4265312-split-4.smt2
+[INFO]   Generating TV for : Parameters-add_envopt_4265312-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-add_envopt_4265312-split-5.smt2
+[INFO]   Splitting usage_4215856 into 1 elements
+[INFO]   Generating TV for : Parameters-usage_4215856-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-usage_4215856-split-1.smt2
+[INFO]   Splitting help_4215916 into 2 elements
+[INFO]   Generating TV for : Parameters-help_4215916-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-help_4215916-split-1.smt2
+[INFO]   Generating TV for : Parameters-help_4215916-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-help_4215916-split-2.smt2
+[INFO]   Splitting exchange_4209412 into 4 elements
+[INFO]   Generating TV for : Parameters-exchange_4209412-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-exchange_4209412-split-1.smt2
+[INFO]   Generating TV for : Parameters-exchange_4209412-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-exchange_4209412-split-2.smt2
+[INFO]   Generating TV for : Parameters-exchange_4209412-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-exchange_4209412-split-3.smt2
+[INFO]   Generating TV for : Parameters-exchange_4209412-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-exchange_4209412-split-4.smt2
+[INFO]   Splitting _getopt_initialize_4210016 into 1 elements
+[INFO]   Generating TV for : Parameters-_getopt_initialize_4210016-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_initialize_4210016-split-1.smt2
+[INFO]   Splitting my_index_4209324 into 2 elements
+[INFO]   Generating TV for : Parameters-my_index_4209324-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-my_index_4209324-split-1.smt2
+[INFO]   Generating TV for : Parameters-my_index_4209324-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-my_index_4209324-split-2.smt2
+[INFO]   Splitting _getopt_internal_4210280 into 6 elements
+[INFO]   Generating TV for : Parameters-_getopt_internal_4210280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_internal_4210280-split-1.smt2
+[INFO]   Generating TV for : Parameters-_getopt_internal_4210280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_internal_4210280-split-2.smt2
+[INFO]   Generating TV for : Parameters-_getopt_internal_4210280-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_internal_4210280-split-3.smt2
+[INFO]   Generating TV for : Parameters-_getopt_internal_4210280-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_internal_4210280-split-4.smt2
+[INFO]   Generating TV for : Parameters-_getopt_internal_4210280-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_internal_4210280-split-5.smt2
+[INFO]   Generating TV for : Parameters-_getopt_internal_4210280-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-_getopt_internal_4210280-split-6.smt2
+[INFO]   Splitting getopt_long_4270764 into 1 elements
+[INFO]   Generating TV for : Parameters-getopt_long_4270764-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-getopt_long_4270764-split-1.smt2
+[INFO]   Splitting version_4216152 into 1 elements
+[INFO]   Generating TV for : Parameters-version_4216152-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-version_4216152-split-1.smt2
+[INFO]   Splitting main_4216400 into 4 elements
+[INFO]   Generating TV for : Parameters-main_4216400-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-main_4216400-split-1.smt2
+[INFO]   Generating TV for : Parameters-main_4216400-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-main_4216400-split-2.smt2
+[INFO]   Generating TV for : Parameters-main_4216400-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-main_4216400-split-3.smt2
+[INFO]   Generating TV for : Parameters-main_4216400-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/Parameters-main_4216400-split-4.smt2
+[INFO]   Splitting display_ratio_4266440 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-display_ratio_4266440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-display_ratio_4266440-split-1.smt2
+[INFO]   Splitting progerror_4216284 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-progerror_4216284-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-progerror_4216284-split-1.smt2
+[INFO]   Splitting do_exit_4233440 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-do_exit_4233440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-do_exit_4233440-split-1.smt2
+[INFO]   Splitting xunlink_4265136 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-xunlink_4265136-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-xunlink_4265136-split-1.smt2
+[INFO]   Splitting do_remove_4233600 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-do_remove_4233600-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-do_remove_4233600-split-1.smt2
+[INFO]   Splitting abort_gzip_4233668 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-abort_gzip_4233668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-abort_gzip_4233668-split-1.smt2
+[INFO]   Splitting read_error_4266180 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-read_error_4266180-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-read_error_4266180-split-1.smt2
+[INFO]   Splitting fprint_off_4266544 into 5 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fprint_off_4266544-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fprint_off_4266544-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fprint_off_4266544-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fprint_off_4266544-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fprint_off_4266544-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fprint_off_4266544-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fprint_off_4266544-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fprint_off_4266544-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fprint_off_4266544-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fprint_off_4266544-split-5.smt2
+[INFO]   Splitting do_list_4228948 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-do_list_4228948-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-do_list_4228948-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-do_list_4228948-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-do_list_4228948-split-2.smt2
+[INFO]   Splitting clear_bufs_4264032 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-clear_bufs_4264032-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-clear_bufs_4264032-split-1.smt2
+[INFO]   Splitting write_error_4266336 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-write_error_4266336-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-write_error_4266336-split-1.smt2
+[INFO]   Splitting write_buf_4264800 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-write_buf_4264800-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-write_buf_4264800-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-write_buf_4264800-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-write_buf_4264800-split-2.smt2
+[INFO]   Splitting updcrc_4263876 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-updcrc_4263876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-updcrc_4263876-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-updcrc_4263876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-updcrc_4263876-split-2.smt2
+[INFO]   Splitting flush_window_4264608 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-flush_window_4264608-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-flush_window_4264608-split-1.smt2
+[INFO]   Splitting fill_inbuf_4264124 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fill_inbuf_4264124-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fill_inbuf_4264124-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fill_inbuf_4264124-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fill_inbuf_4264124-split-2.smt2
+[INFO]   Splitting input_eof_4218720 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-input_eof_4218720-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-input_eof_4218720-split-1.smt2
+[INFO]   Splitting flush_outbuf_4264464 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-flush_outbuf_4264464-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-flush_outbuf_4264464-split-1.smt2
+[INFO]   Splitting rsync_roll_4205104 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-rsync_roll_4205104-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-rsync_roll_4205104-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-rsync_roll_4205104-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-rsync_roll_4205104-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-rsync_roll_4205104-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-rsync_roll_4205104-split-3.smt2
+[INFO]   Splitting fill_window_4204436 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-fill_window_4204436-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fill_window_4204436-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fill_window_4204436-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fill_window_4204436-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-fill_window_4204436-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-fill_window_4204436-split-3.smt2
+[INFO]   Splitting ct_tally_4249492 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-ct_tally_4249492-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_tally_4249492-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_tally_4249492-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_tally_4249492-split-2.smt2
+[INFO]   Splitting send_bits_4201000 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-send_bits_4201000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-send_bits_4201000-split-1.smt2
+[INFO]   Splitting send_tree_4247520 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-send_tree_4247520-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-send_tree_4247520-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-send_tree_4247520-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-send_tree_4247520-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-send_tree_4247520-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-send_tree_4247520-split-3.smt2
+[INFO]   Splitting send_all_trees_4248480 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-send_all_trees_4248480-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-send_all_trees_4248480-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-send_all_trees_4248480-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-send_all_trees_4248480-split-2.smt2
+[INFO]   Splitting init_block_4243248 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-init_block_4243248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-init_block_4243248-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-init_block_4243248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-init_block_4243248-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-init_block_4243248-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-init_block_4243248-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-init_block_4243248-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-init_block_4243248-split-4.smt2
+[INFO]   Splitting pqdownheap_4243572 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-pqdownheap_4243572-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-pqdownheap_4243572-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-pqdownheap_4243572-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-pqdownheap_4243572-split-2.smt2
+[INFO]   Splitting bi_reverse_4201656 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-bi_reverse_4201656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-bi_reverse_4201656-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-bi_reverse_4201656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-bi_reverse_4201656-split-2.smt2
+[INFO]   Splitting gen_codes_4245376 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-gen_codes_4245376-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_codes_4245376-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_codes_4245376-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_codes_4245376-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_codes_4245376-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_codes_4245376-split-3.smt2
+[INFO]   Splitting gen_bitlen_4244204 into 7 elements
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-5.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-6.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-gen_bitlen_4244204-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-gen_bitlen_4244204-split-7.smt2
+[INFO]   Splitting build_tree_1_4245668 into 5 elements
+[INFO]   Generating TV for : AssumeCallPreserved-build_tree_1_4245668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_tree_1_4245668-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-build_tree_1_4245668-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_tree_1_4245668-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-build_tree_1_4245668-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_tree_1_4245668-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-build_tree_1_4245668-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_tree_1_4245668-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-build_tree_1_4245668-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_tree_1_4245668-split-5.smt2
+[INFO]   Splitting bi_windup_4201736 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-bi_windup_4201736-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-bi_windup_4201736-split-1.smt2
+[INFO]   Splitting set_file_type_4251112 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-set_file_type_4251112-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-set_file_type_4251112-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-set_file_type_4251112-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-set_file_type_4251112-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-set_file_type_4251112-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-set_file_type_4251112-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-set_file_type_4251112-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-set_file_type_4251112-split-4.smt2
+[INFO]   Splitting compress_block_4250424 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-compress_block_4250424-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-compress_block_4250424-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-compress_block_4250424-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-compress_block_4250424-split-2.smt2
+[INFO]   Splitting scan_tree_4246884 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-scan_tree_4246884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-scan_tree_4246884-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-scan_tree_4246884-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-scan_tree_4246884-split-2.smt2
+[INFO]   Splitting build_bl_tree_4248240 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-build_bl_tree_4248240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_bl_tree_4248240-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-build_bl_tree_4248240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-build_bl_tree_4248240-split-2.smt2
+[INFO]   Splitting copy_block_4202240 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-copy_block_4202240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-copy_block_4202240-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-copy_block_4202240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-copy_block_4202240-split-2.smt2
+[INFO]   Splitting flush_block_4248696 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-flush_block_4248696-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-flush_block_4248696-split-1.smt2
+[INFO]   Splitting longest_match_4203704 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-longest_match_4203704-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-longest_match_4203704-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-longest_match_4203704-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-longest_match_4203704-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-longest_match_4203704-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-longest_match_4203704-split-3.smt2
+[INFO]   Splitting deflate_fast_4205496 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_fast_4205496-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_fast_4205496-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_fast_4205496-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_fast_4205496-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_fast_4205496-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_fast_4205496-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_fast_4205496-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_fast_4205496-split-4.smt2
+[INFO]   Splitting deflate_4207060 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_4207060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_4207060-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_4207060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_4207060-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_4207060-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_4207060-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-deflate_4207060-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-deflate_4207060-split-4.smt2
+[INFO]   Splitting error_4265960 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-error_4265960-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-error_4265960-split-1.smt2
+[INFO]   Splitting lm_init_4203052 into 3 elements
+[INFO]   Generating TV for : AssumeCallPreserved-lm_init_4203052-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-lm_init_4203052-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-lm_init_4203052-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-lm_init_4203052-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-lm_init_4203052-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-lm_init_4203052-split-3.smt2
+[INFO]   Splitting base_name_4265072 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-base_name_4265072-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-base_name_4265072-split-1.smt2
+[INFO]   Splitting bi_init_4200900 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-bi_init_4200900-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-bi_init_4200900-split-1.smt2
+[INFO]   Splitting ct_init_4242108 into 13 elements
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-5.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-6.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-7.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-8
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-8.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-9
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-9.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-10
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-10.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-11
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-11.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-12
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-12.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-ct_init_4242108-split-13
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-ct_init_4242108-split-13.smt2
+[INFO]   Splitting zip_4267252 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-zip_4267252-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-zip_4267252-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-zip_4267252-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-zip_4267252-split-2.smt2
+[INFO]   Splitting check_zipfile_4260636 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-check_zipfile_4260636-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-check_zipfile_4260636-split-1.smt2
+[INFO]   Splitting get_method_4224656 into 6 elements
+[INFO]   Generating TV for : AssumeCallPreserved-get_method_4224656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_method_4224656-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_method_4224656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_method_4224656-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_method_4224656-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_method_4224656-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_method_4224656-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_method_4224656-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_method_4224656-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_method_4224656-split-5.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_method_4224656-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_method_4224656-split-6.smt2
+[INFO]   Splitting treat_stdin_4218876 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-treat_stdin_4218876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-treat_stdin_4218876-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-treat_stdin_4218876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-treat_stdin_4218876-split-2.smt2
+[INFO]   Splitting reset_times_4232140 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-reset_times_4232140-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-reset_times_4232140-split-1.smt2
+[INFO]   Splitting copy_stat_4232392 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-copy_stat_4232392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-copy_stat_4232392-split-1.smt2
+[INFO]   Splitting do_stat_4222792 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-do_stat_4222792-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-do_stat_4222792-split-1.smt2
+[INFO]   Splitting strlwr_4264928 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-strlwr_4264928-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-strlwr_4264928-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-strlwr_4264928-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-strlwr_4264928-split-2.smt2
+[INFO]   Splitting get_suffix_4222892 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-get_suffix_4222892-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_suffix_4222892-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_suffix_4222892-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_suffix_4222892-split-2.smt2
+[INFO]   Splitting get_istat_4223248 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-get_istat_4223248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_istat_4223248-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-get_istat_4223248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-get_istat_4223248-split-2.smt2
+[INFO]   Splitting make_ofname_4223884 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-make_ofname_4223884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-make_ofname_4223884-split-1.smt2
+[INFO]   Splitting treat_dir_4233004 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-treat_dir_4233004-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-treat_dir_4233004-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-treat_dir_4233004-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-treat_dir_4233004-split-2.smt2
+[INFO]   Splitting same_file_4230448 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-same_file_4230448-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-same_file_4230448-split-1.smt2
+[INFO]   Splitting name_too_long_4230528 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-name_too_long_4230528-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-name_too_long_4230528-split-1.smt2
+[INFO]   Splitting shorten_name_4230772 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-shorten_name_4230772-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-shorten_name_4230772-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-shorten_name_4230772-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-shorten_name_4230772-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-shorten_name_4230772-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-shorten_name_4230772-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-shorten_name_4230772-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-shorten_name_4230772-split-4.smt2
+[INFO]   Splitting rpmatch_4270664 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-rpmatch_4270664-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-rpmatch_4270664-split-1.smt2
+[INFO]   Splitting yesno_4267060 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-yesno_4267060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-yesno_4267060-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-yesno_4267060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-yesno_4267060-split-2.smt2
+[INFO]   Splitting check_ofname_4231392 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-check_ofname_4231392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-check_ofname_4231392-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-check_ofname_4231392-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-check_ofname_4231392-split-2.smt2
+[INFO]   Splitting create_outfile_4222280 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-create_outfile_4222280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-create_outfile_4222280-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-create_outfile_4222280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-create_outfile_4222280-split-2.smt2
+[INFO]   Splitting treat_file_4220036 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-treat_file_4220036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-treat_file_4220036-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-treat_file_4220036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-treat_file_4220036-split-2.smt2
+[INFO]   Splitting license_4216036 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-license_4216036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-license_4216036-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-license_4216036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-license_4216036-split-2.smt2
+[INFO]   Splitting xmalloc_4267000 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-xmalloc_4267000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-xmalloc_4267000-split-1.smt2
+[INFO]   Splitting add_envopt_4265312 into 5 elements
+[INFO]   Generating TV for : AssumeCallPreserved-add_envopt_4265312-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-add_envopt_4265312-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-add_envopt_4265312-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-add_envopt_4265312-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-add_envopt_4265312-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-add_envopt_4265312-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-add_envopt_4265312-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-add_envopt_4265312-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-add_envopt_4265312-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-add_envopt_4265312-split-5.smt2
+[INFO]   Splitting usage_4215856 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-usage_4215856-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-usage_4215856-split-1.smt2
+[INFO]   Splitting help_4215916 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-help_4215916-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-help_4215916-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-help_4215916-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-help_4215916-split-2.smt2
+[INFO]   Splitting exchange_4209412 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-exchange_4209412-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-exchange_4209412-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-exchange_4209412-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-exchange_4209412-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-exchange_4209412-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-exchange_4209412-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-exchange_4209412-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-exchange_4209412-split-4.smt2
+[INFO]   Splitting _getopt_initialize_4210016 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_initialize_4210016-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_initialize_4210016-split-1.smt2
+[INFO]   Splitting my_index_4209324 into 2 elements
+[INFO]   Generating TV for : AssumeCallPreserved-my_index_4209324-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-my_index_4209324-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-my_index_4209324-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-my_index_4209324-split-2.smt2
+[INFO]   Splitting _getopt_internal_4210280 into 6 elements
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_internal_4210280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_internal_4210280-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_internal_4210280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_internal_4210280-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_internal_4210280-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_internal_4210280-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_internal_4210280-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_internal_4210280-split-4.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_internal_4210280-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_internal_4210280-split-5.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-_getopt_internal_4210280-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-_getopt_internal_4210280-split-6.smt2
+[INFO]   Splitting getopt_long_4270764 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-getopt_long_4270764-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-getopt_long_4270764-split-1.smt2
+[INFO]   Splitting version_4216152 into 1 elements
+[INFO]   Generating TV for : AssumeCallPreserved-version_4216152-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-version_4216152-split-1.smt2
+[INFO]   Splitting main_4216400 into 4 elements
+[INFO]   Generating TV for : AssumeCallPreserved-main_4216400-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-main_4216400-split-1.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-main_4216400-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-main_4216400-split-2.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-main_4216400-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-main_4216400-split-3.smt2
+[INFO]   Generating TV for : AssumeCallPreserved-main_4216400-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/AssumeCallPreserved-main_4216400-split-4.smt2
+[INFO]   Splitting display_ratio_4266440 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-display_ratio_4266440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-display_ratio_4266440-split-1.smt2
+[INFO]   Splitting progerror_4216284 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-progerror_4216284-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-progerror_4216284-split-1.smt2
+[INFO]   Splitting do_exit_4233440 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-do_exit_4233440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-do_exit_4233440-split-1.smt2
+[INFO]   Splitting xunlink_4265136 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-xunlink_4265136-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-xunlink_4265136-split-1.smt2
+[INFO]   Splitting do_remove_4233600 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-do_remove_4233600-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-do_remove_4233600-split-1.smt2
+[INFO]   Splitting abort_gzip_4233668 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-abort_gzip_4233668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-abort_gzip_4233668-split-1.smt2
+[INFO]   Splitting read_error_4266180 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-read_error_4266180-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-read_error_4266180-split-1.smt2
+[INFO]   Splitting fprint_off_4266544 into 5 elements
+[INFO]   Generating TV for : simplifyCFG-fprint_off_4266544-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fprint_off_4266544-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-fprint_off_4266544-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fprint_off_4266544-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-fprint_off_4266544-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fprint_off_4266544-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-fprint_off_4266544-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fprint_off_4266544-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-fprint_off_4266544-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fprint_off_4266544-split-5.smt2
+[INFO]   Splitting do_list_4228948 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-do_list_4228948-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-do_list_4228948-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-do_list_4228948-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-do_list_4228948-split-2.smt2
+[INFO]   Splitting clear_bufs_4264032 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-clear_bufs_4264032-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-clear_bufs_4264032-split-1.smt2
+[INFO]   Splitting write_error_4266336 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-write_error_4266336-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-write_error_4266336-split-1.smt2
+[INFO]   Splitting write_buf_4264800 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-write_buf_4264800-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-write_buf_4264800-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-write_buf_4264800-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-write_buf_4264800-split-2.smt2
+[INFO]   Splitting updcrc_4263876 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-updcrc_4263876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-updcrc_4263876-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-updcrc_4263876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-updcrc_4263876-split-2.smt2
+[INFO]   Splitting flush_window_4264608 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-flush_window_4264608-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-flush_window_4264608-split-1.smt2
+[INFO]   Splitting fill_inbuf_4264124 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-fill_inbuf_4264124-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fill_inbuf_4264124-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-fill_inbuf_4264124-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fill_inbuf_4264124-split-2.smt2
+[INFO]   Splitting input_eof_4218720 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-input_eof_4218720-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-input_eof_4218720-split-1.smt2
+[INFO]   Splitting flush_outbuf_4264464 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-flush_outbuf_4264464-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-flush_outbuf_4264464-split-1.smt2
+[INFO]   Splitting rsync_roll_4205104 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-rsync_roll_4205104-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-rsync_roll_4205104-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-rsync_roll_4205104-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-rsync_roll_4205104-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-rsync_roll_4205104-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-rsync_roll_4205104-split-3.smt2
+[INFO]   Splitting fill_window_4204436 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-fill_window_4204436-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fill_window_4204436-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-fill_window_4204436-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fill_window_4204436-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-fill_window_4204436-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-fill_window_4204436-split-3.smt2
+[INFO]   Splitting ct_tally_4249492 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-ct_tally_4249492-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_tally_4249492-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_tally_4249492-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_tally_4249492-split-2.smt2
+[INFO]   Splitting send_bits_4201000 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-send_bits_4201000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-send_bits_4201000-split-1.smt2
+[INFO]   Splitting send_tree_4247520 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-send_tree_4247520-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-send_tree_4247520-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-send_tree_4247520-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-send_tree_4247520-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-send_tree_4247520-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-send_tree_4247520-split-3.smt2
+[INFO]   Splitting send_all_trees_4248480 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-send_all_trees_4248480-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-send_all_trees_4248480-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-send_all_trees_4248480-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-send_all_trees_4248480-split-2.smt2
+[INFO]   Splitting init_block_4243248 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-init_block_4243248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-init_block_4243248-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-init_block_4243248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-init_block_4243248-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-init_block_4243248-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-init_block_4243248-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-init_block_4243248-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-init_block_4243248-split-4.smt2
+[INFO]   Splitting pqdownheap_4243572 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-pqdownheap_4243572-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-pqdownheap_4243572-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-pqdownheap_4243572-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-pqdownheap_4243572-split-2.smt2
+[INFO]   Splitting bi_reverse_4201656 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-bi_reverse_4201656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-bi_reverse_4201656-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-bi_reverse_4201656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-bi_reverse_4201656-split-2.smt2
+[INFO]   Splitting gen_codes_4245376 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-gen_codes_4245376-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_codes_4245376-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_codes_4245376-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_codes_4245376-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_codes_4245376-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_codes_4245376-split-3.smt2
+[INFO]   Splitting gen_bitlen_4244204 into 7 elements
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-5.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-6.smt2
+[INFO]   Generating TV for : simplifyCFG-gen_bitlen_4244204-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-gen_bitlen_4244204-split-7.smt2
+[INFO]   Splitting build_tree_1_4245668 into 5 elements
+[INFO]   Generating TV for : simplifyCFG-build_tree_1_4245668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_tree_1_4245668-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-build_tree_1_4245668-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_tree_1_4245668-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-build_tree_1_4245668-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_tree_1_4245668-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-build_tree_1_4245668-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_tree_1_4245668-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-build_tree_1_4245668-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_tree_1_4245668-split-5.smt2
+[INFO]   Splitting bi_windup_4201736 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-bi_windup_4201736-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-bi_windup_4201736-split-1.smt2
+[INFO]   Splitting set_file_type_4251112 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-set_file_type_4251112-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-set_file_type_4251112-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-set_file_type_4251112-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-set_file_type_4251112-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-set_file_type_4251112-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-set_file_type_4251112-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-set_file_type_4251112-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-set_file_type_4251112-split-4.smt2
+[INFO]   Splitting compress_block_4250424 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-compress_block_4250424-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-compress_block_4250424-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-compress_block_4250424-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-compress_block_4250424-split-2.smt2
+[INFO]   Splitting scan_tree_4246884 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-scan_tree_4246884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-scan_tree_4246884-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-scan_tree_4246884-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-scan_tree_4246884-split-2.smt2
+[INFO]   Splitting build_bl_tree_4248240 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-build_bl_tree_4248240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_bl_tree_4248240-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-build_bl_tree_4248240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-build_bl_tree_4248240-split-2.smt2
+[INFO]   Splitting copy_block_4202240 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-copy_block_4202240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-copy_block_4202240-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-copy_block_4202240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-copy_block_4202240-split-2.smt2
+[INFO]   Splitting flush_block_4248696 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-flush_block_4248696-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-flush_block_4248696-split-1.smt2
+[INFO]   Splitting longest_match_4203704 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-longest_match_4203704-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-longest_match_4203704-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-longest_match_4203704-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-longest_match_4203704-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-longest_match_4203704-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-longest_match_4203704-split-3.smt2
+[INFO]   Splitting deflate_fast_4205496 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-deflate_fast_4205496-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_fast_4205496-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-deflate_fast_4205496-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_fast_4205496-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-deflate_fast_4205496-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_fast_4205496-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-deflate_fast_4205496-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_fast_4205496-split-4.smt2
+[INFO]   Splitting deflate_4207060 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-deflate_4207060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_4207060-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-deflate_4207060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_4207060-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-deflate_4207060-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_4207060-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-deflate_4207060-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-deflate_4207060-split-4.smt2
+[INFO]   Splitting error_4265960 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-error_4265960-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-error_4265960-split-1.smt2
+[INFO]   Splitting lm_init_4203052 into 3 elements
+[INFO]   Generating TV for : simplifyCFG-lm_init_4203052-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-lm_init_4203052-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-lm_init_4203052-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-lm_init_4203052-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-lm_init_4203052-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-lm_init_4203052-split-3.smt2
+[INFO]   Splitting base_name_4265072 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-base_name_4265072-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-base_name_4265072-split-1.smt2
+[INFO]   Splitting bi_init_4200900 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-bi_init_4200900-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-bi_init_4200900-split-1.smt2
+[INFO]   Splitting ct_init_4242108 into 13 elements
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-5.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-6.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-7.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-8
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-8.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-9
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-9.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-10
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-10.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-11
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-11.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-12
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-12.smt2
+[INFO]   Generating TV for : simplifyCFG-ct_init_4242108-split-13
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-ct_init_4242108-split-13.smt2
+[INFO]   Splitting zip_4267252 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-zip_4267252-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-zip_4267252-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-zip_4267252-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-zip_4267252-split-2.smt2
+[INFO]   Splitting check_zipfile_4260636 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-check_zipfile_4260636-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-check_zipfile_4260636-split-1.smt2
+[INFO]   Splitting get_method_4224656 into 6 elements
+[INFO]   Generating TV for : simplifyCFG-get_method_4224656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_method_4224656-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-get_method_4224656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_method_4224656-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-get_method_4224656-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_method_4224656-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-get_method_4224656-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_method_4224656-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-get_method_4224656-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_method_4224656-split-5.smt2
+[INFO]   Generating TV for : simplifyCFG-get_method_4224656-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_method_4224656-split-6.smt2
+[INFO]   Splitting treat_stdin_4218876 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-treat_stdin_4218876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-treat_stdin_4218876-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-treat_stdin_4218876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-treat_stdin_4218876-split-2.smt2
+[INFO]   Splitting reset_times_4232140 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-reset_times_4232140-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-reset_times_4232140-split-1.smt2
+[INFO]   Splitting copy_stat_4232392 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-copy_stat_4232392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-copy_stat_4232392-split-1.smt2
+[INFO]   Splitting do_stat_4222792 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-do_stat_4222792-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-do_stat_4222792-split-1.smt2
+[INFO]   Splitting strlwr_4264928 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-strlwr_4264928-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-strlwr_4264928-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-strlwr_4264928-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-strlwr_4264928-split-2.smt2
+[INFO]   Splitting get_suffix_4222892 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-get_suffix_4222892-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_suffix_4222892-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-get_suffix_4222892-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_suffix_4222892-split-2.smt2
+[INFO]   Splitting get_istat_4223248 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-get_istat_4223248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_istat_4223248-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-get_istat_4223248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-get_istat_4223248-split-2.smt2
+[INFO]   Splitting make_ofname_4223884 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-make_ofname_4223884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-make_ofname_4223884-split-1.smt2
+[INFO]   Splitting treat_dir_4233004 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-treat_dir_4233004-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-treat_dir_4233004-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-treat_dir_4233004-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-treat_dir_4233004-split-2.smt2
+[INFO]   Splitting same_file_4230448 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-same_file_4230448-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-same_file_4230448-split-1.smt2
+[INFO]   Splitting name_too_long_4230528 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-name_too_long_4230528-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-name_too_long_4230528-split-1.smt2
+[INFO]   Splitting shorten_name_4230772 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-shorten_name_4230772-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-shorten_name_4230772-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-shorten_name_4230772-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-shorten_name_4230772-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-shorten_name_4230772-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-shorten_name_4230772-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-shorten_name_4230772-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-shorten_name_4230772-split-4.smt2
+[INFO]   Splitting rpmatch_4270664 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-rpmatch_4270664-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-rpmatch_4270664-split-1.smt2
+[INFO]   Splitting yesno_4267060 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-yesno_4267060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-yesno_4267060-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-yesno_4267060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-yesno_4267060-split-2.smt2
+[INFO]   Splitting check_ofname_4231392 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-check_ofname_4231392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-check_ofname_4231392-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-check_ofname_4231392-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-check_ofname_4231392-split-2.smt2
+[INFO]   Splitting create_outfile_4222280 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-create_outfile_4222280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-create_outfile_4222280-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-create_outfile_4222280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-create_outfile_4222280-split-2.smt2
+[INFO]   Splitting treat_file_4220036 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-treat_file_4220036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-treat_file_4220036-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-treat_file_4220036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-treat_file_4220036-split-2.smt2
+[INFO]   Splitting license_4216036 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-license_4216036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-license_4216036-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-license_4216036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-license_4216036-split-2.smt2
+[INFO]   Splitting xmalloc_4267000 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-xmalloc_4267000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-xmalloc_4267000-split-1.smt2
+[INFO]   Splitting add_envopt_4265312 into 5 elements
+[INFO]   Generating TV for : simplifyCFG-add_envopt_4265312-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-add_envopt_4265312-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-add_envopt_4265312-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-add_envopt_4265312-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-add_envopt_4265312-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-add_envopt_4265312-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-add_envopt_4265312-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-add_envopt_4265312-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-add_envopt_4265312-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-add_envopt_4265312-split-5.smt2
+[INFO]   Splitting usage_4215856 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-usage_4215856-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-usage_4215856-split-1.smt2
+[INFO]   Splitting help_4215916 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-help_4215916-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-help_4215916-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-help_4215916-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-help_4215916-split-2.smt2
+[INFO]   Splitting exchange_4209412 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-exchange_4209412-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-exchange_4209412-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-exchange_4209412-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-exchange_4209412-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-exchange_4209412-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-exchange_4209412-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-exchange_4209412-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-exchange_4209412-split-4.smt2
+[INFO]   Splitting _getopt_initialize_4210016 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-_getopt_initialize_4210016-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_initialize_4210016-split-1.smt2
+[INFO]   Splitting my_index_4209324 into 2 elements
+[INFO]   Generating TV for : simplifyCFG-my_index_4209324-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-my_index_4209324-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-my_index_4209324-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-my_index_4209324-split-2.smt2
+[INFO]   Splitting _getopt_internal_4210280 into 6 elements
+[INFO]   Generating TV for : simplifyCFG-_getopt_internal_4210280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_internal_4210280-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-_getopt_internal_4210280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_internal_4210280-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-_getopt_internal_4210280-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_internal_4210280-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-_getopt_internal_4210280-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_internal_4210280-split-4.smt2
+[INFO]   Generating TV for : simplifyCFG-_getopt_internal_4210280-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_internal_4210280-split-5.smt2
+[INFO]   Generating TV for : simplifyCFG-_getopt_internal_4210280-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-_getopt_internal_4210280-split-6.smt2
+[INFO]   Splitting getopt_long_4270764 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-getopt_long_4270764-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-getopt_long_4270764-split-1.smt2
+[INFO]   Splitting version_4216152 into 1 elements
+[INFO]   Generating TV for : simplifyCFG-version_4216152-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-version_4216152-split-1.smt2
+[INFO]   Splitting main_4216400 into 4 elements
+[INFO]   Generating TV for : simplifyCFG-main_4216400-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-main_4216400-split-1.smt2
+[INFO]   Generating TV for : simplifyCFG-main_4216400-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-main_4216400-split-2.smt2
+[INFO]   Generating TV for : simplifyCFG-main_4216400-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-main_4216400-split-3.smt2
+[INFO]   Generating TV for : simplifyCFG-main_4216400-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/simplifyCFG-main_4216400-split-4.smt2
+[INFO]   Splitting display_ratio_4266440 into 1 elements
+[INFO]   Generating TV for : DSA-display_ratio_4266440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-display_ratio_4266440-split-1.smt2
+[INFO]   Splitting progerror_4216284 into 1 elements
+[INFO]   Generating TV for : DSA-progerror_4216284-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-progerror_4216284-split-1.smt2
+[INFO]   Splitting do_exit_4233440 into 1 elements
+[INFO]   Generating TV for : DSA-do_exit_4233440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-do_exit_4233440-split-1.smt2
+[INFO]   Splitting xunlink_4265136 into 1 elements
+[INFO]   Generating TV for : DSA-xunlink_4265136-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-xunlink_4265136-split-1.smt2
+[INFO]   Splitting do_remove_4233600 into 1 elements
+[INFO]   Generating TV for : DSA-do_remove_4233600-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-do_remove_4233600-split-1.smt2
+[INFO]   Splitting abort_gzip_4233668 into 1 elements
+[INFO]   Generating TV for : DSA-abort_gzip_4233668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-abort_gzip_4233668-split-1.smt2
+[INFO]   Splitting read_error_4266180 into 1 elements
+[INFO]   Generating TV for : DSA-read_error_4266180-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-read_error_4266180-split-1.smt2
+[INFO]   Splitting fprint_off_4266544 into 5 elements
+[INFO]   Generating TV for : DSA-fprint_off_4266544-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fprint_off_4266544-split-1.smt2
+[INFO]   Generating TV for : DSA-fprint_off_4266544-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fprint_off_4266544-split-2.smt2
+[INFO]   Generating TV for : DSA-fprint_off_4266544-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fprint_off_4266544-split-3.smt2
+[INFO]   Generating TV for : DSA-fprint_off_4266544-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fprint_off_4266544-split-4.smt2
+[INFO]   Generating TV for : DSA-fprint_off_4266544-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fprint_off_4266544-split-5.smt2
+[INFO]   Splitting do_list_4228948 into 2 elements
+[INFO]   Generating TV for : DSA-do_list_4228948-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-do_list_4228948-split-1.smt2
+[INFO]   Generating TV for : DSA-do_list_4228948-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-do_list_4228948-split-2.smt2
+[INFO]   Splitting clear_bufs_4264032 into 1 elements
+[INFO]   Generating TV for : DSA-clear_bufs_4264032-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-clear_bufs_4264032-split-1.smt2
+[INFO]   Splitting write_error_4266336 into 1 elements
+[INFO]   Generating TV for : DSA-write_error_4266336-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-write_error_4266336-split-1.smt2
+[INFO]   Splitting write_buf_4264800 into 2 elements
+[INFO]   Generating TV for : DSA-write_buf_4264800-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-write_buf_4264800-split-1.smt2
+[INFO]   Generating TV for : DSA-write_buf_4264800-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-write_buf_4264800-split-2.smt2
+[INFO]   Splitting updcrc_4263876 into 2 elements
+[INFO]   Generating TV for : DSA-updcrc_4263876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-updcrc_4263876-split-1.smt2
+[INFO]   Generating TV for : DSA-updcrc_4263876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-updcrc_4263876-split-2.smt2
+[INFO]   Splitting flush_window_4264608 into 1 elements
+[INFO]   Generating TV for : DSA-flush_window_4264608-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-flush_window_4264608-split-1.smt2
+[INFO]   Splitting fill_inbuf_4264124 into 2 elements
+[INFO]   Generating TV for : DSA-fill_inbuf_4264124-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fill_inbuf_4264124-split-1.smt2
+[INFO]   Generating TV for : DSA-fill_inbuf_4264124-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fill_inbuf_4264124-split-2.smt2
+[INFO]   Splitting input_eof_4218720 into 1 elements
+[INFO]   Generating TV for : DSA-input_eof_4218720-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-input_eof_4218720-split-1.smt2
+[INFO]   Splitting flush_outbuf_4264464 into 1 elements
+[INFO]   Generating TV for : DSA-flush_outbuf_4264464-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-flush_outbuf_4264464-split-1.smt2
+[INFO]   Splitting rsync_roll_4205104 into 3 elements
+[INFO]   Generating TV for : DSA-rsync_roll_4205104-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-rsync_roll_4205104-split-1.smt2
+[INFO]   Generating TV for : DSA-rsync_roll_4205104-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-rsync_roll_4205104-split-2.smt2
+[INFO]   Generating TV for : DSA-rsync_roll_4205104-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-rsync_roll_4205104-split-3.smt2
+[INFO]   Splitting fill_window_4204436 into 3 elements
+[INFO]   Generating TV for : DSA-fill_window_4204436-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fill_window_4204436-split-1.smt2
+[INFO]   Generating TV for : DSA-fill_window_4204436-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fill_window_4204436-split-2.smt2
+[INFO]   Generating TV for : DSA-fill_window_4204436-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-fill_window_4204436-split-3.smt2
+[INFO]   Splitting ct_tally_4249492 into 2 elements
+[INFO]   Generating TV for : DSA-ct_tally_4249492-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_tally_4249492-split-1.smt2
+[INFO]   Generating TV for : DSA-ct_tally_4249492-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_tally_4249492-split-2.smt2
+[INFO]   Splitting send_bits_4201000 into 1 elements
+[INFO]   Generating TV for : DSA-send_bits_4201000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-send_bits_4201000-split-1.smt2
+[INFO]   Splitting send_tree_4247520 into 3 elements
+[INFO]   Generating TV for : DSA-send_tree_4247520-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-send_tree_4247520-split-1.smt2
+[INFO]   Generating TV for : DSA-send_tree_4247520-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-send_tree_4247520-split-2.smt2
+[INFO]   Generating TV for : DSA-send_tree_4247520-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-send_tree_4247520-split-3.smt2
+[INFO]   Splitting send_all_trees_4248480 into 2 elements
+[INFO]   Generating TV for : DSA-send_all_trees_4248480-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-send_all_trees_4248480-split-1.smt2
+[INFO]   Generating TV for : DSA-send_all_trees_4248480-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-send_all_trees_4248480-split-2.smt2
+[INFO]   Splitting init_block_4243248 into 4 elements
+[INFO]   Generating TV for : DSA-init_block_4243248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-init_block_4243248-split-1.smt2
+[INFO]   Generating TV for : DSA-init_block_4243248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-init_block_4243248-split-2.smt2
+[INFO]   Generating TV for : DSA-init_block_4243248-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-init_block_4243248-split-3.smt2
+[INFO]   Generating TV for : DSA-init_block_4243248-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-init_block_4243248-split-4.smt2
+[INFO]   Splitting pqdownheap_4243572 into 2 elements
+[INFO]   Generating TV for : DSA-pqdownheap_4243572-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-pqdownheap_4243572-split-1.smt2
+[INFO]   Generating TV for : DSA-pqdownheap_4243572-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-pqdownheap_4243572-split-2.smt2
+[INFO]   Splitting bi_reverse_4201656 into 2 elements
+[INFO]   Generating TV for : DSA-bi_reverse_4201656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-bi_reverse_4201656-split-1.smt2
+[INFO]   Generating TV for : DSA-bi_reverse_4201656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-bi_reverse_4201656-split-2.smt2
+[INFO]   Splitting gen_codes_4245376 into 3 elements
+[INFO]   Generating TV for : DSA-gen_codes_4245376-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_codes_4245376-split-1.smt2
+[INFO]   Generating TV for : DSA-gen_codes_4245376-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_codes_4245376-split-2.smt2
+[INFO]   Generating TV for : DSA-gen_codes_4245376-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_codes_4245376-split-3.smt2
+[INFO]   Splitting gen_bitlen_4244204 into 7 elements
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-1.smt2
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-2.smt2
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-3.smt2
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-4.smt2
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-5.smt2
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-6.smt2
+[INFO]   Generating TV for : DSA-gen_bitlen_4244204-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-gen_bitlen_4244204-split-7.smt2
+[INFO]   Splitting build_tree_1_4245668 into 5 elements
+[INFO]   Generating TV for : DSA-build_tree_1_4245668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_tree_1_4245668-split-1.smt2
+[INFO]   Generating TV for : DSA-build_tree_1_4245668-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_tree_1_4245668-split-2.smt2
+[INFO]   Generating TV for : DSA-build_tree_1_4245668-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_tree_1_4245668-split-3.smt2
+[INFO]   Generating TV for : DSA-build_tree_1_4245668-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_tree_1_4245668-split-4.smt2
+[INFO]   Generating TV for : DSA-build_tree_1_4245668-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_tree_1_4245668-split-5.smt2
+[INFO]   Splitting bi_windup_4201736 into 1 elements
+[INFO]   Generating TV for : DSA-bi_windup_4201736-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-bi_windup_4201736-split-1.smt2
+[INFO]   Splitting set_file_type_4251112 into 4 elements
+[INFO]   Generating TV for : DSA-set_file_type_4251112-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-set_file_type_4251112-split-1.smt2
+[INFO]   Generating TV for : DSA-set_file_type_4251112-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-set_file_type_4251112-split-2.smt2
+[INFO]   Generating TV for : DSA-set_file_type_4251112-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-set_file_type_4251112-split-3.smt2
+[INFO]   Generating TV for : DSA-set_file_type_4251112-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-set_file_type_4251112-split-4.smt2
+[INFO]   Splitting compress_block_4250424 into 2 elements
+[INFO]   Generating TV for : DSA-compress_block_4250424-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-compress_block_4250424-split-1.smt2
+[INFO]   Generating TV for : DSA-compress_block_4250424-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-compress_block_4250424-split-2.smt2
+[INFO]   Splitting scan_tree_4246884 into 2 elements
+[INFO]   Generating TV for : DSA-scan_tree_4246884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-scan_tree_4246884-split-1.smt2
+[INFO]   Generating TV for : DSA-scan_tree_4246884-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-scan_tree_4246884-split-2.smt2
+[INFO]   Splitting build_bl_tree_4248240 into 2 elements
+[INFO]   Generating TV for : DSA-build_bl_tree_4248240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_bl_tree_4248240-split-1.smt2
+[INFO]   Generating TV for : DSA-build_bl_tree_4248240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-build_bl_tree_4248240-split-2.smt2
+[INFO]   Splitting copy_block_4202240 into 2 elements
+[INFO]   Generating TV for : DSA-copy_block_4202240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-copy_block_4202240-split-1.smt2
+[INFO]   Generating TV for : DSA-copy_block_4202240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-copy_block_4202240-split-2.smt2
+[INFO]   Splitting flush_block_4248696 into 1 elements
+[INFO]   Generating TV for : DSA-flush_block_4248696-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-flush_block_4248696-split-1.smt2
+[INFO]   Splitting longest_match_4203704 into 3 elements
+[INFO]   Generating TV for : DSA-longest_match_4203704-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-longest_match_4203704-split-1.smt2
+[INFO]   Generating TV for : DSA-longest_match_4203704-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-longest_match_4203704-split-2.smt2
+[INFO]   Generating TV for : DSA-longest_match_4203704-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-longest_match_4203704-split-3.smt2
+[INFO]   Splitting deflate_fast_4205496 into 4 elements
+[INFO]   Generating TV for : DSA-deflate_fast_4205496-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_fast_4205496-split-1.smt2
+[INFO]   Generating TV for : DSA-deflate_fast_4205496-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_fast_4205496-split-2.smt2
+[INFO]   Generating TV for : DSA-deflate_fast_4205496-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_fast_4205496-split-3.smt2
+[INFO]   Generating TV for : DSA-deflate_fast_4205496-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_fast_4205496-split-4.smt2
+[INFO]   Splitting deflate_4207060 into 4 elements
+[INFO]   Generating TV for : DSA-deflate_4207060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_4207060-split-1.smt2
+[INFO]   Generating TV for : DSA-deflate_4207060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_4207060-split-2.smt2
+[INFO]   Generating TV for : DSA-deflate_4207060-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_4207060-split-3.smt2
+[INFO]   Generating TV for : DSA-deflate_4207060-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-deflate_4207060-split-4.smt2
+[INFO]   Splitting error_4265960 into 1 elements
+[INFO]   Generating TV for : DSA-error_4265960-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-error_4265960-split-1.smt2
+[INFO]   Splitting lm_init_4203052 into 3 elements
+[INFO]   Generating TV for : DSA-lm_init_4203052-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-lm_init_4203052-split-1.smt2
+[INFO]   Generating TV for : DSA-lm_init_4203052-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-lm_init_4203052-split-2.smt2
+[INFO]   Generating TV for : DSA-lm_init_4203052-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-lm_init_4203052-split-3.smt2
+[INFO]   Splitting base_name_4265072 into 1 elements
+[INFO]   Generating TV for : DSA-base_name_4265072-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-base_name_4265072-split-1.smt2
+[INFO]   Splitting bi_init_4200900 into 1 elements
+[INFO]   Generating TV for : DSA-bi_init_4200900-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-bi_init_4200900-split-1.smt2
+[INFO]   Splitting ct_init_4242108 into 13 elements
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-1.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-2.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-3.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-4.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-5.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-6.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-7.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-8
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-8.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-9
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-9.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-10
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-10.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-11
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-11.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-12
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-12.smt2
+[INFO]   Generating TV for : DSA-ct_init_4242108-split-13
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-ct_init_4242108-split-13.smt2
+[INFO]   Splitting zip_4267252 into 2 elements
+[INFO]   Generating TV for : DSA-zip_4267252-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-zip_4267252-split-1.smt2
+[INFO]   Generating TV for : DSA-zip_4267252-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-zip_4267252-split-2.smt2
+[INFO]   Splitting check_zipfile_4260636 into 1 elements
+[INFO]   Generating TV for : DSA-check_zipfile_4260636-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-check_zipfile_4260636-split-1.smt2
+[INFO]   Splitting get_method_4224656 into 6 elements
+[INFO]   Generating TV for : DSA-get_method_4224656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_method_4224656-split-1.smt2
+[INFO]   Generating TV for : DSA-get_method_4224656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_method_4224656-split-2.smt2
+[INFO]   Generating TV for : DSA-get_method_4224656-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_method_4224656-split-3.smt2
+[INFO]   Generating TV for : DSA-get_method_4224656-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_method_4224656-split-4.smt2
+[INFO]   Generating TV for : DSA-get_method_4224656-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_method_4224656-split-5.smt2
+[INFO]   Generating TV for : DSA-get_method_4224656-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_method_4224656-split-6.smt2
+[INFO]   Splitting treat_stdin_4218876 into 2 elements
+[INFO]   Generating TV for : DSA-treat_stdin_4218876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-treat_stdin_4218876-split-1.smt2
+[INFO]   Generating TV for : DSA-treat_stdin_4218876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-treat_stdin_4218876-split-2.smt2
+[INFO]   Splitting reset_times_4232140 into 1 elements
+[INFO]   Generating TV for : DSA-reset_times_4232140-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-reset_times_4232140-split-1.smt2
+[INFO]   Splitting copy_stat_4232392 into 1 elements
+[INFO]   Generating TV for : DSA-copy_stat_4232392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-copy_stat_4232392-split-1.smt2
+[INFO]   Splitting do_stat_4222792 into 1 elements
+[INFO]   Generating TV for : DSA-do_stat_4222792-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-do_stat_4222792-split-1.smt2
+[INFO]   Splitting strlwr_4264928 into 2 elements
+[INFO]   Generating TV for : DSA-strlwr_4264928-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-strlwr_4264928-split-1.smt2
+[INFO]   Generating TV for : DSA-strlwr_4264928-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-strlwr_4264928-split-2.smt2
+[INFO]   Splitting get_suffix_4222892 into 2 elements
+[INFO]   Generating TV for : DSA-get_suffix_4222892-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_suffix_4222892-split-1.smt2
+[INFO]   Generating TV for : DSA-get_suffix_4222892-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_suffix_4222892-split-2.smt2
+[INFO]   Splitting get_istat_4223248 into 2 elements
+[INFO]   Generating TV for : DSA-get_istat_4223248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_istat_4223248-split-1.smt2
+[INFO]   Generating TV for : DSA-get_istat_4223248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-get_istat_4223248-split-2.smt2
+[INFO]   Splitting make_ofname_4223884 into 1 elements
+[INFO]   Generating TV for : DSA-make_ofname_4223884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-make_ofname_4223884-split-1.smt2
+[INFO]   Splitting treat_dir_4233004 into 2 elements
+[INFO]   Generating TV for : DSA-treat_dir_4233004-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-treat_dir_4233004-split-1.smt2
+[INFO]   Generating TV for : DSA-treat_dir_4233004-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-treat_dir_4233004-split-2.smt2
+[INFO]   Splitting same_file_4230448 into 1 elements
+[INFO]   Generating TV for : DSA-same_file_4230448-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-same_file_4230448-split-1.smt2
+[INFO]   Splitting name_too_long_4230528 into 1 elements
+[INFO]   Generating TV for : DSA-name_too_long_4230528-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-name_too_long_4230528-split-1.smt2
+[INFO]   Splitting shorten_name_4230772 into 4 elements
+[INFO]   Generating TV for : DSA-shorten_name_4230772-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-shorten_name_4230772-split-1.smt2
+[INFO]   Generating TV for : DSA-shorten_name_4230772-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-shorten_name_4230772-split-2.smt2
+[INFO]   Generating TV for : DSA-shorten_name_4230772-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-shorten_name_4230772-split-3.smt2
+[INFO]   Generating TV for : DSA-shorten_name_4230772-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-shorten_name_4230772-split-4.smt2
+[INFO]   Splitting rpmatch_4270664 into 1 elements
+[INFO]   Generating TV for : DSA-rpmatch_4270664-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-rpmatch_4270664-split-1.smt2
+[INFO]   Splitting yesno_4267060 into 2 elements
+[INFO]   Generating TV for : DSA-yesno_4267060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-yesno_4267060-split-1.smt2
+[INFO]   Generating TV for : DSA-yesno_4267060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-yesno_4267060-split-2.smt2
+[INFO]   Splitting check_ofname_4231392 into 2 elements
+[INFO]   Generating TV for : DSA-check_ofname_4231392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-check_ofname_4231392-split-1.smt2
+[INFO]   Generating TV for : DSA-check_ofname_4231392-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-check_ofname_4231392-split-2.smt2
+[INFO]   Splitting create_outfile_4222280 into 2 elements
+[INFO]   Generating TV for : DSA-create_outfile_4222280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-create_outfile_4222280-split-1.smt2
+[INFO]   Generating TV for : DSA-create_outfile_4222280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-create_outfile_4222280-split-2.smt2
+[INFO]   Splitting treat_file_4220036 into 2 elements
+[INFO]   Generating TV for : DSA-treat_file_4220036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-treat_file_4220036-split-1.smt2
+[INFO]   Generating TV for : DSA-treat_file_4220036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-treat_file_4220036-split-2.smt2
+[INFO]   Splitting license_4216036 into 2 elements
+[INFO]   Generating TV for : DSA-license_4216036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-license_4216036-split-1.smt2
+[INFO]   Generating TV for : DSA-license_4216036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-license_4216036-split-2.smt2
+[INFO]   Splitting xmalloc_4267000 into 1 elements
+[INFO]   Generating TV for : DSA-xmalloc_4267000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-xmalloc_4267000-split-1.smt2
+[INFO]   Splitting add_envopt_4265312 into 5 elements
+[INFO]   Generating TV for : DSA-add_envopt_4265312-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-add_envopt_4265312-split-1.smt2
+[INFO]   Generating TV for : DSA-add_envopt_4265312-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-add_envopt_4265312-split-2.smt2
+[INFO]   Generating TV for : DSA-add_envopt_4265312-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-add_envopt_4265312-split-3.smt2
+[INFO]   Generating TV for : DSA-add_envopt_4265312-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-add_envopt_4265312-split-4.smt2
+[INFO]   Generating TV for : DSA-add_envopt_4265312-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-add_envopt_4265312-split-5.smt2
+[INFO]   Splitting usage_4215856 into 1 elements
+[INFO]   Generating TV for : DSA-usage_4215856-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-usage_4215856-split-1.smt2
+[INFO]   Splitting help_4215916 into 2 elements
+[INFO]   Generating TV for : DSA-help_4215916-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-help_4215916-split-1.smt2
+[INFO]   Generating TV for : DSA-help_4215916-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-help_4215916-split-2.smt2
+[INFO]   Splitting exchange_4209412 into 4 elements
+[INFO]   Generating TV for : DSA-exchange_4209412-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-exchange_4209412-split-1.smt2
+[INFO]   Generating TV for : DSA-exchange_4209412-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-exchange_4209412-split-2.smt2
+[INFO]   Generating TV for : DSA-exchange_4209412-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-exchange_4209412-split-3.smt2
+[INFO]   Generating TV for : DSA-exchange_4209412-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-exchange_4209412-split-4.smt2
+[INFO]   Splitting _getopt_initialize_4210016 into 1 elements
+[INFO]   Generating TV for : DSA-_getopt_initialize_4210016-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_initialize_4210016-split-1.smt2
+[INFO]   Splitting my_index_4209324 into 2 elements
+[INFO]   Generating TV for : DSA-my_index_4209324-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-my_index_4209324-split-1.smt2
+[INFO]   Generating TV for : DSA-my_index_4209324-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-my_index_4209324-split-2.smt2
+[INFO]   Splitting _getopt_internal_4210280 into 6 elements
+[INFO]   Generating TV for : DSA-_getopt_internal_4210280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_internal_4210280-split-1.smt2
+[INFO]   Generating TV for : DSA-_getopt_internal_4210280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_internal_4210280-split-2.smt2
+[INFO]   Generating TV for : DSA-_getopt_internal_4210280-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_internal_4210280-split-3.smt2
+[INFO]   Generating TV for : DSA-_getopt_internal_4210280-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_internal_4210280-split-4.smt2
+[INFO]   Generating TV for : DSA-_getopt_internal_4210280-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_internal_4210280-split-5.smt2
+[INFO]   Generating TV for : DSA-_getopt_internal_4210280-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-_getopt_internal_4210280-split-6.smt2
+[INFO]   Splitting getopt_long_4270764 into 1 elements
+[INFO]   Generating TV for : DSA-getopt_long_4270764-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-getopt_long_4270764-split-1.smt2
+[INFO]   Splitting version_4216152 into 1 elements
+[INFO]   Generating TV for : DSA-version_4216152-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-version_4216152-split-1.smt2
+[INFO]   Splitting main_4216400 into 4 elements
+[INFO]   Generating TV for : DSA-main_4216400-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-main_4216400-split-1.smt2
+[INFO]   Generating TV for : DSA-main_4216400-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-main_4216400-split-2.smt2
+[INFO]   Generating TV for : DSA-main_4216400-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-main_4216400-split-3.smt2
+[INFO]   Generating TV for : DSA-main_4216400-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/DSA-main_4216400-split-4.smt2
+[INFO]   Splitting display_ratio_4266440 into 1 elements
+[INFO]   Generating TV for : CopyProp-display_ratio_4266440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-display_ratio_4266440-split-1.smt2
+[INFO]   Splitting progerror_4216284 into 1 elements
+[INFO]   Generating TV for : CopyProp-progerror_4216284-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-progerror_4216284-split-1.smt2
+[INFO]   Splitting do_exit_4233440 into 1 elements
+[INFO]   Generating TV for : CopyProp-do_exit_4233440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-do_exit_4233440-split-1.smt2
+[INFO]   Splitting xunlink_4265136 into 1 elements
+[INFO]   Generating TV for : CopyProp-xunlink_4265136-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-xunlink_4265136-split-1.smt2
+[INFO]   Splitting do_remove_4233600 into 1 elements
+[INFO]   Generating TV for : CopyProp-do_remove_4233600-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-do_remove_4233600-split-1.smt2
+[INFO]   Splitting abort_gzip_4233668 into 1 elements
+[INFO]   Generating TV for : CopyProp-abort_gzip_4233668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-abort_gzip_4233668-split-1.smt2
+[INFO]   Splitting read_error_4266180 into 1 elements
+[INFO]   Generating TV for : CopyProp-read_error_4266180-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-read_error_4266180-split-1.smt2
+[INFO]   Splitting fprint_off_4266544 into 5 elements
+[INFO]   Generating TV for : CopyProp-fprint_off_4266544-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fprint_off_4266544-split-1.smt2
+[INFO]   Generating TV for : CopyProp-fprint_off_4266544-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fprint_off_4266544-split-2.smt2
+[INFO]   Generating TV for : CopyProp-fprint_off_4266544-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fprint_off_4266544-split-3.smt2
+[INFO]   Generating TV for : CopyProp-fprint_off_4266544-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fprint_off_4266544-split-4.smt2
+[INFO]   Generating TV for : CopyProp-fprint_off_4266544-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fprint_off_4266544-split-5.smt2
+[INFO]   Splitting do_list_4228948 into 2 elements
+[INFO]   Generating TV for : CopyProp-do_list_4228948-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-do_list_4228948-split-1.smt2
+[INFO]   Generating TV for : CopyProp-do_list_4228948-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-do_list_4228948-split-2.smt2
+[INFO]   Splitting clear_bufs_4264032 into 1 elements
+[INFO]   Generating TV for : CopyProp-clear_bufs_4264032-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-clear_bufs_4264032-split-1.smt2
+[INFO]   Splitting write_error_4266336 into 1 elements
+[INFO]   Generating TV for : CopyProp-write_error_4266336-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-write_error_4266336-split-1.smt2
+[INFO]   Splitting write_buf_4264800 into 2 elements
+[INFO]   Generating TV for : CopyProp-write_buf_4264800-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-write_buf_4264800-split-1.smt2
+[INFO]   Generating TV for : CopyProp-write_buf_4264800-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-write_buf_4264800-split-2.smt2
+[INFO]   Splitting updcrc_4263876 into 2 elements
+[INFO]   Generating TV for : CopyProp-updcrc_4263876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-updcrc_4263876-split-1.smt2
+[INFO]   Generating TV for : CopyProp-updcrc_4263876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-updcrc_4263876-split-2.smt2
+[INFO]   Splitting flush_window_4264608 into 1 elements
+[INFO]   Generating TV for : CopyProp-flush_window_4264608-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-flush_window_4264608-split-1.smt2
+[INFO]   Splitting fill_inbuf_4264124 into 2 elements
+[INFO]   Generating TV for : CopyProp-fill_inbuf_4264124-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fill_inbuf_4264124-split-1.smt2
+[INFO]   Generating TV for : CopyProp-fill_inbuf_4264124-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fill_inbuf_4264124-split-2.smt2
+[INFO]   Splitting input_eof_4218720 into 1 elements
+[INFO]   Generating TV for : CopyProp-input_eof_4218720-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-input_eof_4218720-split-1.smt2
+[INFO]   Splitting flush_outbuf_4264464 into 1 elements
+[INFO]   Generating TV for : CopyProp-flush_outbuf_4264464-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-flush_outbuf_4264464-split-1.smt2
+[INFO]   Splitting rsync_roll_4205104 into 3 elements
+[INFO]   Generating TV for : CopyProp-rsync_roll_4205104-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-rsync_roll_4205104-split-1.smt2
+[INFO]   Generating TV for : CopyProp-rsync_roll_4205104-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-rsync_roll_4205104-split-2.smt2
+[INFO]   Generating TV for : CopyProp-rsync_roll_4205104-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-rsync_roll_4205104-split-3.smt2
+[INFO]   Splitting fill_window_4204436 into 3 elements
+[INFO]   Generating TV for : CopyProp-fill_window_4204436-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fill_window_4204436-split-1.smt2
+[INFO]   Generating TV for : CopyProp-fill_window_4204436-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fill_window_4204436-split-2.smt2
+[INFO]   Generating TV for : CopyProp-fill_window_4204436-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-fill_window_4204436-split-3.smt2
+[INFO]   Splitting ct_tally_4249492 into 2 elements
+[INFO]   Generating TV for : CopyProp-ct_tally_4249492-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_tally_4249492-split-1.smt2
+[INFO]   Generating TV for : CopyProp-ct_tally_4249492-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_tally_4249492-split-2.smt2
+[INFO]   Splitting send_bits_4201000 into 1 elements
+[INFO]   Generating TV for : CopyProp-send_bits_4201000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-send_bits_4201000-split-1.smt2
+[INFO]   Splitting send_tree_4247520 into 3 elements
+[INFO]   Generating TV for : CopyProp-send_tree_4247520-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-send_tree_4247520-split-1.smt2
+[INFO]   Generating TV for : CopyProp-send_tree_4247520-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-send_tree_4247520-split-2.smt2
+[INFO]   Generating TV for : CopyProp-send_tree_4247520-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-send_tree_4247520-split-3.smt2
+[INFO]   Splitting send_all_trees_4248480 into 2 elements
+[INFO]   Generating TV for : CopyProp-send_all_trees_4248480-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-send_all_trees_4248480-split-1.smt2
+[INFO]   Generating TV for : CopyProp-send_all_trees_4248480-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-send_all_trees_4248480-split-2.smt2
+[INFO]   Splitting init_block_4243248 into 4 elements
+[INFO]   Generating TV for : CopyProp-init_block_4243248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-init_block_4243248-split-1.smt2
+[INFO]   Generating TV for : CopyProp-init_block_4243248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-init_block_4243248-split-2.smt2
+[INFO]   Generating TV for : CopyProp-init_block_4243248-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-init_block_4243248-split-3.smt2
+[INFO]   Generating TV for : CopyProp-init_block_4243248-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-init_block_4243248-split-4.smt2
+[INFO]   Splitting pqdownheap_4243572 into 2 elements
+[INFO]   Generating TV for : CopyProp-pqdownheap_4243572-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-pqdownheap_4243572-split-1.smt2
+[INFO]   Generating TV for : CopyProp-pqdownheap_4243572-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-pqdownheap_4243572-split-2.smt2
+[INFO]   Splitting bi_reverse_4201656 into 2 elements
+[INFO]   Generating TV for : CopyProp-bi_reverse_4201656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-bi_reverse_4201656-split-1.smt2
+[INFO]   Generating TV for : CopyProp-bi_reverse_4201656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-bi_reverse_4201656-split-2.smt2
+[INFO]   Splitting gen_codes_4245376 into 3 elements
+[INFO]   Generating TV for : CopyProp-gen_codes_4245376-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_codes_4245376-split-1.smt2
+[INFO]   Generating TV for : CopyProp-gen_codes_4245376-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_codes_4245376-split-2.smt2
+[INFO]   Generating TV for : CopyProp-gen_codes_4245376-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_codes_4245376-split-3.smt2
+[INFO]   Splitting gen_bitlen_4244204 into 7 elements
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-1.smt2
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-2.smt2
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-3.smt2
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-4.smt2
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-5.smt2
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-6.smt2
+[INFO]   Generating TV for : CopyProp-gen_bitlen_4244204-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-gen_bitlen_4244204-split-7.smt2
+[INFO]   Splitting build_tree_1_4245668 into 5 elements
+[INFO]   Generating TV for : CopyProp-build_tree_1_4245668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_tree_1_4245668-split-1.smt2
+[INFO]   Generating TV for : CopyProp-build_tree_1_4245668-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_tree_1_4245668-split-2.smt2
+[INFO]   Generating TV for : CopyProp-build_tree_1_4245668-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_tree_1_4245668-split-3.smt2
+[INFO]   Generating TV for : CopyProp-build_tree_1_4245668-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_tree_1_4245668-split-4.smt2
+[INFO]   Generating TV for : CopyProp-build_tree_1_4245668-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_tree_1_4245668-split-5.smt2
+[INFO]   Splitting bi_windup_4201736 into 1 elements
+[INFO]   Generating TV for : CopyProp-bi_windup_4201736-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-bi_windup_4201736-split-1.smt2
+[INFO]   Splitting set_file_type_4251112 into 4 elements
+[INFO]   Generating TV for : CopyProp-set_file_type_4251112-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-set_file_type_4251112-split-1.smt2
+[INFO]   Generating TV for : CopyProp-set_file_type_4251112-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-set_file_type_4251112-split-2.smt2
+[INFO]   Generating TV for : CopyProp-set_file_type_4251112-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-set_file_type_4251112-split-3.smt2
+[INFO]   Generating TV for : CopyProp-set_file_type_4251112-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-set_file_type_4251112-split-4.smt2
+[INFO]   Splitting compress_block_4250424 into 2 elements
+[INFO]   Generating TV for : CopyProp-compress_block_4250424-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-compress_block_4250424-split-1.smt2
+[INFO]   Generating TV for : CopyProp-compress_block_4250424-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-compress_block_4250424-split-2.smt2
+[INFO]   Splitting scan_tree_4246884 into 2 elements
+[INFO]   Generating TV for : CopyProp-scan_tree_4246884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-scan_tree_4246884-split-1.smt2
+[INFO]   Generating TV for : CopyProp-scan_tree_4246884-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-scan_tree_4246884-split-2.smt2
+[INFO]   Splitting build_bl_tree_4248240 into 2 elements
+[INFO]   Generating TV for : CopyProp-build_bl_tree_4248240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_bl_tree_4248240-split-1.smt2
+[INFO]   Generating TV for : CopyProp-build_bl_tree_4248240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-build_bl_tree_4248240-split-2.smt2
+[INFO]   Splitting copy_block_4202240 into 2 elements
+[INFO]   Generating TV for : CopyProp-copy_block_4202240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-copy_block_4202240-split-1.smt2
+[INFO]   Generating TV for : CopyProp-copy_block_4202240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-copy_block_4202240-split-2.smt2
+[INFO]   Splitting flush_block_4248696 into 1 elements
+[INFO]   Generating TV for : CopyProp-flush_block_4248696-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-flush_block_4248696-split-1.smt2
+[INFO]   Splitting longest_match_4203704 into 3 elements
+[INFO]   Generating TV for : CopyProp-longest_match_4203704-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-longest_match_4203704-split-1.smt2
+[INFO]   Generating TV for : CopyProp-longest_match_4203704-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-longest_match_4203704-split-2.smt2
+[INFO]   Generating TV for : CopyProp-longest_match_4203704-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-longest_match_4203704-split-3.smt2
+[INFO]   Splitting deflate_fast_4205496 into 4 elements
+[INFO]   Generating TV for : CopyProp-deflate_fast_4205496-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_fast_4205496-split-1.smt2
+[INFO]   Generating TV for : CopyProp-deflate_fast_4205496-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_fast_4205496-split-2.smt2
+[INFO]   Generating TV for : CopyProp-deflate_fast_4205496-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_fast_4205496-split-3.smt2
+[INFO]   Generating TV for : CopyProp-deflate_fast_4205496-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_fast_4205496-split-4.smt2
+[INFO]   Splitting deflate_4207060 into 4 elements
+[INFO]   Generating TV for : CopyProp-deflate_4207060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_4207060-split-1.smt2
+[INFO]   Generating TV for : CopyProp-deflate_4207060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_4207060-split-2.smt2
+[INFO]   Generating TV for : CopyProp-deflate_4207060-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_4207060-split-3.smt2
+[INFO]   Generating TV for : CopyProp-deflate_4207060-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-deflate_4207060-split-4.smt2
+[INFO]   Splitting error_4265960 into 1 elements
+[INFO]   Generating TV for : CopyProp-error_4265960-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-error_4265960-split-1.smt2
+[INFO]   Splitting lm_init_4203052 into 3 elements
+[INFO]   Generating TV for : CopyProp-lm_init_4203052-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-lm_init_4203052-split-1.smt2
+[INFO]   Generating TV for : CopyProp-lm_init_4203052-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-lm_init_4203052-split-2.smt2
+[INFO]   Generating TV for : CopyProp-lm_init_4203052-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-lm_init_4203052-split-3.smt2
+[INFO]   Splitting base_name_4265072 into 1 elements
+[INFO]   Generating TV for : CopyProp-base_name_4265072-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-base_name_4265072-split-1.smt2
+[INFO]   Splitting bi_init_4200900 into 1 elements
+[INFO]   Generating TV for : CopyProp-bi_init_4200900-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-bi_init_4200900-split-1.smt2
+[INFO]   Splitting ct_init_4242108 into 13 elements
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-1.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-2.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-3.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-4.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-5.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-6.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-7.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-8
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-8.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-9
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-9.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-10
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-10.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-11
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-11.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-12
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-12.smt2
+[INFO]   Generating TV for : CopyProp-ct_init_4242108-split-13
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-ct_init_4242108-split-13.smt2
+[INFO]   Splitting zip_4267252 into 2 elements
+[INFO]   Generating TV for : CopyProp-zip_4267252-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-zip_4267252-split-1.smt2
+[INFO]   Generating TV for : CopyProp-zip_4267252-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-zip_4267252-split-2.smt2
+[INFO]   Splitting check_zipfile_4260636 into 1 elements
+[INFO]   Generating TV for : CopyProp-check_zipfile_4260636-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-check_zipfile_4260636-split-1.smt2
+[INFO]   Splitting get_method_4224656 into 6 elements
+[INFO]   Generating TV for : CopyProp-get_method_4224656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_method_4224656-split-1.smt2
+[INFO]   Generating TV for : CopyProp-get_method_4224656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_method_4224656-split-2.smt2
+[INFO]   Generating TV for : CopyProp-get_method_4224656-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_method_4224656-split-3.smt2
+[INFO]   Generating TV for : CopyProp-get_method_4224656-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_method_4224656-split-4.smt2
+[INFO]   Generating TV for : CopyProp-get_method_4224656-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_method_4224656-split-5.smt2
+[INFO]   Generating TV for : CopyProp-get_method_4224656-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_method_4224656-split-6.smt2
+[INFO]   Splitting treat_stdin_4218876 into 2 elements
+[INFO]   Generating TV for : CopyProp-treat_stdin_4218876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-treat_stdin_4218876-split-1.smt2
+[INFO]   Generating TV for : CopyProp-treat_stdin_4218876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-treat_stdin_4218876-split-2.smt2
+[INFO]   Splitting reset_times_4232140 into 1 elements
+[INFO]   Generating TV for : CopyProp-reset_times_4232140-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-reset_times_4232140-split-1.smt2
+[INFO]   Splitting copy_stat_4232392 into 1 elements
+[INFO]   Generating TV for : CopyProp-copy_stat_4232392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-copy_stat_4232392-split-1.smt2
+[INFO]   Splitting do_stat_4222792 into 1 elements
+[INFO]   Generating TV for : CopyProp-do_stat_4222792-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-do_stat_4222792-split-1.smt2
+[INFO]   Splitting strlwr_4264928 into 2 elements
+[INFO]   Generating TV for : CopyProp-strlwr_4264928-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-strlwr_4264928-split-1.smt2
+[INFO]   Generating TV for : CopyProp-strlwr_4264928-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-strlwr_4264928-split-2.smt2
+[INFO]   Splitting get_suffix_4222892 into 2 elements
+[INFO]   Generating TV for : CopyProp-get_suffix_4222892-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_suffix_4222892-split-1.smt2
+[INFO]   Generating TV for : CopyProp-get_suffix_4222892-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_suffix_4222892-split-2.smt2
+[INFO]   Splitting get_istat_4223248 into 2 elements
+[INFO]   Generating TV for : CopyProp-get_istat_4223248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_istat_4223248-split-1.smt2
+[INFO]   Generating TV for : CopyProp-get_istat_4223248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-get_istat_4223248-split-2.smt2
+[INFO]   Splitting make_ofname_4223884 into 1 elements
+[INFO]   Generating TV for : CopyProp-make_ofname_4223884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-make_ofname_4223884-split-1.smt2
+[INFO]   Splitting treat_dir_4233004 into 2 elements
+[INFO]   Generating TV for : CopyProp-treat_dir_4233004-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-treat_dir_4233004-split-1.smt2
+[INFO]   Generating TV for : CopyProp-treat_dir_4233004-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-treat_dir_4233004-split-2.smt2
+[INFO]   Splitting same_file_4230448 into 1 elements
+[INFO]   Generating TV for : CopyProp-same_file_4230448-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-same_file_4230448-split-1.smt2
+[INFO]   Splitting name_too_long_4230528 into 1 elements
+[INFO]   Generating TV for : CopyProp-name_too_long_4230528-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-name_too_long_4230528-split-1.smt2
+[INFO]   Splitting shorten_name_4230772 into 4 elements
+[INFO]   Generating TV for : CopyProp-shorten_name_4230772-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-shorten_name_4230772-split-1.smt2
+[INFO]   Generating TV for : CopyProp-shorten_name_4230772-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-shorten_name_4230772-split-2.smt2
+[INFO]   Generating TV for : CopyProp-shorten_name_4230772-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-shorten_name_4230772-split-3.smt2
+[INFO]   Generating TV for : CopyProp-shorten_name_4230772-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-shorten_name_4230772-split-4.smt2
+[INFO]   Splitting rpmatch_4270664 into 1 elements
+[INFO]   Generating TV for : CopyProp-rpmatch_4270664-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-rpmatch_4270664-split-1.smt2
+[INFO]   Splitting yesno_4267060 into 2 elements
+[INFO]   Generating TV for : CopyProp-yesno_4267060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-yesno_4267060-split-1.smt2
+[INFO]   Generating TV for : CopyProp-yesno_4267060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-yesno_4267060-split-2.smt2
+[INFO]   Splitting check_ofname_4231392 into 2 elements
+[INFO]   Generating TV for : CopyProp-check_ofname_4231392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-check_ofname_4231392-split-1.smt2
+[INFO]   Generating TV for : CopyProp-check_ofname_4231392-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-check_ofname_4231392-split-2.smt2
+[INFO]   Splitting create_outfile_4222280 into 2 elements
+[INFO]   Generating TV for : CopyProp-create_outfile_4222280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-create_outfile_4222280-split-1.smt2
+[INFO]   Generating TV for : CopyProp-create_outfile_4222280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-create_outfile_4222280-split-2.smt2
+[INFO]   Splitting treat_file_4220036 into 2 elements
+[INFO]   Generating TV for : CopyProp-treat_file_4220036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-treat_file_4220036-split-1.smt2
+[INFO]   Generating TV for : CopyProp-treat_file_4220036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-treat_file_4220036-split-2.smt2
+[INFO]   Splitting license_4216036 into 2 elements
+[INFO]   Generating TV for : CopyProp-license_4216036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-license_4216036-split-1.smt2
+[INFO]   Generating TV for : CopyProp-license_4216036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-license_4216036-split-2.smt2
+[INFO]   Splitting xmalloc_4267000 into 1 elements
+[INFO]   Generating TV for : CopyProp-xmalloc_4267000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-xmalloc_4267000-split-1.smt2
+[INFO]   Splitting add_envopt_4265312 into 5 elements
+[INFO]   Generating TV for : CopyProp-add_envopt_4265312-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-add_envopt_4265312-split-1.smt2
+[INFO]   Generating TV for : CopyProp-add_envopt_4265312-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-add_envopt_4265312-split-2.smt2
+[INFO]   Generating TV for : CopyProp-add_envopt_4265312-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-add_envopt_4265312-split-3.smt2
+[INFO]   Generating TV for : CopyProp-add_envopt_4265312-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-add_envopt_4265312-split-4.smt2
+[INFO]   Generating TV for : CopyProp-add_envopt_4265312-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-add_envopt_4265312-split-5.smt2
+[INFO]   Splitting usage_4215856 into 1 elements
+[INFO]   Generating TV for : CopyProp-usage_4215856-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-usage_4215856-split-1.smt2
+[INFO]   Splitting help_4215916 into 2 elements
+[INFO]   Generating TV for : CopyProp-help_4215916-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-help_4215916-split-1.smt2
+[INFO]   Generating TV for : CopyProp-help_4215916-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-help_4215916-split-2.smt2
+[INFO]   Splitting exchange_4209412 into 4 elements
+[INFO]   Generating TV for : CopyProp-exchange_4209412-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-exchange_4209412-split-1.smt2
+[INFO]   Generating TV for : CopyProp-exchange_4209412-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-exchange_4209412-split-2.smt2
+[INFO]   Generating TV for : CopyProp-exchange_4209412-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-exchange_4209412-split-3.smt2
+[INFO]   Generating TV for : CopyProp-exchange_4209412-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-exchange_4209412-split-4.smt2
+[INFO]   Splitting _getopt_initialize_4210016 into 1 elements
+[INFO]   Generating TV for : CopyProp-_getopt_initialize_4210016-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_initialize_4210016-split-1.smt2
+[INFO]   Splitting my_index_4209324 into 2 elements
+[INFO]   Generating TV for : CopyProp-my_index_4209324-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-my_index_4209324-split-1.smt2
+[INFO]   Generating TV for : CopyProp-my_index_4209324-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-my_index_4209324-split-2.smt2
+[INFO]   Splitting _getopt_internal_4210280 into 6 elements
+[INFO]   Generating TV for : CopyProp-_getopt_internal_4210280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_internal_4210280-split-1.smt2
+[INFO]   Generating TV for : CopyProp-_getopt_internal_4210280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_internal_4210280-split-2.smt2
+[INFO]   Generating TV for : CopyProp-_getopt_internal_4210280-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_internal_4210280-split-3.smt2
+[INFO]   Generating TV for : CopyProp-_getopt_internal_4210280-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_internal_4210280-split-4.smt2
+[INFO]   Generating TV for : CopyProp-_getopt_internal_4210280-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_internal_4210280-split-5.smt2
+[INFO]   Generating TV for : CopyProp-_getopt_internal_4210280-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-_getopt_internal_4210280-split-6.smt2
+[INFO]   Splitting getopt_long_4270764 into 1 elements
+[INFO]   Generating TV for : CopyProp-getopt_long_4270764-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-getopt_long_4270764-split-1.smt2
+[INFO]   Splitting version_4216152 into 1 elements
+[INFO]   Generating TV for : CopyProp-version_4216152-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-version_4216152-split-1.smt2
+[INFO]   Splitting main_4216400 into 4 elements
+[INFO]   Generating TV for : CopyProp-main_4216400-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-main_4216400-split-1.smt2
+[INFO]   Generating TV for : CopyProp-main_4216400-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-main_4216400-split-2.smt2
+[INFO]   Generating TV for : CopyProp-main_4216400-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-main_4216400-split-3.smt2
+[INFO]   Generating TV for : CopyProp-main_4216400-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/CopyProp-main_4216400-split-4.smt2
+[INFO]   Splitting display_ratio_4266440 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-display_ratio_4266440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-display_ratio_4266440-split-1.smt2
+[INFO]   Splitting progerror_4216284 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-progerror_4216284-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-progerror_4216284-split-1.smt2
+[INFO]   Splitting do_exit_4233440 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-do_exit_4233440-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-do_exit_4233440-split-1.smt2
+[INFO]   Splitting xunlink_4265136 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-xunlink_4265136-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-xunlink_4265136-split-1.smt2
+[INFO]   Splitting do_remove_4233600 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-do_remove_4233600-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-do_remove_4233600-split-1.smt2
+[INFO]   Splitting abort_gzip_4233668 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-abort_gzip_4233668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-abort_gzip_4233668-split-1.smt2
+[INFO]   Splitting read_error_4266180 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-read_error_4266180-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-read_error_4266180-split-1.smt2
+[INFO]   Splitting fprint_off_4266544 into 5 elements
+[INFO]   Generating TV for : GuardCleanup-fprint_off_4266544-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fprint_off_4266544-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-fprint_off_4266544-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fprint_off_4266544-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-fprint_off_4266544-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fprint_off_4266544-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-fprint_off_4266544-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fprint_off_4266544-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-fprint_off_4266544-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fprint_off_4266544-split-5.smt2
+[INFO]   Splitting do_list_4228948 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-do_list_4228948-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-do_list_4228948-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-do_list_4228948-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-do_list_4228948-split-2.smt2
+[INFO]   Splitting clear_bufs_4264032 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-clear_bufs_4264032-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-clear_bufs_4264032-split-1.smt2
+[INFO]   Splitting write_error_4266336 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-write_error_4266336-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-write_error_4266336-split-1.smt2
+[INFO]   Splitting write_buf_4264800 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-write_buf_4264800-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-write_buf_4264800-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-write_buf_4264800-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-write_buf_4264800-split-2.smt2
+[INFO]   Splitting updcrc_4263876 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-updcrc_4263876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-updcrc_4263876-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-updcrc_4263876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-updcrc_4263876-split-2.smt2
+[INFO]   Splitting flush_window_4264608 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-flush_window_4264608-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-flush_window_4264608-split-1.smt2
+[INFO]   Splitting fill_inbuf_4264124 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-fill_inbuf_4264124-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fill_inbuf_4264124-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-fill_inbuf_4264124-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fill_inbuf_4264124-split-2.smt2
+[INFO]   Splitting input_eof_4218720 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-input_eof_4218720-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-input_eof_4218720-split-1.smt2
+[INFO]   Splitting flush_outbuf_4264464 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-flush_outbuf_4264464-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-flush_outbuf_4264464-split-1.smt2
+[INFO]   Splitting rsync_roll_4205104 into 3 elements
+[INFO]   Generating TV for : GuardCleanup-rsync_roll_4205104-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-rsync_roll_4205104-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-rsync_roll_4205104-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-rsync_roll_4205104-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-rsync_roll_4205104-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-rsync_roll_4205104-split-3.smt2
+[INFO]   Splitting fill_window_4204436 into 3 elements
+[INFO]   Generating TV for : GuardCleanup-fill_window_4204436-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fill_window_4204436-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-fill_window_4204436-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fill_window_4204436-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-fill_window_4204436-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-fill_window_4204436-split-3.smt2
+[INFO]   Splitting ct_tally_4249492 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-ct_tally_4249492-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_tally_4249492-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_tally_4249492-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_tally_4249492-split-2.smt2
+[INFO]   Splitting send_bits_4201000 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-send_bits_4201000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-send_bits_4201000-split-1.smt2
+[INFO]   Splitting send_tree_4247520 into 3 elements
+[INFO]   Generating TV for : GuardCleanup-send_tree_4247520-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-send_tree_4247520-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-send_tree_4247520-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-send_tree_4247520-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-send_tree_4247520-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-send_tree_4247520-split-3.smt2
+[INFO]   Splitting send_all_trees_4248480 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-send_all_trees_4248480-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-send_all_trees_4248480-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-send_all_trees_4248480-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-send_all_trees_4248480-split-2.smt2
+[INFO]   Splitting init_block_4243248 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-init_block_4243248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-init_block_4243248-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-init_block_4243248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-init_block_4243248-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-init_block_4243248-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-init_block_4243248-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-init_block_4243248-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-init_block_4243248-split-4.smt2
+[INFO]   Splitting pqdownheap_4243572 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-pqdownheap_4243572-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-pqdownheap_4243572-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-pqdownheap_4243572-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-pqdownheap_4243572-split-2.smt2
+[INFO]   Splitting bi_reverse_4201656 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-bi_reverse_4201656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-bi_reverse_4201656-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-bi_reverse_4201656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-bi_reverse_4201656-split-2.smt2
+[INFO]   Splitting gen_codes_4245376 into 3 elements
+[INFO]   Generating TV for : GuardCleanup-gen_codes_4245376-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_codes_4245376-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_codes_4245376-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_codes_4245376-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_codes_4245376-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_codes_4245376-split-3.smt2
+[INFO]   Splitting gen_bitlen_4244204 into 7 elements
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-5.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-6.smt2
+[INFO]   Generating TV for : GuardCleanup-gen_bitlen_4244204-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-gen_bitlen_4244204-split-7.smt2
+[INFO]   Splitting build_tree_1_4245668 into 5 elements
+[INFO]   Generating TV for : GuardCleanup-build_tree_1_4245668-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_tree_1_4245668-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-build_tree_1_4245668-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_tree_1_4245668-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-build_tree_1_4245668-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_tree_1_4245668-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-build_tree_1_4245668-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_tree_1_4245668-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-build_tree_1_4245668-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_tree_1_4245668-split-5.smt2
+[INFO]   Splitting bi_windup_4201736 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-bi_windup_4201736-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-bi_windup_4201736-split-1.smt2
+[INFO]   Splitting set_file_type_4251112 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-set_file_type_4251112-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-set_file_type_4251112-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-set_file_type_4251112-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-set_file_type_4251112-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-set_file_type_4251112-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-set_file_type_4251112-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-set_file_type_4251112-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-set_file_type_4251112-split-4.smt2
+[INFO]   Splitting compress_block_4250424 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-compress_block_4250424-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-compress_block_4250424-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-compress_block_4250424-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-compress_block_4250424-split-2.smt2
+[INFO]   Splitting scan_tree_4246884 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-scan_tree_4246884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-scan_tree_4246884-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-scan_tree_4246884-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-scan_tree_4246884-split-2.smt2
+[INFO]   Splitting build_bl_tree_4248240 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-build_bl_tree_4248240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_bl_tree_4248240-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-build_bl_tree_4248240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-build_bl_tree_4248240-split-2.smt2
+[INFO]   Splitting copy_block_4202240 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-copy_block_4202240-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-copy_block_4202240-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-copy_block_4202240-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-copy_block_4202240-split-2.smt2
+[INFO]   Splitting flush_block_4248696 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-flush_block_4248696-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-flush_block_4248696-split-1.smt2
+[INFO]   Splitting longest_match_4203704 into 3 elements
+[INFO]   Generating TV for : GuardCleanup-longest_match_4203704-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-longest_match_4203704-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-longest_match_4203704-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-longest_match_4203704-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-longest_match_4203704-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-longest_match_4203704-split-3.smt2
+[INFO]   Splitting deflate_fast_4205496 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-deflate_fast_4205496-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_fast_4205496-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-deflate_fast_4205496-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_fast_4205496-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-deflate_fast_4205496-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_fast_4205496-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-deflate_fast_4205496-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_fast_4205496-split-4.smt2
+[INFO]   Splitting deflate_4207060 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-deflate_4207060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_4207060-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-deflate_4207060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_4207060-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-deflate_4207060-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_4207060-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-deflate_4207060-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-deflate_4207060-split-4.smt2
+[INFO]   Splitting error_4265960 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-error_4265960-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-error_4265960-split-1.smt2
+[INFO]   Splitting lm_init_4203052 into 3 elements
+[INFO]   Generating TV for : GuardCleanup-lm_init_4203052-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-lm_init_4203052-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-lm_init_4203052-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-lm_init_4203052-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-lm_init_4203052-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-lm_init_4203052-split-3.smt2
+[INFO]   Splitting base_name_4265072 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-base_name_4265072-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-base_name_4265072-split-1.smt2
+[INFO]   Splitting bi_init_4200900 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-bi_init_4200900-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-bi_init_4200900-split-1.smt2
+[INFO]   Splitting ct_init_4242108 into 13 elements
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-5.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-6.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-7
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-7.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-8
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-8.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-9
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-9.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-10
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-10.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-11
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-11.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-12
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-12.smt2
+[INFO]   Generating TV for : GuardCleanup-ct_init_4242108-split-13
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-ct_init_4242108-split-13.smt2
+[INFO]   Splitting zip_4267252 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-zip_4267252-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-zip_4267252-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-zip_4267252-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-zip_4267252-split-2.smt2
+[INFO]   Splitting check_zipfile_4260636 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-check_zipfile_4260636-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-check_zipfile_4260636-split-1.smt2
+[INFO]   Splitting get_method_4224656 into 6 elements
+[INFO]   Generating TV for : GuardCleanup-get_method_4224656-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_method_4224656-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-get_method_4224656-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_method_4224656-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-get_method_4224656-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_method_4224656-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-get_method_4224656-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_method_4224656-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-get_method_4224656-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_method_4224656-split-5.smt2
+[INFO]   Generating TV for : GuardCleanup-get_method_4224656-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_method_4224656-split-6.smt2
+[INFO]   Splitting treat_stdin_4218876 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-treat_stdin_4218876-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_stdin_4218876-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-treat_stdin_4218876-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_stdin_4218876-split-2.smt2
+[INFO]   Splitting reset_times_4232140 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-reset_times_4232140-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-reset_times_4232140-split-1.smt2
+[INFO]   Splitting copy_stat_4232392 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-copy_stat_4232392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-copy_stat_4232392-split-1.smt2
+[INFO]   Splitting do_stat_4222792 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-do_stat_4222792-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-do_stat_4222792-split-1.smt2
+[INFO]   Splitting strlwr_4264928 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-strlwr_4264928-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-strlwr_4264928-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-strlwr_4264928-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-strlwr_4264928-split-2.smt2
+[INFO]   Splitting get_suffix_4222892 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-get_suffix_4222892-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_suffix_4222892-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-get_suffix_4222892-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_suffix_4222892-split-2.smt2
+[INFO]   Splitting get_istat_4223248 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-get_istat_4223248-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_istat_4223248-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-get_istat_4223248-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-get_istat_4223248-split-2.smt2
+[INFO]   Splitting make_ofname_4223884 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-make_ofname_4223884-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-make_ofname_4223884-split-1.smt2
+[INFO]   Splitting treat_dir_4233004 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-treat_dir_4233004-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_dir_4233004-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-treat_dir_4233004-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_dir_4233004-split-2.smt2
+[INFO]   Splitting same_file_4230448 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-same_file_4230448-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-same_file_4230448-split-1.smt2
+[INFO]   Splitting name_too_long_4230528 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-name_too_long_4230528-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-name_too_long_4230528-split-1.smt2
+[INFO]   Splitting shorten_name_4230772 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-shorten_name_4230772-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-shorten_name_4230772-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-shorten_name_4230772-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-shorten_name_4230772-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-shorten_name_4230772-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-shorten_name_4230772-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-shorten_name_4230772-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-shorten_name_4230772-split-4.smt2
+[INFO]   Splitting rpmatch_4270664 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-rpmatch_4270664-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-rpmatch_4270664-split-1.smt2
+[INFO]   Splitting yesno_4267060 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-yesno_4267060-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-yesno_4267060-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-yesno_4267060-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-yesno_4267060-split-2.smt2
+[INFO]   Splitting check_ofname_4231392 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-check_ofname_4231392-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-check_ofname_4231392-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-check_ofname_4231392-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-check_ofname_4231392-split-2.smt2
+[INFO]   Splitting create_outfile_4222280 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-create_outfile_4222280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-create_outfile_4222280-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-create_outfile_4222280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-create_outfile_4222280-split-2.smt2
+[INFO]   Splitting treat_file_4220036 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-treat_file_4220036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_file_4220036-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-treat_file_4220036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-treat_file_4220036-split-2.smt2
+[INFO]   Splitting license_4216036 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-license_4216036-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-license_4216036-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-license_4216036-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-license_4216036-split-2.smt2
+[INFO]   Splitting xmalloc_4267000 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-xmalloc_4267000-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-xmalloc_4267000-split-1.smt2
+[INFO]   Splitting add_envopt_4265312 into 5 elements
+[INFO]   Generating TV for : GuardCleanup-add_envopt_4265312-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-add_envopt_4265312-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-add_envopt_4265312-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-add_envopt_4265312-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-add_envopt_4265312-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-add_envopt_4265312-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-add_envopt_4265312-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-add_envopt_4265312-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-add_envopt_4265312-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-add_envopt_4265312-split-5.smt2
+[INFO]   Splitting usage_4215856 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-usage_4215856-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-usage_4215856-split-1.smt2
+[INFO]   Splitting help_4215916 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-help_4215916-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-help_4215916-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-help_4215916-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-help_4215916-split-2.smt2
+[INFO]   Splitting exchange_4209412 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-exchange_4209412-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-exchange_4209412-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-exchange_4209412-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-exchange_4209412-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-exchange_4209412-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-exchange_4209412-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-exchange_4209412-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-exchange_4209412-split-4.smt2
+[INFO]   Splitting _getopt_initialize_4210016 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-_getopt_initialize_4210016-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_initialize_4210016-split-1.smt2
+[INFO]   Splitting my_index_4209324 into 2 elements
+[INFO]   Generating TV for : GuardCleanup-my_index_4209324-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-my_index_4209324-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-my_index_4209324-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-my_index_4209324-split-2.smt2
+[INFO]   Splitting _getopt_internal_4210280 into 6 elements
+[INFO]   Generating TV for : GuardCleanup-_getopt_internal_4210280-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_internal_4210280-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-_getopt_internal_4210280-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_internal_4210280-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-_getopt_internal_4210280-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_internal_4210280-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-_getopt_internal_4210280-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_internal_4210280-split-4.smt2
+[INFO]   Generating TV for : GuardCleanup-_getopt_internal_4210280-split-5
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_internal_4210280-split-5.smt2
+[INFO]   Generating TV for : GuardCleanup-_getopt_internal_4210280-split-6
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-_getopt_internal_4210280-split-6.smt2
+[INFO]   Splitting getopt_long_4270764 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-getopt_long_4270764-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-getopt_long_4270764-split-1.smt2
+[INFO]   Splitting version_4216152 into 1 elements
+[INFO]   Generating TV for : GuardCleanup-version_4216152-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-version_4216152-split-1.smt2
+[INFO]   Splitting main_4216400 into 4 elements
+[INFO]   Generating TV for : GuardCleanup-main_4216400-split-1
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-main_4216400-split-1.smt2
+[INFO]   Generating TV for : GuardCleanup-main_4216400-split-2
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-main_4216400-split-2.smt2
+[INFO]   Generating TV for : GuardCleanup-main_4216400-split-3
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-main_4216400-split-3.smt2
+[INFO]   Generating TV for : GuardCleanup-main_4216400-split-4
+[INFO]   Write query out-basilbenchgzipgzip_O0gts/GuardCleanup-main_4216400-split-4.smt2
+[INFO]   tv-eval-marker: after-guard-total-count=1436
+[INFO]   tv-eval-marker: after-guard-simple-count=1436
+[INFO]   tv-eval-marker: after-guard-complex-unique-count=0
+List()
+[INFO]   tv-eval-marker: after-stmt-count=25066
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 0 functions (126 remaining)
+[INFO]   [!] Translating to Boogie
+[INFO]   [!] Typecheck Passed
+[INFO]   Writing output

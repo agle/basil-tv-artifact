@@ -1,0 +1,8 @@
+./out-basilbenchgzipgzipgts/Parameters-_getopt_internal_4207208-split-1.smt2,3337625,,3600.009179015
+./out-basilbenchgzipgzipgts/DSA-_getopt_internal_4207208-split-1.smt2,5657703,unsat,1315.622192571
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-3.smt2,786549,,3600.003395326
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-4.smt2,778803,,3600.003428312
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-6.smt2,595253,,3600.003647928
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-7.smt2,631595,,3600.003563796
+./out-basilbenchgzipgzipgts/CopyProp-build_tree_1_4202976-split-8.smt2,1296282,,3600.003232118
+./out-basilbenchgzipgzipgts/CopyProp-exchange_4202384-split-1.smt2,495108,unsat,1025.764685692
