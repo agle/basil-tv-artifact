@@ -7,12 +7,19 @@
 Run the following command:
 
 ```
-podman run --rm ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh basilbench/conds/conds.gtirb
+./preverify.sh
 ```
 
 This runs the basil decompiler and translation validator on the trivial example in Figure 2.
 
-It should produce output similar to the following:
+This will output the results to the directory `./out`, and leave the container running once it returns.
+To stop the container run the command
+
+```
+./stop-container.sh
+```
+
+Running `./preverify.sh` should produce output very close to the following:
 
 ```
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
@@ -66,7 +73,7 @@ List()
 [INFO]   [!] Translating to Boogie
 [INFO]   [!] Typecheck Passed
 [INFO]   Writing output
-Running verification...out-basilbenchcondscondsgtirb/tv_veri_result.csv with 16 parallel solvers
+Running verification...out/basilbenchcondscondsgtirb/tv_veri_result.csv with 16 parallel solvers
 file,sizebytes,outcome,time
 out-basilbenchcondscondsgtirb/GuardCleanup-main_4196260-split-1.smt2,19032,unsat,.026823545
 out-basilbenchcondscondsgtirb/CopyProp-main_4196260-split-1.smt2,41288,unsat,.027572245
@@ -88,12 +95,16 @@ R0 out-basilbenchcondscondsgtirb     47          40         14      2          1
 
 ```
 
-
 ### Running Experiments
 
-The entrypoint to the experiments is the script `./runnow.sh`.
+The main experiment set can be run via:
 
-It is recommended to preserve the filesystem after this is run so that the results can be inspected, this can be done via...
+```
+./runexperiment.sh
+```
+
+This will start and enter the container in the foreground, it is a very long-running process
+
 
 This can be run via:
 
@@ -113,10 +124,16 @@ The effect of this script will be to:
 ### Configuring the number of jobs
 
 By default the number of jobs used is set to the number of cores available (the result of `nproc`).
-The number of parallel threads used can be specified directly by setting the JOBS environment variable via `docker run`, for example:
+The number of parallel threads used can be specified directly by setting the JOBS environment variable, e.g. using bash:
+
+```bash
+JOBS=2 ./preverify.sh
+```
+
+This should contain the line
 
 ```
-docker run -e JOBS=5 --rm ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh basilbench/conds/conds.gtirb
+Running verification...out/basilbenchcondscondsgtirb/tv_veri_result.csv with 2 parallel solvers
 ```
 
 

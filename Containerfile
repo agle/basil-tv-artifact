@@ -17,3 +17,5 @@ RUN cd /home/opam/tblproc && eval $(opam env) && dune build --profile=release &&
 RUN sudo apt-get install bc -y
 COPY --chown=opam ./scripts /home/opam/scripts
 COPY --chown=opam ./basilbench /home/opam/basilbench
+
+RUN mkdir /home/opam/out

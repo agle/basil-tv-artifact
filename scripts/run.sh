@@ -4,7 +4,7 @@
 
 i=$1
 #oname=$2
-oname="out-$(echo "$i" | sed  -E 's/[\.-\/]//g')"
+oname="out/$(echo "$i" | sed  -E 's/[\.-\/]//g')"
 mkdir -p $oname
 jar=BASIL/out/assembly.dest/out.jar
 
@@ -15,6 +15,7 @@ else
   jobs=$(nproc)
 fi
 
+eval $(opam env)
 
 time java -jar $jar -i $i --lifter --pc assert --trim-early --simplify-tv $oname --dump-il $oname 2>&1 | tee $oname/output
 

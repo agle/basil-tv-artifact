@@ -1,5 +1,6 @@
 #!/bin/bash
 
+eval $(opam env)
 
 file="$1"
 ofile="$2"
