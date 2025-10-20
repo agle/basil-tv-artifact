@@ -153,3 +153,27 @@ The image can be built with
 ```
 podman build . -t ghcr.io/uq-pac/basil-tv-artifact:latest
 ```
+
+
+## Source Layout
+
+### BASIL
+
+The source code for the paper's main contribution is located under the directory `BASIL/src/main/scala/ir/transforms/validate`.
+Notably `BASIL/src/main/scala/ir/transforms/validate/SimplifyPipeline.scala` contains the validated transform pipeline and
+invariant extraction code. Some documentation of this can be found under `BASIL/docs/src/development/tv`.
+
+Basil is available publicly at [github.com/UQ-PAC/BASIL](https://github.com/UQ-PAC/BASIL). It also implements
+a simpler immediate translation validation which calls z3 directyl. For example for any given arm64 gtirb file
+(the output of `ddisasm --ir output.gtirb $BINARY`) we can run basil with translation-validation via:
+
+```
+cd BASIL
+./mill run -i output.gtirb --lifter --simplify-tv-verify --dump-il output
+```
+
+### Benchmarks
+
+Benchmark programs are located in `./basilbench`, these are pre-compiled and lifted. The compiler
+and disassembly toolchain is not included in the main artifact.
+
