@@ -14,7 +14,13 @@ size=$(stat -c "%s" "$file")
 #runtime=$(echo "$end - $start" | bc)
 
 #outcome=$(echo "$outcome" | head -n 1)  # Simplify: use only first line
-hard_timeout="45m"
+
+if [[ $TIMEOUT ]]; then
+  hard_timeout=$TIMEOUT
+else
+  hard_timeout="60m"
+fi
+
 
 simp_start=$(date +%s.%N)
 simp_outcome=$(timeout $hard_timeout tv-sanity --timeout $timeout "$file" | tail -n 1)

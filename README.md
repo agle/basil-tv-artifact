@@ -135,6 +135,22 @@ This should contain the line
 Running verification...out/basilbenchcondscondsgtirb/tv_veri_result.csv with 2 parallel solvers
 ```
 
+### Configuring timeout
+
+The timeout per-query can be set via the `TIMEOUT` environment variable. This is passed to the
+command `timeout` which supports the following format:
+
+> DURATION is a floating point number with an optional suffix:
+> 's' for seconds (the default), 'm' for minutes, 'h' for hours or 'd' for days.
+> A duration of 0 disables the associated timeout.
+
+Example:
+
+```bash
+JOBS=2 TIMEOUT=10m ./preverify.sh
+```
+
+The default timeout is `60m`.
 
 ### Building
 
