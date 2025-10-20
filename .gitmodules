@@ -8,3 +8,6 @@
 [submodule "coreutils"]
 	path = coreutils
 	url = https://github.com/coreutils/coreutils.git
+[submodule "tv-sanity"]
+	path = tv-sanity
+	url = git@github.com:ncough/tv-sanity.git
