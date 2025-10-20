@@ -103,14 +103,13 @@ The main experiment set can be run via:
 ./runexperiment.sh
 ```
 
-This will start and enter the container in the foreground, it is a very long-running process
+This will start and enter the container in the foreground, it is a very long-running process.
+By default it uses the maximum number of threads available, but will likely take more
+than 12 hours to complete.
 
+Once completed it will also leave the container running so that it can be entered with `./enter-container.sh`,
+in addition to copying the output to the directory `./out`.
 
-This can be run via:
-
-```
-podman run ghcr.io/uq-pac/basil-tv-artifact:latest bash runnow.sh
-```
 
 The effect of this script will be to:
 
