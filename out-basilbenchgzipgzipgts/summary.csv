@@ -1,2 +1,0 @@
-case,stmts.,stmts after,reduction%,guards,simp guards%,queries,unsat,sat,unknown,total time (h),mean (s),median (s),stddev (s),5th% (s),95th% (s),T.O. proc/procs,
-out-basilbenchgzipgzipgts/,37308,24912,33,1724,99,917,905,1,11,14.0872977017,55.3045493196,0.458047862,318.045639307,0.0439090956,74.6492107228,5/48,
