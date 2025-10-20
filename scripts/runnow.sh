@@ -1,3 +1,4 @@
+#!/bin/bash
 
 bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk.gtirb
 bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb
