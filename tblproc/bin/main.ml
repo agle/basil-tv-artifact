@@ -80,25 +80,22 @@ let tbl case d =
   let failcount =
     let totfail =
       Printf.sprintf
-        "cat %s/tv_veri_result.csv | grep 'smt2' | sed -E 's/\\.\\/(.*)/\\1/' \
-         | grep -v 'unsat' | cut -d'/' -f 2 | sed -E 's/(.*)-split.*/\\1/' | \
-         sed -E \
-         's/(GuardCleanup|CopyProp|Parameters|DSA|AssumeCallPreserved|simplifyCFG)-(.*)/\\2/' \
-         | sort | uniq | wc -l"
+        "cat %s/tv_veri_result.csv | grep 'smt2'  | grep -v 'unsat' | cut  \
+         -d'$' -f 3   | sort | uniq | wc -l"
         case
     in
     let ton =
       Printf.sprintf
-        "cat %s/tv_veri_result.csv | grep 'smt2' | sed -E 's/\\.\\/(.*)/\\1/' \
-         | cut -d'/' -f 2 | sed -E 's/(.*)-split.*/\\1/' | sed -E \
-         's/(GuardCleanup|CopyProp|Parameters|DSA|AssumeCallPreserved|simplifyCFG)-(.*)/\\2/' \
-         | sort | uniq | wc -l"
+        "cat %s/tv_veri_result.csv | grep 'smt2'  | grep 'unsat' | cut  -d'$' \
+         -f 3   | sort | uniq | wc -l"
         case
     in
     let totfail = runscript totfail |> String.trim in
     let ton = runscript ton |> String.trim in
-    let n = Printf.sprintf "%s/%s" totfail ton in
-    D.make ~data:[| D.pack_string_series [| n |] |] [| "T.O. proc/procs" |]
+    D.make
+      ~data:
+        [| D.pack_string_series [| totfail |]; D.pack_string_series [| ton |] |]
+      [| "procs TO"; "procs unsat" |]
   in
   let times =
     D.get_col_by_name d "time" |> function
@@ -140,9 +137,9 @@ let () =
         assert (Sys.file_exists fname);
         let d = D.of_csv ~head:[| "case"; "size"; "outcome"; "time" |] fname in
         let summ = tbl folder d in
-        Owl_pretty.dataframe_to_string ~header:true ~max_col:12345
+        (*Owl_pretty.dataframe_to_string ~header:true ~max_col:12345
           ~names:(D.get_heads summ) summ
-        |> print_endline;
+        |> print_endline;*)
         D.to_csv ~sep:',' summ (folder ^ "/" ^ "summary.csv");
         summ)
       !input_files
