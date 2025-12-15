@@ -4,13 +4,17 @@
 This reproducibility package is publicly available at
 [github.com/UQ-PAC/basil-tv-artifact](https://github.com/UQ-PAC/basil-tv-artifact).
 
+It has been tested on a debian x86_64 machine, and an ubuntu 25 x86_64 with
+podman and docker, respectively, on a machine with a 13th Gen Intel(R) Core(TM)
+i5-13600H.
+
 The following instructions use `podman`, all commands should also be compatible with
 the `docker` invocation in place of `podman`.
 
 If your system only has `docker`, consider using `alias podman=docker` to allow
 copy-pasting the commands below.
 
-The host shell used is bash.
+The host shell used throughout is `bash`.
 
 ## Importing Image
 
@@ -59,8 +63,10 @@ euse that name: that name is already in use, or use --replace to instruct Podman
 
 The container is already running and nothing needs to be done.
 
+(!) subsequent commands expect the container to have the name
+    `basil-tv-artifact` as set above
 
-## Pre-verification
+## Initial smoke test
 
 Assuming the container has been started as above, the following commands run
 the basil decompiler and translation validator on the trivial example in Figure
@@ -185,7 +191,7 @@ Now the script can be invoked manually on a specific file:
 bash scripts/run.sh basilbench/conds/conds.gtirb
 ```
 
-## Complete paper reproduction
+## Complete results reproduction
 
 The main experiment is started with the script `scripts/runnow.sh` in the
 container. From a shell on the host system (i.e. not an interactive shell in
@@ -230,7 +236,7 @@ format:
 
 Example:
 
-## Short partial Reproduction
+## Short partial peproduction
 
 We can run each benchmark program individually to run a subset of the benchmark
 in a shorter timeframe.
@@ -352,4 +358,5 @@ To compile and lift new benchmarks from c source code, [the script
 here](https://github.com/agle/cross-docker-scripts) can be used, this pulls a
 separate docker container which includes cross-compilers linux-elf aarch64
 (basil's only supported input) and ddisasm.
+
 
