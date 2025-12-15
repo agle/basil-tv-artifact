@@ -73,11 +73,12 @@ podman cp basil-tv-artifact:/home/opam/out .
 The output can then be found in `out` and copied to host as above or inspected
 by entering the container, this contains the following files:
 
-- results/out/basilbenchcondscondsgtirb/summary.csv --- summary table with
+- `out/table.csv` --- summary table with
 columns corresponding to those in the paper  (this is output by the script)
-- results/out/basilbenchcondscondsgtirb/tv_veri_result.csv --- result of every
+- `out/basilbenchcondscondsgtirb/summary.csv` --- row summary table corresponding to this benchmark
+- `out/basilbenchcondscondsgtirb/tv_veri_result.csv` --- result of every
 smt query
-- results/out/basilbenchcondscondsgtirb/*.smt2 --- all the verification tasks
+- `out/basilbenchcondscondsgtirb/*.smt2` --- all the verification tasks
 emitted by the translation validator
 
 
