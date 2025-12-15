@@ -14,8 +14,9 @@ The host shell used is bash.
 
 ## Importing Image
 
-
-`podman import basil-tv-artifact-image.tar`
+```
+podman image load -i basil-tv-artifact-image.tar.gz
+```
 
 ## Scripts
 
@@ -46,7 +47,7 @@ be done once, before any of the subsequent commands. The scripts
 automatically.
 
 ```bash
-podman run -d  --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest sleep infinity
+podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest sleep infinity
 ```
 
 If the output is something along the lines of:
@@ -172,32 +173,13 @@ The container can be inspected interactively with the following command:
 podman exec -it basil-tv-artifact bash
 ```
 
-#### Source Layout
-
-The source code for the paper's main contribution is located under the
-directory `BASIL/src/main/scala/ir/transforms/validate`. Notably
-`BASIL/src/main/scala/ir/transforms/validate/SimplifyPipeline.scala` contains
-the validated transform pipeline and invariant extraction code. Some
-documentation of this can be found under `BASIL/docs/src/development/tv`.
-
-The container has the followign files:
-
-
-- BASIL : basil source code (includes translation validator at path
-`BASIL/src/main/scala/ir/transforms/validate/`)
-- basilbench : pre-disassembled benchmark programs (the `.gtirb` files) and their sources
-- scripts : experiment scripts
-- out : the results of running the experiments, with a subfolder per benchmark,
-il file output, .smt TV proofs, and .csv result tables
-
-To run the tool on a specific example from inside the container we can use the
-`run.sh` script (from inside the container) and provide it a gtirb file.
+Now the script can be invoked manually on a specific file:
 
 ```
 bash scripts/run.sh basilbench/conds/conds.gtirb
 ```
 
-## Running Experiments
+## Complete paper reproduction
 
 The main experiment is started with the script `scripts/runnow.sh` in the
 container. From a shell on the host system (i.e. not an interactive shell in
@@ -211,8 +193,7 @@ podman cp basil-tv-artifact:/home/opam/out .
 
 This will run in the container in the foreground, it is a very long-running
 process. By default it uses the maximum number of threads available, but will
-likely take more than 24 hours to complete.
-
+likely take more than **24 hours** to complete, with 8 threads on a modern computer.
 
 Internally, what this script does is:
 
@@ -243,6 +224,60 @@ format:
 
 Example:
 
+## Short partial Reproduction
+
+We can run each benchmark program individually to run a subset of the benchmark
+in a shorter timeframe.
+
+
+1. Enter an interactive shell:
+
+```bash
+user@host$ podman exec -it basil-tv-artifact bash
+```
+
+2. Reduce timeout
+
+```bash
+opam@container$ export TIMEOUT=10m
+```
+
+Optionally set number of threads via `JOBS` environment variable, but by default the number of cores available is used.
+
+3. Run the desired benchmarks, the gtirb files correspond to each row of the table in order:
+
+(run inside the container at home directory)
+
+```
+# cat -O2 (~6 min with 16 jobs)
+time bash scripts/run.sh basilbench/9base-6/cat/cat.gtirb
+
+# strings -O2 (~6 min with 16 jobs)
+time bash scripts/run.sh basilbench/9base-6/strings/strings.gtirb
+
+# date -O2
+time bash scripts/run.sh basilbench/9base-6/date/date.gtirb
+
+# gzip -O0
+time bash scripts/run.sh basilbench/gzip/gzip_O0.gtirb
+
+# gzip -O2
+time bash scripts/run.sh basilbench/gzip/gzip.gtirb
+
+# cntlm -O0
+time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb
+
+# cntlm -O2
+time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk.gtirb
+```
+
+4. (optionally) build aggregate table
+
+(run inside the container at home directory)
+
+```
+tblproc $(ls out/basilbenchbase-*/ -d)
+```
 
 ### Stopping the container
 
@@ -251,6 +286,29 @@ Once the experiments are finished the container can be stopped and removed with
 ```
 podman kill basil-tv-artifact
 ```
+
+# Source Layout
+
+The source code for the paper's main contribution is located under the
+directory `BASIL/src/main/scala/ir/transforms/validate`. Notably
+`BASIL/src/main/scala/ir/transforms/validate/SimplifyPipeline.scala` contains
+the validated transform pipeline and invariant extraction code. Some
+documentation of this can be found under `BASIL/docs/src/development/tv`.
+
+The container has the followign files:
+
+
+- BASIL : basil source code (includes translation validator at path
+`BASIL/src/main/scala/ir/transforms/validate/`)
+- basilbench : pre-disassembled benchmark programs (the `.gtirb` files) and their sources
+- scripts : experiment scripts
+- out : the results of running the experiments, with a subfolder per benchmark,
+  il file output, .smt TV proofs, and .csv result tables
+- tv-sanity: post-processing of SMT file and run interactive queries to
+  simplify traces, before final SMT solver run
+
+To run the tool on a specific example from inside the container we can use the
+`run.sh` script (from inside the container) and provide it a gtirb file.
 
 
 # Reproducing from public source code
