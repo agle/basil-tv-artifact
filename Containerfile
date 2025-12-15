@@ -7,6 +7,7 @@ RUN sudo apt-get install openjdk-25-jre-headless -y
 RUN opam install parsexp sexplib0 owl
 
 COPY --chown=opam ./BASIL /home/opam/BASIL
+COPY --chown=opam ./BASIL/.git /home/opam/BASIL/.git
 RUN cd /home/opam/BASIL && ./mill assembly
 
 COPY --chown=opam ./tv-sanity /home/opam/tv-sanity

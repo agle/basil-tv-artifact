@@ -1,10 +1,18 @@
 
 # basil-tv artifact
 
-## Importing Image
+This reproducibility package is publicly available at
+[github.com/UQ-PAC/basil-tv-artifact](https://github.com/UQ-PAC/basil-tv-artifact).
 
 The following instructions use `podman`, all commands should also be compatible with
 the `docker` invocation in place of `podman`.
+
+If your system only has `docker`, consider using `alias podman=docker` to allow
+copy-pasting the commands below.
+
+The host shell used is bash.
+
+## Importing Image
 
 
 `podman import basil-tv-artifact-image.tar`
@@ -34,7 +42,7 @@ Below we provide instructions for manually running the experiemnts, and their ex
 
 We start the container with a long running process in the background, this must
 be done once, before any of the subsequent commands. The scripts
-`./preverify.sh` and `runexperiemtn.sh` and `star-container.sh` do this
+`./preverify.sh` and `runexperiemnt.sh` and `start-container.sh` do this
 automatically.
 
 ```bash
@@ -59,7 +67,7 @@ the basil decompiler and translation validator on the trivial example in Figure
 
 ```bash
 time podman exec basil-tv-artifact bash scripts/run.sh basilbench/conds/conds.gtirb | tee -a preverify-output.log
-podman cp  $CONT:/home/opam/out .
+podman cp basil-tv-artifact:/home/opam/out .
 ```
 
 The output can then be found in `out` and copied to host as above or inspected
@@ -197,7 +205,7 @@ the container), the script can be run via:
 
 ```bash
 time podman exec basil-tv-artifact bash scripts/runnow.sh | tee -a experiment-output.log
-podman cp  $CONT:/home/opam/out .
+podman cp basil-tv-artifact:/home/opam/out .
 ```
 
 This will run in the container in the foreground, it is a very long-running
