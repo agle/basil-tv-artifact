@@ -215,7 +215,7 @@ likely take more than 24 hours to complete.
 
 Internally, what this script does is:
 
-1. Run basil on all the benchmark binaries (`$dirname` will have  aname of the
+1. Run basil on all the benchmark binaries (`$dirname` will have a name of the
    format `result/out/<benchmark name>`)
   - Dump the final IL output in the file `$dirname-output.il`
   - Dump all the SMT queries in `$dirname/*.smt2`
@@ -269,9 +269,10 @@ branch [github.com/uq-pac/basil](https://github.com/UQ-PAC/BASIL/tree/tv-redo)
 
 The image can be built with:
 
-``` git clone --recurse-submodules
-https://github.com/UQ-PAC/basil-tv-artifact.git cd basil-tv-artifact podman
-build . -t ghcr.io/uq-pac/basil-tv-artifact:latest ```
+```
+git clone --recurse-submodules https://github.com/UQ-PAC/basil-tv-artifact.git
+cd basil-tv-artifact
+podman build . -t ghcr.io/uq-pac/basil-tv-artifact:latest
 ```
 
 The above instructions can then be used to run benchmark tasks
