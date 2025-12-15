@@ -160,7 +160,7 @@ out/basilbenchcondscondsgtirb/$AssumeCallPreserved$main_4196260$split-1.smt2,536
   +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+-----------+----------------+------------+-------------+--------+-----------
 R0 out/basilbenchcondscondsgtirb     47          40         14      2          100       6     6   0       0 6.68605802778e-05 0.0401163481667 0.040471777 0.00535091079235 0.0332124655 0.04621621825        0           1
 
-CFG assertions:
+FG assertions:
 simplified to true / simplified to false / total
 4               / 0                / 4
 
@@ -204,7 +204,7 @@ likely take more than **24 hours** to complete, with 8 threads on a modern compu
 Internally, what this script does is:
 
 1. Run basil on all the benchmark binaries (`$dirname` will have a name of the
-   format `result/out/<benchmark name>`)
+   format `out/<benchmark name>`)
   - Dump the final IL output in the file `$dirname-output.il`
   - Dump all the SMT queries in `$dirname/*.smt2`
   - Dump intermediate IL files in `$dirname/*.il`
