@@ -1,25 +1,84 @@
 
-## basil-tv artifact
+# basil-tv artifact
+
+## Importing Image
+
+The following instructions use `podman`, all commands should also be compatible with
+the `docker` invocation in place of `podman`.
 
 
-### Pre-verification
+`podman import basil-tv-artifact-image.tar`
 
-Run the following command:
+## Scripts
+
+We provide scripts to automate the process of running the container,
+
+1. To run the initial test
 
 ```
-./preverify.sh
+bash preverify.sh
 ```
 
-This runs the basil decompiler and translation validator on the trivial example in Figure 2.
+2. To run the main experiment
+
+```
+bash runexperiment.sh
+```
+
+Both of these emit output to the folder 'out', and start and leave the container running.
+
+Below we provide instructions for manually running the experiemnts, and their expected output.
+
+
+## Starting the container
+
+We start the container with a long running process in the background, this must
+be done once, before any of the subsequent commands. The scripts
+`./preverify.sh` and `runexperiemtn.sh` and `star-container.sh` do this
+automatically.
+
+```bash
+podman run -d  --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest sleep infinity
+```
+
+If the output is something along the lines of:
+
+```
+Error: creating container storage: the container name "basil-tv-artifact" is already in use by <sha>. You have to remove that container to be able to r
+euse that name: that name is already in use, or use --replace to instruct Podman to do so.
+```
+
+The container is already running and nothing needs to be done.
+
+
+## Pre-verification
+
+Assuming the container has been started as above, the following commands run
+the basil decompiler and translation validator on the trivial example in Figure
+2.
+
+```bash
+time podman exec basil-tv-artifact bash scripts/run.sh basilbench/conds/conds.gtirb | tee -a preverify-output.log
+podman cp  $CONT:/home/opam/out .
+```
+
+The output can then be found in `out` and copied to host as above or inspected
+by entering the container, this contains the following files:
+
+- results/out/basilbenchcondscondsgtirb/summary.csv --- summary table with
+columns corresponding to those in the paper  (this is output by the script)
+- results/out/basilbenchcondscondsgtirb/tv_veri_result.csv --- result of every
+smt query
+- results/out/basilbenchcondscondsgtirb/*.smt2 --- all the verification tasks
+emitted by the translation validator
+
 
 This will output the results to the directory `./out`, and leave the container running once it returns.
 To stop the container run the command
 
-```
-./stop-container.sh
-```
+The output of the command (and stored in) `preverify-output.log` should contain the following:
 
-Running `./preverify.sh` should produce output very close to the following:
+(the warnings are due to a bug in the scala runtime with jdk25 and can be safely ignored)
 
 ```
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
@@ -95,50 +154,79 @@ R0 out-basilbenchcondscondsgtirb     47          40         14      2          1
 
 ```
 
-### Running Experiments
 
-The main experiment set can be run via:
+### Exploring Container Contents
+
+The container can be inspected interactively with the following command:
 
 ```
-./runexperiment.sh
+podman exec -it basil-tv-artifact bash
 ```
 
-This will start and enter the container in the foreground, it is a very long-running process.
-By default it uses the maximum number of threads available, but will likely take more
-than 12 hours to complete.
+#### Source Layout
 
-Once completed it will also leave the container running so that it can be entered with `./enter-container.sh`,
-in addition to copying the output to the directory `./out`.
+The source code for the paper's main contribution is located under the
+directory `BASIL/src/main/scala/ir/transforms/validate`. Notably
+`BASIL/src/main/scala/ir/transforms/validate/SimplifyPipeline.scala` contains
+the validated transform pipeline and invariant extraction code. Some
+documentation of this can be found under `BASIL/docs/src/development/tv`.
+
+The container has the followign files:
 
 
-The effect of this script will be to:
+- BASIL : basil source code (includes translation validator at path
+`BASIL/src/main/scala/ir/transforms/validate/`)
+- basilbench : pre-disassembled benchmark programs (the `.gtirb` files) and their sources
+- scripts : experiment scripts
+- out : the results of running the experiments, with a subfolder per benchmark,
+il file output, .smt TV proofs, and .csv result tables
 
-1. Run basil on all the benchmark binaries
+To run the tool on a specific example from inside the container we can use the
+`run.sh` script (from inside the container) and provide it a gtirb file.
+
+```
+bash scripts/run.sh basilbench/conds/conds.gtirb
+```
+
+## Running Experiments
+
+The main experiment is started with the script `scripts/runnow.sh` in the
+container. From a shell on the host system (i.e. not an interactive shell in
+the container), the script can be run via:
+
+
+```bash
+time podman exec basil-tv-artifact bash scripts/runnow.sh | tee -a experiment-output.log
+podman cp  $CONT:/home/opam/out .
+```
+
+This will run in the container in the foreground, it is a very long-running
+process. By default it uses the maximum number of threads available, but will
+likely take more than 24 hours to complete.
+
+
+Internally, what this script does is:
+
+1. Run basil on all the benchmark binaries (`$dirname` will have  aname of the
+   format `result/out/<benchmark name>`)
   - Dump the final IL output in the file `$dirname-output.il`
   - Dump all the SMT queries in `$dirname/*.smt2`
   - Dump intermediate IL files in `$dirname/*.il`
-2. Run the smt solver on each smt file and collect results in `$dirname/tv_veri_results.csv`.
-  This takes a substantial amount of time.
+2. Run the post-processor and SMT solver on each `.smt` file and collect results in
+   `$dirname/tv_veri_results.csv`. This takes a substantial amount of time.
 
-### Configuring the number of jobs
+### Configuring the number of jobs/timeout
 
 By default the number of jobs used is set to the number of cores available (the result of `nproc`).
-The number of parallel threads used can be specified directly by setting the JOBS environment variable, e.g. using bash:
-
-```bash
-JOBS=2 ./preverify.sh
-```
-
-This should contain the line
+The timeout defaults to 60 minutes. These can be configured with the `JOBS` and `TIMEOUT` environment variables:
 
 ```
-Running verification...out/basilbenchcondscondsgtirb/tv_veri_result.csv with 2 parallel solvers
+time podman exec -e JOBS=2 -e TIMEOUT=60m basil-tv-artifact bash scripts/runnow.sh | tee -a experiment-output.log
 ```
 
-### Configuring timeout
 
-The timeout per-query can be set via the `TIMEOUT` environment variable. This is passed to the
-command `timeout` which supports the following format:
+`TIMEOUT` is passed to the command `timeout` which supports the following
+format:
 
 > DURATION is a floating point number with an optional suffix:
 > 's' for seconds (the default), 'm' for minutes, 'h' for hours or 'd' for days.
@@ -146,49 +234,48 @@ command `timeout` which supports the following format:
 
 Example:
 
-```bash
-JOBS=2 TIMEOUT=10m ./preverify.sh
+
+### Stopping the container
+
+Once the experiments are finished the container can be stopped and removed with
+
+```
+podman kill basil-tv-artifact
 ```
 
-The default timeout is `60m`.
 
-### Building
+# Reproducing from public source code
 
-This can be built as a oci image, `Containerfile` describes the dependencies, these are
+This reproducibility package is publicly available at
+[github.com/UQ-PAC/basil-tv-artifact](https://github.com/UQ-PAC/basil-tv-artifact).
 
-- ocaml
-- java
+The `Containerfile` builds an image containing the following dependencies:
+
 - smt solvers cvc5 and z3
-- scala toolchain bootstrapped by mill
-- basil source code
-- smt and result processing scripts in ocaml
+- java, scala toolchain bootstrapped by mill
+- basil source code, copied from git submodules of translation validation
+branch [github.com/uq-pac/basil](https://github.com/UQ-PAC/BASIL/tree/tv-redo)
+- pre-compiles and ddisasm lifted benchmark programs available at
+[https://github.com/agle/basilbench](https://github.com/agle/basilbench)
+- ocaml, and smt and result processing scripts
 
-The image can be built with
+The image can be built with:
 
+``` git clone --recurse-submodules
+https://github.com/UQ-PAC/basil-tv-artifact.git cd basil-tv-artifact podman
+build . -t ghcr.io/uq-pac/basil-tv-artifact:latest ```
 ```
-podman build . -t ghcr.io/uq-pac/basil-tv-artifact:latest
-```
 
-
-## Source Layout
-
-### BASIL
-
-The source code for the paper's main contribution is located under the directory `BASIL/src/main/scala/ir/transforms/validate`.
-Notably `BASIL/src/main/scala/ir/transforms/validate/SimplifyPipeline.scala` contains the validated transform pipeline and
-invariant extraction code. Some documentation of this can be found under `BASIL/docs/src/development/tv`.
-
-Basil is available publicly at [github.com/UQ-PAC/BASIL](https://github.com/UQ-PAC/BASIL). It also implements
-a simpler immediate translation validation which calls z3 directyl. For example for any given arm64 gtirb file
-(the output of `ddisasm --ir output.gtirb $BINARY`) we can run basil with translation-validation via:
-
-```
-cd BASIL
-./mill run -i output.gtirb --lifter --simplify-tv-verify --dump-il output
-```
+The above instructions can then be used to run benchmark tasks
 
 ### Benchmarks
 
-Benchmark programs are located in `./basilbench`, these are pre-compiled and lifted. The compiler
-and disassembly toolchain is not included in the main artifact.
+Benchmark programs are located in `./basilbench`, these are pre-compiled and
+lifted. The compiler and disassembly toolchain is not included in the main
+artifact.
+
+To compile and lift new benchmarks from c source code, [the script
+here](https://github.com/agle/cross-docker-scripts) can be used, this pulls a
+separate docker container which includes cross-compilers linux-elf aarch64
+(basil's only supported input) and ddisasm.
 
