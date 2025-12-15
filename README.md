@@ -162,7 +162,7 @@ R0 out/basilbenchcondscondsgtirb     47          40         14      2          1
 
 CFG assertions:
 simplified to true / simplified to false / total
-396               / 0                / 1031
+4               / 0                / 4
 
 ________________________________________________________
 Executed in    1.77 secs      fish           external
