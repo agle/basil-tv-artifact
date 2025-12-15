@@ -241,8 +241,9 @@ Example:
 We can run each benchmark program individually to run a subset of the benchmark
 in a shorter timeframe.
 
-(!) if a process is interrupted with ctrl-c / sigint it may leave smt solver processes around, it is a good idea
-  to run `pkill cvc5 & pkill z3 & pkill tv-sanity` to clean these up between runs.
+(!) if a process is interrupted with ctrl-c / sigint it may leave smt solver
+processes around, it is a good idea to run `pkill cvc5 & pkill z3 & pkill
+tv-sanity` in the container to clean these up between runs.
 
 
 1. Enter an interactive shell:
