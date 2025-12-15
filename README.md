@@ -113,24 +113,24 @@ WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 [INFO]   tv-eval-marker: before-guard-complex-unique-count=2
 [INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=2
 [INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : Parameters-main_4196260-split-1
-[INFO]   Write query out-basilbenchcondscondsgtirb/Parameters-main_4196260-split-1.smt2
+[INFO]   Generating TV for : $Parameters$main_4196260$split-1
+[INFO]   Write query out/basilbenchcondscondsgtirb/$Parameters$main_4196260$split-1.smt2
 [INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : AssumeCallPreserved-main_4196260-split-1
-[INFO]   Write query out-basilbenchcondscondsgtirb/AssumeCallPreserved-main_4196260-split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$main_4196260$split-1
+[INFO]   Write query out/basilbenchcondscondsgtirb/$AssumeCallPreserved$main_4196260$split-1.smt2
 [INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : simplifyCFG-main_4196260-split-1
-[INFO]   Write query out-basilbenchcondscondsgtirb/simplifyCFG-main_4196260-split-1.smt2
+[INFO]   Generating TV for : $simplifyCFG$main_4196260$split-1
+[INFO]   Write query out/basilbenchcondscondsgtirb/$simplifyCFG$main_4196260$split-1.smt2
 [INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : DSA-main_4196260-split-1
-[INFO]   Write query out-basilbenchcondscondsgtirb/DSA-main_4196260-split-1.smt2
+[INFO]   Generating TV for : $DSA$main_4196260$split-1
+[INFO]   Write query out/basilbenchcondscondsgtirb/$DSA$main_4196260$split-1.smt2
 [INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : CopyProp-main_4196260-split-1
-[INFO]   Write query out-basilbenchcondscondsgtirb/CopyProp-main_4196260-split-1.smt2
+[INFO]   Generating TV for : $CopyProp$main_4196260$split-1
+[INFO]   Write query out/basilbenchcondscondsgtirb/$CopyProp$main_4196260$split-1.smt2
 Map(main_4196260 -> Map(ZF_1:bv1 -> booltobv1(eq(bvadd(var2_4196264_bv64_2:bv64, 0xfffffffffff45aef:bv64), 0x0:bv64))), indirect_call_launchpad -> Map())
 [INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : GuardCleanup-main_4196260-split-1
-[INFO]   Write query out-basilbenchcondscondsgtirb/GuardCleanup-main_4196260-split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$main_4196260$split-1
+[INFO]   Write query out/basilbenchcondscondsgtirb/$GuardCleanup$main_4196260$split-1.smt2
 [INFO]   tv-eval-marker: after-guard-total-count=2
 [INFO]   tv-eval-marker: after-guard-simple-count=2
 [INFO]   tv-eval-marker: after-guard-complex-unique-count=0
@@ -142,26 +142,32 @@ List()
 [INFO]   [!] Translating to Boogie
 [INFO]   [!] Typecheck Passed
 [INFO]   Writing output
+
+real	0m1.473s
+user	0m5.581s
+sys	0m0.298s
 Running verification...out/basilbenchcondscondsgtirb/tv_veri_result.csv with 16 parallel solvers
 file,sizebytes,outcome,time
-out-basilbenchcondscondsgtirb/GuardCleanup-main_4196260-split-1.smt2,19032,unsat,.026823545
-out-basilbenchcondscondsgtirb/CopyProp-main_4196260-split-1.smt2,41288,unsat,.027572245
-out-basilbenchcondscondsgtirb/AssumeCallPreserved-main_4196260-split-1.smt2,53695,unsat,.030595699
-out-basilbenchcondscondsgtirb/Parameters-main_4196260-split-1.smt2,52308,unsat,.031242306
-out-basilbenchcondscondsgtirb/DSA-main_4196260-split-1.smt2,58012,unsat,.035950483
-out-basilbenchcondscondsgtirb/simplifyCFG-main_4196260-split-1.smt2,53551,unsat,.037967760
+out/basilbenchcondscondsgtirb/$GuardCleanup$main_4196260$split-1.smt2,19032,unsat,.031865695
+out/basilbenchcondscondsgtirb/$simplifyCFG$main_4196260$split-1.smt2,53551,unsat,.037252777
+out/basilbenchcondscondsgtirb/$CopyProp$main_4196260$split-1.smt2,41288,unsat,.038730180
+out/basilbenchcondscondsgtirb/$DSA$main_4196260$split-1.smt2,58012,unsat,.042213374
+out/basilbenchcondscondsgtirb/$Parameters$main_4196260$split-1.smt2,52308,unsat,.043521658
+out/basilbenchcondscondsgtirb/$AssumeCallPreserved$main_4196260$split-1.smt2,53695,unsat,.047114405
 
-  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+------------+----------------+----------+-------------+---------------
-                            case stmts. stmts after reduction% guards simp guards% queries unsat sat unknown    total time (h)        mean (s)   median (s)       stddev (s)   5th% (s)     95th% (s) T.O. proc/procs
-  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+------------+----------------+----------+-------------+---------------
-R0 out-basilbenchcondscondsgtirb     47          40         14      2          100       6     6   0       0 5.28200105556e-05 0.0316920063333 0.0309190025 0.00446314187455 0.02701072 0.03746344075             0/1
+  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+-----------+----------------+------------+-------------+--------+-----------
+                            case stmts. stmts after reduction% guards simp guards% queries unsat sat unknown    total time (h)        mean (s)  median (s)       stddev (s)     5th% (s)     95th% (s) procs TO procs unsat
+  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+-----------+----------------+------------+-------------+--------+-----------
+R0 out/basilbenchcondscondsgtirb     47          40         14      2          100       6     6   0       0 6.68605802778e-05 0.0401163481667 0.040471777 0.00535091079235 0.0332124655 0.04621621825        0           1
 
+CFG assertions:
+simplified to true / simplified to false / total
+396               / 0                / 1031
 
-  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+------------+----------------+----------+-------------+---------------
-                            case stmts. stmts after reduction% guards simp guards% queries unsat sat unknown    total time (h)        mean (s)   median (s)       stddev (s)   5th% (s)     95th% (s) T.O. proc/procs
-  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+------------+----------------+----------+-------------+---------------
-R0 out-basilbenchcondscondsgtirb     47          40         14      2          100       6     6   0       0 5.28200105556e-05 0.0316920063333 0.0309190025 0.00446314187455 0.02701072 0.03746344075             0/1
-
+________________________________________________________
+Executed in    1.77 secs      fish           external
+   usr time   54.15 millis    1.40 millis   52.75 millis
+   sys time   15.44 millis    0.15 millis   15.29 millis
 ```
 
 
