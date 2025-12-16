@@ -4,7 +4,7 @@ RUN echo 'export PATH=$(printf "%s/bin:" /nix/store/*-gnugrep-3.11 /nix/store/*-
 RUN source ./path.sh && set -x && \
   echo \
     /nix/store/*-ddisasm* \
-    /nix/store/*-aarch64-unknown-linux-gnu-gcc-* \
+    /nix/store/*-aarch64-unknown-linux-gnu-gcc-wrapper* \
     /nix/store/*bash-interactive* > inputs.txt && \
   python3 nix-compute-closure.py $(cat inputs.txt) > keep.txt
 USER 0
