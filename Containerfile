@@ -1,17 +1,19 @@
 FROM ghcr.io/uq-pac/basil-tools-docker:flake-1bf2-619d3503 AS tools
-ADD --chmod=555 https://raw.githubusercontent.com/katrinafyi/pac-nix/04338a7047537e181873ebfeefa9429a4ade7b42/nix-compute-closure.py nix-compute-closure.py
-RUN echo 'export PATH=$(printf "%s:" /nix/store/*-gnugrep-3.11/bin /nix/store/*-coreutils-9.7/bin /nix/store/*-findutils-4.10.0/bin /nix/store/*-python3-3.12.*/bin):$PATH' > path.sh
+COPY ./nix-compute-closure.py .
+RUN echo 'export PATH=$(printf "%s/bin:" /nix/store/*-gnugrep-3.11 /nix/store/*-coreutils-9.7 /nix/store/*-findutils-4.10.0 /nix/store/*-python3-3.12.*):$PATH' > path.sh
 RUN source ./path.sh && set -x && \
-  python3 nix-compute-closure.py \
+  echo \
     /nix/store/*-ddisasm* \
-    /nix/store/*-aarch64-unknown-linux-gnu-clang-wrapper-19.* \
     /nix/store/*-aarch64-unknown-linux-gnu-gcc-* \
-    /nix/store/*bash-interactive* > keep.txt
+    /nix/store/*bash-interactive* > inputs.txt && \
+  python3 nix-compute-closure.py $(cat inputs.txt) > keep.txt
 USER 0
+RUN source ./path.sh && echo "export PATH=\$PATH:$(printf ":%s/bin" $(cat inputs.txt))" > /tools-path.sh
 RUN source ./path.sh && for d in /nix/store/*; do if ! grep $d keep.txt; then chmod -R +rwx $d && rm -rf $d; fi; done
 
 FROM docker.io/ocaml/opam:ubuntu-24.04-ocaml-4.14
 COPY --from=tools /nix /nix
+COPY --from=tools /tools-path.sh .
 
 RUN sudo apt-get install cvc5 z3 pkg-config libgmp-dev python3 -y
 RUN opam install dune && eval $(opam env)
@@ -35,3 +37,4 @@ COPY --chown=opam ./basilbench /home/opam/basilbench
 
 RUN mkdir /home/opam/out
 RUN echo "eval $(opam env)" >> /home/opam/.bashrc
+RUN echo "source tools-path.sh" >> /home/opam/.bashrc
