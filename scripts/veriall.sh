@@ -9,3 +9,5 @@ do
   find $dir -type f -name '*.smt2' -print0 | xargs -0  -P 8 -I% bash scripts/runcvc5.sh % $odir
 done
 
+bash scripts/pc-tracking.sh
+
