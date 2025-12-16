@@ -1,6 +1,6 @@
 FROM ghcr.io/uq-pac/basil-tools-docker:flake-1bf2-619d3503 AS tools
 COPY ./nix-compute-closure.py .
-RUN echo 'export PATH=$(printf "%s/bin:" /nix/store/*-gnugrep-3.11 /nix/store/*-coreutils-9.7 /nix/store/*-findutils-4.10.0 /nix/store/*-python3-3.12.*):$PATH' > path.sh
+RUN echo 'export PATH=$(printf "%s/bin:" /nix/store/*-gnugrep-3.11 /nix/store/*-coreutils-9.7 /nix/store/*-findutils-4.10.0 /nix/store/*-python3-3.12.*)$PATH' > path.sh
 RUN source ./path.sh && set -x && \
   echo \
     /nix/store/*-ddisasm* \
@@ -8,12 +8,12 @@ RUN source ./path.sh && set -x && \
     /nix/store/*bash-interactive* > inputs.txt && \
   python3 nix-compute-closure.py $(cat inputs.txt) > keep.txt
 USER 0
-RUN source ./path.sh && echo "export PATH=\$PATH:$(printf ":%s/bin" $(cat inputs.txt))" > /tools-path.sh
+RUN source ./path.sh && echo "export PATH=\$PATH$(printf ":%s/bin" $(cat inputs.txt))" > /tools-path.sh
 RUN source ./path.sh && for d in /nix/store/*; do if ! grep $d keep.txt; then chmod -R +rwx $d && rm -rf $d; fi; done
 
 FROM docker.io/ocaml/opam:ubuntu-24.04-ocaml-4.14
 COPY --from=tools /nix /nix
-COPY --from=tools /tools-path.sh .
+COPY --from=tools /tools-path.sh /
 
 RUN sudo apt-get install cvc5 z3 pkg-config libgmp-dev python3 -y
 RUN opam install dune && eval $(opam env)
@@ -37,4 +37,4 @@ COPY --chown=opam ./basilbench /home/opam/basilbench
 
 RUN mkdir /home/opam/out
 RUN echo "eval $(opam env)" >> /home/opam/.bashrc
-RUN echo "source tools-path.sh" >> /home/opam/.bashrc
+RUN echo "source /tools-path.sh" >> /home/opam/.bashrc
