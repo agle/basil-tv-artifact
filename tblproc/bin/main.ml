@@ -1,5 +1,6 @@
-open Owl
-module D = Dataframe
+module D = Owl_dataframe
+module Stats = Owl_base_stats
+  (*
 
 let read_file filename =
   let lines = ref [] in
@@ -38,6 +39,7 @@ let reduc_stats folder =
     ~data:[| p stmts; p after; p stmt_reduction; p guards; p guard_reduction |]
     [| "stmts."; "stmts after"; "reduction%"; "guards"; "simp guards%" |]
 
+*)
 let summary (r : float array) =
   let m = Stats.mean r in
   let std = Stats.std r in
@@ -107,11 +109,10 @@ let tbl case d =
     | D.String_Series arr -> count arr
     | _ -> assert false
   in
-  let stats = reduc_stats case in
+  (*let stats = reduc_stats case in*)
   let rw = D.make ~data:[| D.pack_string_series [| case |] |] [| "case" |] in
   D.concat_horizontal rw
-    (D.concat_horizontal stats
-    @@ D.concat_horizontal (D.concat_horizontal outcomes times) failcount)
+    (D.concat_horizontal (D.concat_horizontal outcomes times) failcount)
 
 (* - : D.t =
 
@@ -146,7 +147,7 @@ let () =
   in
   let df =
     match xs with
-    | h :: tl -> List.fold_left Dataframe.concat_vertical h tl
+    | h :: tl -> List.fold_left D.concat_vertical h tl
     | _ -> failwith "no"
   in
   Owl_pretty.dataframe_to_string ~header:true ~max_col:12345

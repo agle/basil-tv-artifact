@@ -19,7 +19,7 @@
  (name tblproc)
  (synopsis "A short synopsis")
  (description "A longer description")
- (depends ocaml owl)
+ (depends ocaml owl-base)
  (tags
   ("add topics" "to describe" your project)))
 
