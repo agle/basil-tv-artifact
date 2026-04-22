@@ -8,6 +8,6 @@ time bash scripts/run.sh basilbench/gzip/gzip.gtirb
 time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb
 time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk.gtirb
 
-tblproc $(ls out/basilbenchbase-*/ -d)
+tblproc $(ls out/basilbench*/ -d)
 
 bash scripts/pc-tracking.sh

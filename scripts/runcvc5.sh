@@ -18,7 +18,7 @@ size=$(stat -c "%s" "$file")
 if [[ $TIMEOUT ]]; then
   hard_timeout=$TIMEOUT
 else
-  hard_timeout="60m"
+  hard_timeout="5m"
 fi
 
 

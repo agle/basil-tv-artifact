@@ -17,7 +17,7 @@ fi
 
 eval $(opam env)
 
-time java -jar $jar -i $i --lifter --pc assert --trim-early --simplify-tv $oname --dump-il $oname 2>&1 | tee $oname/output
+time java -jar $jar -i $i --lifter --pc assert --vl log.tv-eval --trim-early --simplify-tv $oname --dump-il $oname 2>&1 | tee $oname/output
 
 odir="$oname/tv_veri_result.csv"
 echo "Running verification...$odir with $jobs parallel solvers"

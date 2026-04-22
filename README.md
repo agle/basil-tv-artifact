@@ -29,13 +29,13 @@ We provide scripts to automate the process of running the container,
 1. To run the initial test
 
 ```
-bash preverify.sh
+time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh basilbench/conds/conds.gtirb 
 ```
 
 2. To run the main experiment
 
 ```
-bash runexperiment.sh
+time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
 ```
 
 Both of these emit output to the folder 'out', and start and leave the container running.
@@ -51,8 +51,14 @@ be done once, before any of the subsequent commands. The scripts
 automatically.
 
 ```bash
-podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest sleep infinity
+podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest infinity
 ```
+
+```bash
+mkdir out
+podman run -it ghcr.io/uq-pac/basil-tv-artifact:latest /bin/bash
+```
+
 
 If the output is something along the lines of:
 
@@ -304,6 +310,26 @@ podman kill basil-tv-artifact
 ```
 
 # Source Layout
+
+
+The container can be inspected with the following:
+
+
+```
+time podman run -v ./out:/home/opam/out:Z,U -it ghcr.io/uq-pac/basil-tv-artifact:latest bash
+```
+
+Inside we have:
+
+```bash
+opam@79a5e5547cfe:~$ ls -1
+BASIL             # BASIL decompiler source code
+basilbench        # Benchmark binaries
+scripts           # Benchmark scripts
+tblproc           # Benchmark scripts
+tv-sanity         # Interactive TV effect solver process
+```
+
 
 The source code for the paper's main contribution is located under the
 directory `BASIL/src/main/scala/ir/transforms/validate`. Notably
