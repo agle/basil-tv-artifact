@@ -1,0 +1,4 @@
+(executable
+ (public_name tv-sanity-wrapper)
+ (name main)
+ (libraries containers containers.unix))

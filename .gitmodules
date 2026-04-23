@@ -11,3 +11,6 @@
 [submodule "tv-sanity"]
 	path = tv-sanity
 	url = git@github.com:ncough/tv-sanity.git
+[submodule "tv-sanity-scoped"]
+	path = tv-sanity-scoped
+	url = https://github.com/ncough/tv-sanity.git
