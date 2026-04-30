@@ -34,10 +34,19 @@
 
 (prover
   (name tvsanity)
-  (cmd "ulimit -m 2000000 -t $timeout; tv-sanity  '$file'")
+  (cmd "ulimit -t $timeout; tv-sanity --timeout 999999999999 '$file'")
   (unsat "^unsat")
   (sat "^sat")
   (unknown "^unknown"))
+
+(prover
+  (name tvsanityscoped)
+  (cmd "ulimit -t $timeout; tv-sanity --timeout 999999999999 --scope '$file'")
+  (unsat "^unsat")
+  (sat "^sat")
+  (unknown "^unknown"))
+
+
 
 (dir
   (path ".")
@@ -52,7 +61,7 @@
     (run_provers
       (dirs  out/cntlm-uf)
       (provers (cvc5uf z3))
-      (timeout 300))))
+      (timeout 1200))))
 
 
 (task
@@ -70,7 +79,18 @@
   (action
     (run_provers
       (dirs  out/cntlm-ackermann)
-      (provers (cvc5 tvsanity))
+      (provers (cvc5 z3 tvsanityscoped))
+      (timeout 300))))
+
+
+
+(task
+  (name slowqueries)
+  (synopsis "run ackermann encoding")
+  (action
+    (run_provers
+      (dirs  out/broken)
+      (provers (tvsanity tvsanityscoped))
       (timeout 300))))
 
 (task

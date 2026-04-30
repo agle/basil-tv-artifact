@@ -5,9 +5,7 @@ import gnuplot_style as gp
 
 # https://gist.github.com/felixvuo/403bad18aa59e159680387121b5f80e1
 
-ack = pd.read_csv("out/ackermann.csv")
-axiom = pd.read_csv("out/axiom.csv")
-uf = pd.read_csv("out/uf.csv")
+ack = pd.read_csv("comparison.csv")
 
 def proc(df):
     df.rename(columns={
@@ -21,26 +19,25 @@ def proc(df):
     #    df = df.drop(columns=['result', 'time'])
     df['solved'] = range(len(df))
 
+    df = df[df['cumulative'] <= 2500]
+
     return df
 
-sanity_ack = ack[['tvsanity', 'tvsanity.time']]
-cvc_ack = ack[['cvc5', 'cvc5.time']]
-z3_ack = ack[['z3', 'z3.time']]
+axiom = ack[['cvc5quf', 'cvc5quf.time']]
+ackermann = ack[['cvc5uf', 'cvc5uf.time']]
+incr = ack[['Incr', 'Incr.time']]
+incr_dom = ack[['IncrDom', 'IncrDom.time']]
+incr_dom_spec = ack[['IncrDomSpecFI', 'IncrDomSpecFI.time']]
+incr_fallback = ack[['IncrFallback', 'IncrFallback.time']]
 
-z3_axiom = axiom[['z3', 'z3.time']]
-cvc_axiom = axiom[['cvc5quf', 'cvc5quf.time']]
-
-cvc_uf = uf[['cvc5uf', 'cvc5uf.time']]
-z3_uf = uf[['cvc5uf', 'cvc5uf.time']]
 
 data = {
-    "Ack. incremental": proc(sanity_ack),
-    "Ack. CVC5": proc(cvc_ack),
-    "Ack. Z3": proc(z3_ack),
-    "Axiom Z3":  proc(z3_axiom),
-    "Axiom CVC5": proc(cvc_axiom),
-    "UF Z3":  proc(z3_uf),
-    "UF CVC5": proc(cvc_uf)
+    "Ack. Spec. FI":  proc(incr_fallback),
+    #    "dom. spec. FI": proc(incr_dom_spec),
+    #    "dom. tree":  proc(incr_dom),
+    #        "incremental": proc(incr),
+    "Ack. batch": proc(ackermann),
+    "Axiom":  proc(axiom)
 }
 
 #data = pd.concat(data, ignore_index=True)
@@ -63,7 +60,7 @@ fig,ax = plt.subplots(figsize=(5,3))
 markers = ['x', '+', 'o', '1', 'o']
 i = 0
 for (s,df) in data.items():
-    ax.plot(df['cumulative'], df['solved'], label=s,linestyle=None)
+    ax.plot(df['cumulative'], df['solved'], label=s,linestyle=None,linewidth=1)
     i += 1
 
 plt.grid(True)

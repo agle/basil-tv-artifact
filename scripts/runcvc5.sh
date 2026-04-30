@@ -18,12 +18,12 @@ size=$(stat -c "%s" "$file")
 if [[ $TIMEOUT ]]; then
   hard_timeout=$TIMEOUT
 else
-  hard_timeout="5m"
+  hard_timeout="30m"
 fi
 
 
 simp_start=$(date +%s.%N)
-simp_outcome=$(timeout $hard_timeout tv-sanity --timeout $timeout "$file" | tail -n 1)
+simp_outcome=$(timeout $hard_timeout tv-sanity --scope --timeout 5000 --cascade-solver "$file" | tail -n 1)
 simp_end=$(date +%s.%N)
 simp_runtime=$(echo "$simp_end - $simp_start" | bc)
 
