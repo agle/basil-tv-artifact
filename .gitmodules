@@ -14,3 +14,6 @@
 [submodule "tv-sanity-scoped"]
 	path = tv-sanity-scoped
 	url = https://github.com/ncough/tv-sanity.git
+[submodule "bitwuzla"]
+	path = bitwuzla
+	url = https://github.com/ncough/bitwuzla.git
