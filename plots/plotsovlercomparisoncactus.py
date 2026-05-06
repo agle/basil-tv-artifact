@@ -15,6 +15,8 @@ parser.add_argument('files', metavar='F', type=str, nargs='+',
                     help='csv files to process')
 parser.add_argument('-e','--exclude',action='append',nargs='+',
     metavar=('exclude'),help='help:')
+parser.add_argument('-l','--label',action='append',nargs='+',
+    metavar=('label'),help='help:', default=[])
 args = parser.parse_args()
 
 files=args.files
@@ -42,12 +44,21 @@ def proc(df):
 
 aggdata = []
 
+labels = dict(map(lambda x : x[0].split("="), args.label))
+
+def label(l):
+    if labels.get(l) is None:
+        return l
+    else:
+        return labels[l]
+
+
 for f in files:
     ack = pd.read_csv(f)
     for c in ack.iloc[:, 1:-1]:
         if (not c.endswith(".time")) and (not c == "") and not [c] in args.exclude:
             r = ack[[c, c + ".time"]]
-            data[c] = proc(r)
+            data[label(c)] = proc(r)
 
             u,s,to = util.agg_result(ack[c])
             row = [c, u, s, to, ack[c + ".time"].sum() / 60.0]
