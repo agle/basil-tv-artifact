@@ -25,7 +25,8 @@ RUN git clone https://github.com/sneeuwballen/benchpress.git
 RUN cd benchpress && git checkout b0033cb1f900161f9e3212b47242899f59827895 && opam install .
 
 COPY --chown=opam ./BASIL /home/opam/BASIL
-RUN cd /home/opam/BASIL && ./mill assembly
+RUN mkdir -p /home/opam/BASIL/out/assembly.dest/
+COPY --chown=opam  basil.jar /home/opam/BASIL/out/assembly.dest/out.jar
 
 COPY --chown=opam ./tv-sanity /home/opam/tv-sanity
 RUN cd /home/opam/tv-sanity && eval $(opam env) && dune build --profile=release && dune install

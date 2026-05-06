@@ -4,9 +4,11 @@
 
 i=$1
 #oname=$2
-oname="out/$(echo "$i" | sed  -E 's/[\.-\/]//g')"
+oname="$2/$(echo "$i" | sed  -E 's/[\.-\/]//g')"
 mkdir -p $oname
 jar=BASIL/out/assembly.dest/out.jar
+jar=/Users/uqamich4/Documents/programming/basil-tv-artifact/basil.jar
+jar=/Users/uqamich4/Documents/programming/basil-tv-artifact/smoke.jar
 
 
 if [[ $JOBS ]]; then
