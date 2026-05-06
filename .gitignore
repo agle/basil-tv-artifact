@@ -1,3 +1,5 @@
 .~lock.results1.ods#
+__pycache__
+**/__pycache__
 *.il
 *.smt2
