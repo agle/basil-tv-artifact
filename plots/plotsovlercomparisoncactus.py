@@ -13,6 +13,8 @@ import util
 parser = argparse.ArgumentParser(description='Process some integers.')
 parser.add_argument('files', metavar='F', type=str, nargs='+',
                     help='csv files to process')
+parser.add_argument('-e','--exclude',action='append',nargs='+',
+    metavar=('exclude'),help='help:')
 args = parser.parse_args()
 
 files=args.files
@@ -43,7 +45,7 @@ aggdata = []
 for f in files:
     ack = pd.read_csv(f)
     for c in ack.iloc[:, 1:-1]:
-        if (not c.endswith(".time")) and (not c == ""):
+        if (not c.endswith(".time")) and (not c == "") and not [c] in args.exclude:
             r = ack[[c, c + ".time"]]
             data[c] = proc(r)
 
