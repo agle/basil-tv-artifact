@@ -5,7 +5,17 @@ import gnuplot_style as gp
 
 # https://gist.github.com/felixvuo/403bad18aa59e159680387121b5f80e1
 
-ack = pd.read_csv("comparison.csv")
+
+import argparse
+
+parser = argparse.ArgumentParser(description='Process some integers.')
+parser.add_argument('files', metavar='F', type=str, nargs='+',
+                    help='csv files to process')
+args = parser.parse_args()
+
+files=args.files
+
+data = {}
 
 def proc(df):
     df.rename(columns={
@@ -23,22 +33,26 @@ def proc(df):
 
     return df
 
-axiom = ack[['cvc5quf', 'cvc5quf.time']]
-ackermann = ack[['cvc5uf', 'cvc5uf.time']]
-incr = ack[['Incr', 'Incr.time']]
-incr_dom = ack[['IncrDom', 'IncrDom.time']]
-incr_dom_spec = ack[['IncrDomSpecFI', 'IncrDomSpecFI.time']]
-incr_fallback = ack[['IncrFallback', 'IncrFallback.time']]
+
+for f in files:
+    ack = pd.read_csv(f)
+    for c in ack.iloc[:, 1:-1]:
+        if (not c.endswith(".time")) and (not c == ""):
+            r = ack[[c, c + ".time"]]
+            data[c] = proc(r)
 
 
-data = {
-    "Ack. Spec. FI":  proc(incr_fallback),
-    #    "dom. spec. FI": proc(incr_dom_spec),
-    #    "dom. tree":  proc(incr_dom),
-    #        "incremental": proc(incr),
-    "Ack. batch": proc(ackermann),
-    "Axiom":  proc(axiom)
-}
+
+
+sanity = ack[['tvsanity', 'tvsanity.time']]
+axiom = ack[['axiom', 'axiom.time']]
+ackermann = ack[['ackermann', 'ackermann.time']]
+#incr = ack[['Incr', 'Incr.time']]
+#incr_dom = ack[['IncrDom', 'IncrDom.time']]
+#incr_dom_spec = ack[['IncrDomSpecFI', 'IncrDomSpecFI.time']]
+#incr_fallback = ack[['IncrFallback', 'IncrFallback.time']]
+
+
 
 #data = pd.concat(data, ignore_index=True)
 
