@@ -69,11 +69,11 @@ print(pd.DataFrame(aggdata, columns=["solver", "unsat", "sat", "unk", "time (min
 
 
 
-params = {'text.usetex' : True,
-          'font.size' : 11,
-          'font.family' : 'times',
-          }
-plt.rcParams.update(params) 
+#params = {'text.usetex' : True,
+#          'font.size' : 11,
+#          'font.family' : 'times',
+#          }
+#plt.rcParams.update(params) 
 
 
 fig,ax = plt.subplots(figsize=(5,3))

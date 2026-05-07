@@ -28,7 +28,6 @@ gunzip out/axiom.csv.gz
 python3 plots/plotsovlercomparisoncactus.py out/ackermann.csv out/axiom.csv \
   --label 'tvsanity=Optim.' --label 'nospeculative=Incr.' --label 'cvc5quf=Batch'
 
-. env/bin/activate && python scripts/plot.py
 
-
+echo "out/comparison_plot_cactus.pdf"
 
