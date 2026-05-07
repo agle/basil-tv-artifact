@@ -22,14 +22,14 @@ The host shell used throughout is `bash`.
 podman image load -i basil-tv-artifact-image.tar.gz
 ```
 
-## Scripts
+## Running Container
 
-We provide scripts to automate the process of running the container,
 
 1. To run the initial test
 
 ```
-time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh basilbench/conds/conds.gtirb 
+time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U -it  \
+  ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh basilbench/conds/conds.gtirb 
 ```
 
 2. To run the main experiment

@@ -12,11 +12,17 @@
 #RUN source ./path.sh && for d in /nix/store/*; do if ! grep $d keep.txt; then chmod -R +rwx $d && rm -rf $d; fi; done
 
 FROM debian:testing-backports AS bitwuzla
-
 RUN apt-get update && apt-get install -y python3-mesonpy ninja-build meson libmpfr-dev libgmp-dev git gcc build-essential pkg-config cmake
 COPY bitwuzla ./bitwuzla/
 RUN bash -c 'cd bitwuzla && mkdir usr && ./configure.py --prefix=$(realpath usr) && cd build && meson compile && ninja install'
 ENTRYPOINT ["bitwuzla/usr/bin/bitwuzla"]
+
+
+FROM debian:testing-backports AS bitwuzla-rbin
+RUN apt-get update && apt-get install -y wget unzip 
+RUN wget "https://github.com/bitwuzla/bitwuzla/releases/download/0.9.0/Bitwuzla-Linux-x86_64-static.zip"
+RUN unzip "Bitwuzla-Linux-x86_64-static.zip"
+ENTRYPOINT ["Bitwuzla-Linux-x86_64-static/bin/bitwuzla"]
 
 
 FROM docker.io/ocaml/opam:debian-ocaml-5.3
@@ -52,9 +58,10 @@ COPY plots /home/opam/plots
 COPY --chown=opam ./scripts /home/opam/scripts
 COPY --chown=opam ./basilbench /home/opam/basilbench
 
-COPY --from=bitwuzla bitwuzla/usr/bin/bitwuzla /usr/bin/bitwuzla-patched
-COPY --from=bitwuzla bitwuzla/usr/bin/bitwuzla /usr/bin/bitwuzla
+COPY --from=bitwuzla bitwuzla/usr/bin/bitwuzla /usr/bin/bitwuzla_patched
+COPY --from=bitwuzla-rbin Bitwuzla-Linux-x86_64-static/bin/bitwuzla /usr/bin/bitwuzla
 
 RUN mkdir /home/opam/out
 RUN echo "eval $(opam env)" >> /home/opam/.bashrc
+RUN echo "source $(realpath env/bin/activate)" >> /home/opam/.bashrc
 #RUN echo "source /tools-path.sh" >> /home/opam/.bashrc
