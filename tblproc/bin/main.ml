@@ -44,14 +44,14 @@ let summary (r : float array) =
   let m = Stats.mean r in
   let std = Stats.std r in
   let median = Stats.median r in
-  let total = Stats.sum r /. 60. /. 60. in
+  let total = Stats.sum r /. 60. in
   let hi = Stats.percentile r 95. in
   let lo = Stats.percentile r 5. in
   let p u = D.pack_float_series [| u |] in
   D.make
     ~data:[| p total; p m; p median; p std; p lo; p hi |]
     [|
-      "total time (h)";
+      "total time (min)";
       "mean (s)";
       "median (s)";
       "stddev (s)";
@@ -112,7 +112,7 @@ let tbl case d =
   (*let stats = reduc_stats case in*)
   let rw = D.make ~data:[| D.pack_string_series [| case |] |] [| "case" |] in
   D.concat_horizontal rw
-    (D.concat_horizontal (D.concat_horizontal outcomes times) failcount)
+    (D.concat_horizontal failcount (D.concat_horizontal outcomes times) )
 
 (* - : D.t =
 

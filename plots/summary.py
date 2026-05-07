@@ -6,12 +6,25 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import gnuplot_style as gp
 from functools import reduce
-import utils
+from util import *
+import tabulate
 
 
-files = [
-    "out/smoke-basilbenchcntlm-nodukcntlm-nodukgtirb/tv_veri_result.csv"
-]
+import argparse
+
+parser = argparse.ArgumentParser(description='Process some integers.')
+parser.add_argument('files', metavar='F', type=str, nargs='+',
+                    help='csv files to process')
+parser.add_argument('--summary', dest='tool', action='store_const',
+                    const="summary", default="summary",
+                    help='summary table')
+parser.add_argument('--procs', dest='tool', action='store_const',
+                    const="procs", default="summary",
+                    help='list procs')
+args = parser.parse_args()
+
+files=args.files
+
 
 cols = ["slug", "program", "proc", "split", "transform",  "result", "time"]
 data = []
@@ -21,9 +34,38 @@ d1 = {}
 k = 0
 j = 0
 
+guardinfo = {}
+
 # only get unsat
 for i in files:
-    with open(i, 'r') as f:
+
+
+    with open(i + "/output", 'r') as f:
+        i = i.removesuffix("/")
+        linfo =  {'before-stmt-count': 1, 'before-guard-total-count': 0, 'before-guard-simple-count': 0, 
+                  'before-guard-complex-unique-count': 0, 'before-guard-complex-HasFlagRegisters-count': 0, 
+                'after-guard-total-count': 1, 'after-guard-simple-count': 1, 'after-guard-complex-unique-count': 0, 
+                  'after-stmt-count': 0}
+        for l in f.readlines():
+            if not "tv-eval-marker" in l:
+                continue
+            segs = l.split("tv-eval-marker:")[1].strip().split(" ")[0].split('=')
+            linfo[segs[0]] = int(segs[1])
+
+        gbefore = linfo['before-guard-total-count']
+        gsimp = linfo['after-guard-simple-count']
+        gsimp = 100 * float(gsimp) / gbefore
+
+        stmtbefore = linfo['before-stmt-count']
+        stmtdelta = 100.0 * (linfo['after-stmt-count'] - stmtbefore) / stmtbefore
+
+
+        guardinfo[i] = (stmtbefore, stmtdelta, gbefore, gsimp)
+
+
+
+    with open(i + "/tv_veri_result.csv", 'r') as f:
+
         for line in f.readlines():
             line = line.strip()
             if line == "file,sizebytes,outcome,time":
@@ -161,36 +203,25 @@ def agg_proc(series):
 
 def summary_table():
     df = data
-    summary = pd.DataFrame({"prog": [], "outcome":[],"procs": [], "time": []})
-
+    summary = pd.DataFrame({"prog": [], "stmts": [] , "Delta stmt. %": [] , "guards" : [], "simp. guards %": [], "result U,S,TO":[],"procs U,S,TO": [], "time (min)": []})
     for label,df in  df.groupby(['program']):
+        label = label[0].removesuffix("/")
         res=df.agg({'result': agg_result, 'time': 'sum' })
         by_proc = df.groupby(['proc']).agg({'result': agg_result})
         proc_res = by_proc.agg({'result': agg_proc})['result']
 
-        row = pd.DataFrame({"prog": [label], "outcome":[res['result']],"procs": [proc_res], "time": [res['time']]})
+        (stmtbefore, stmtdelta, gbefore, gsimp) = guardinfo[label]
+
+        row = pd.DataFrame({"prog": [label], "stmts": [stmtbefore] , "Delta stmt. %": [stmtdelta] , 
+                            "guards" : [gbefore], "simp. guards %": [gsimp], 
+                            "result U,S,TO":[res['result']], "procs U,S,TO": [proc_res], "time (min)": [res['time']]} )
         summary=pd.concat([summary, row])
-    print(summary)
+    print(tabulate.tabulate(summary, headers='keys', tablefmt='psql'))
 
 
-
-
-import argparse
-
-parser = argparse.ArgumentParser(description='Process some integers.')
-parser.add_argument('files', metavar='F', type=str, nargs='+',
-                    help='csv files to process')
-parser.add_argument('--summary', dest='tool', action='store_const',
-                    const="summary", default="summary",
-                    help='summary table')
-parser.add_argument('--procs', dest='tool', action='store_const',
-                    const="procs", default="summary",
-                    help='list procs')
-args = parser.parse_args()
-
-files=args.files
 
 if (args.tool == "summary"):
     summary_table()
 if (args.tool == "procs"):
     proc()
+

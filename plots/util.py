@@ -8,6 +8,7 @@ def acc_res(a, b):
     elif b == "unsat":
         return (u+1,s,to)
     else:
+        print((b))
         return (u,s,to+1)
 
 def agg_result(series):

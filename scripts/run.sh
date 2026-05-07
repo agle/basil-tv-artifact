@@ -17,12 +17,19 @@ fi
 
 eval $(opam env)
 
-#time java -jar $jar -i $i --lifter --pc assert --vl log.tv-eval --trim-early --simplify-tv $oname --dump-il $oname 2>&1 | tee $oname/output
+time java -jar $jar -i $i --lifter --pc assert --vl log.tv-eval --trim-early --simplify-tv $oname --dump-il $oname 2>&1 | tee $oname/output
 
 odir="$oname/tv_veri_result.csv"
 echo "Running verification...$odir with $jobs parallel solvers"
 echo "file,sizebytes,outcome,time" | tee $odir
 find $oname -type f -name '*.smt2' -print0 | xargs -0  -P $jobs -I% bash scripts/runcvc5.sh % $odir
-tblproc "$oname"
+
+
+echo ""
+
+source env/bin/activate
+python3 plots/summary.py $oname
+
+echo ""
 
 bash scripts/pc-tracking.sh

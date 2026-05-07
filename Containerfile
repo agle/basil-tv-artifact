@@ -11,6 +11,14 @@
 #RUN source ./path.sh && echo "export PATH=\$PATH$(printf ":%s/bin" $(cat inputs.txt))" > /tools-path.sh
 #RUN source ./path.sh && for d in /nix/store/*; do if ! grep $d keep.txt; then chmod -R +rwx $d && rm -rf $d; fi; done
 
+FROM debian:testing-backports AS bitwuzla
+
+RUN apt-get update && apt-get install -y python3-mesonpy ninja-build meson libmpfr-dev libgmp-dev git gcc build-essential pkg-config cmake
+COPY bitwuzla ./bitwuzla/
+RUN bash -c 'cd bitwuzla && mkdir usr && ./configure.py --prefix=$(realpath usr) && cd build && meson compile && ninja install'
+ENTRYPOINT ["bitwuzla/usr/bin/bitwuzla"]
+
+
 FROM docker.io/ocaml/opam:debian-ocaml-5.3
 #COPY --from=tools /nix /nix
 #COPY --from=tools /tools-path.sh /
@@ -40,9 +48,12 @@ COPY --chown=opam ./scripts/requirements.txt requirements.txt
 RUN python3 -m venv env && . env/bin/activate && pip install -r requirements.txt
 
 
+COPY plots /home/opam/plots
 COPY --chown=opam ./scripts /home/opam/scripts
 COPY --chown=opam ./basilbench /home/opam/basilbench
 
+COPY --from=bitwuzla bitwuzla/usr/bin/bitwuzla /usr/bin/bitwuzla-patched
+COPY --from=bitwuzla bitwuzla/usr/bin/bitwuzla /usr/bin/bitwuzla
 
 RUN mkdir /home/opam/out
 RUN echo "eval $(opam env)" >> /home/opam/.bashrc
