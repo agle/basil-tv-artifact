@@ -4,7 +4,7 @@
 This reproducibility package is publicly available at
 [github.com/UQ-PAC/basil-tv-artifact](https://github.com/UQ-PAC/basil-tv-artifact).
 
-It has been tested on a debian x86_64 machine, and an ubuntu 25 x86_64 with
+It has been tested on a debian, ubuntu 25 and fedora x86_64 machine,
 podman and docker, respectively, on a machine with a 13th Gen Intel(R) Core(TM)
 i5-13600H.
 
