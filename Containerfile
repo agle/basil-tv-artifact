@@ -30,13 +30,14 @@ FROM docker.io/ocaml/opam:debian-ocaml-5.3
 #COPY --from=tools /tools-path.sh /
 
 USER root
-RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y cvc5 z3 pkg-config libgmp-dev python3 gnuplot liblapacke-dev libopenblas-dev zlib1g-dev bc openjdk-25-jre-headless libjemalloc-dev libsqlite3-dev
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y cvc5 z3 pkg-config libgmp-dev python3 gnuplot zlib1g-dev bc openjdk-25-jre-headless libjemalloc-dev libsqlite3-dev libcurl4-gnutls-dev
 USER opam
 RUN opam install dune && eval $(opam env)
-RUN opam install parsexp sexplib0 owl
+RUN opam install parsexp sexplib0
 
 RUN git clone https://github.com/sneeuwballen/benchpress.git
-RUN cd benchpress && git checkout b0033cb1f900161f9e3212b47242899f59827895 && opam install .
+#RUN cd benchpress && git checkout b0033cb1f900161f9e3212b47242899f59827895 && opam install .
+RUN cd benchpress && opam install .
 
 COPY --chown=opam ./BASIL /home/opam/BASIL
 RUN cd /home/opam/BASIL && ./mill assembly
@@ -44,8 +45,8 @@ RUN cd /home/opam/BASIL && ./mill assembly
 COPY --chown=opam ./tv-sanity /home/opam/tv-sanity
 RUN cd /home/opam/tv-sanity && eval $(opam env) && dune build --profile=release && dune install
 
-COPY --chown=opam ./tblproc /home/opam/tblproc
-RUN cd /home/opam/tblproc && eval $(opam env) && dune build --profile=release && dune install
+#COPY --chown=opam ./tblproc /home/opam/tblproc
+#RUN cd /home/opam/tblproc && eval $(opam env) && dune build --profile=release && dune install
 
 USER root
 RUN apt-get install -y python3-venv python3-pip 

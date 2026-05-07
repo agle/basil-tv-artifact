@@ -90,13 +90,11 @@ ax.set(title="Cumulative time for number of cuts solved",
 fig.tight_layout()
 ax.legend()
 
-plt.savefig("graph.pdf", 
-            #This is simple recomendation for publication plots
+plt.savefig("out/comparison_plot_cactus.pdf", 
             dpi=1000, 
-            # Plot will be occupy a maximum of available space
             bbox_inches='tight', 
             )
 
 
-plt.show()
+#plt.show()
 

@@ -25,69 +25,30 @@ podman image load -i basil-tv-artifact-image.tar.gz
 ## Running Container
 
 
-1. To run the initial test
+1. To run the initial test to make sure the demo is working
 
 ```
-time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U -it  \
-  ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh basilbench/conds/conds.gtirb 
+export TASK=basilbench/conds/conds.gtirb ; time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U.rw -it  \
+  ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh $TASK
 ```
 
-2. To run the main experiment
+The jobs evironment variable corresponds to the number of concurrent TV queries
+to solve. It is generally recommended to limit jobs to 1 or 2, as each job
+already runs a portfolio of 3 solvers.
 
-```
-time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
-```
+Timeout defaults to "1m" meaning 1m, this could be reduced to 10s to reduce total time.
 
-Both of these emit output to the folder 'out', and start and leave the container running.
+- Check that the results have appeard in the directory out/
+- It should output the following table:
 
-Below we provide instructions for manually running the experiemnts, and their expected output.
+      +----+-------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
+      |    | prog                          |   stmts |   Delta stmt. % |   guards |   simp. guards % | result U,S,TO   | procs U,S,TO   |   time (min) |
+      |----+-------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------|
+      |  0 | out/basilbenchcondscondsgtirb |      46 |        -71.7391 |        2 |              100 | (4, 0, 0)       | (1, 0, 0)      |    0.0837277 |
+      +----+-------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
 
+The out folder on the host should contain the following files:
 
-## Starting the container
-
-We start the container with a long running process in the background, this must
-be done once, before any of the subsequent commands. The scripts
-`./preverify.sh` and `runexperiemnt.sh` and `start-container.sh` do this
-automatically.
-
-```bash
-podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest infinity
-```
-
-```bash
-mkdir out
-podman run -it ghcr.io/uq-pac/basil-tv-artifact:latest /bin/bash
-```
-
-
-If the output is something along the lines of:
-
-```
-Error: creating container storage: the container name "basil-tv-artifact" is already in use by <sha>. You have to remove that container to be able to r
-euse that name: that name is already in use, or use --replace to instruct Podman to do so.
-```
-
-The container is already running and nothing needs to be done.
-
-(!) subsequent commands expect the container to have the name
-    `basil-tv-artifact` as set above
-
-## Initial smoke test
-
-Assuming the container has been started as above, the following commands run
-the basil decompiler and translation validator on the trivial example in Figure
-2.
-
-```bash
-time podman exec basil-tv-artifact bash scripts/run.sh basilbench/conds/conds.gtirb | tee -a preverify-output.log
-podman cp basil-tv-artifact:/home/opam/out .
-```
-
-The output can then be found in `out` and copied to host as above or inspected
-by entering the container, this contains the following files:
-
-- `out/table.csv` --- summary table with
-columns corresponding to those in the paper  (this is output by the script)
 - `out/basilbenchcondscondsgtirb/summary.csv` --- row summary table corresponding to this benchmark
 - `out/basilbenchcondscondsgtirb/tv_veri_result.csv` --- result of every
 smt query
@@ -95,106 +56,52 @@ smt query
 emitted by the translation validator
 
 
-This will output the results to the directory `./out`, and leave the container running once it returns.
-To stop the container run the command
+2. Run an individual benchmark
 
-The output of the command (and stored in) `preverify-output.log` should contain the following:
+An individual benchmark can be run by replacing the TASK variable in the above
+command with one of the below:
 
-(the warnings are due to a bug in the scala runtime with jdk25 and can be safely ignored)
+  basilbench/9base-6/cat/cat.gtirb
+  basilbench/9base-6/strings/strings.gtirb
+  basilbench/9base-6/date/date.gtirb
+  basilbench/gzip/gzip_O0.gtirb
+  basilbench/gzip/gzip.gtirb
+  basilbench/cntlm-noduk/cntlm-noduk.gtirb
+  basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb
+
+
+2. To run all the benchmarks
 
 ```
-WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by scala.runtime.LazyVals$ (file:/home/opam/BASIL/out/assembly.dest/out.jar)
-WARNING: Please consider reporting this to the maintainers of class scala.runtime.LazyVals$
-WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
-[INFO]   Basil
-         Version: (unknown version)
-         Commit:  (unknown commit)
-[INFO]   [!] Loading Program
-[INFO]   [!] Using ELF data from GTIRB: basilbench/conds/conds.gtirb
-[INFO]   [!] Inserting PC-tracking requires/ensures
-[INFO]   [!] Typecheck Passed
-[INFO]   [!] Removing external function calls
-[INFO]   [!] Stripping Unreachable
-[INFO]   [!] Removed 17 functions (1 remaining)
-[INFO]   [!] Removed unreachable blocks
-[INFO]   [!] Typecheck Passed
-[INFO]   tv-eval-marker: before-stmt-count=47
-[INFO]   tv-eval-marker: before-guard-total-count=2
-[INFO]   tv-eval-marker: before-guard-simple-count=0
-[INFO]   tv-eval-marker: before-guard-complex-unique-count=2
-[INFO]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=2
-[INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : $Parameters$main_4196260$split-1
-[INFO]   Write query out/basilbenchcondscondsgtirb/$Parameters$main_4196260$split-1.smt2
-[INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : $AssumeCallPreserved$main_4196260$split-1
-[INFO]   Write query out/basilbenchcondscondsgtirb/$AssumeCallPreserved$main_4196260$split-1.smt2
-[INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : $simplifyCFG$main_4196260$split-1
-[INFO]   Write query out/basilbenchcondscondsgtirb/$simplifyCFG$main_4196260$split-1.smt2
-[INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : $DSA$main_4196260$split-1
-[INFO]   Write query out/basilbenchcondscondsgtirb/$DSA$main_4196260$split-1.smt2
-[INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : $CopyProp$main_4196260$split-1
-[INFO]   Write query out/basilbenchcondscondsgtirb/$CopyProp$main_4196260$split-1.smt2
-Map(main_4196260 -> Map(ZF_1:bv1 -> booltobv1(eq(bvadd(var2_4196264_bv64_2:bv64, 0xfffffffffff45aef:bv64), 0x0:bv64))), indirect_call_launchpad -> Map())
-[INFO]   Splitting main_4196260 into 1 elements
-[INFO]   Generating TV for : $GuardCleanup$main_4196260$split-1
-[INFO]   Write query out/basilbenchcondscondsgtirb/$GuardCleanup$main_4196260$split-1.smt2
-[INFO]   tv-eval-marker: after-guard-total-count=2
-[INFO]   tv-eval-marker: after-guard-simple-count=2
-[INFO]   tv-eval-marker: after-guard-complex-unique-count=0
-List()
-[INFO]   tv-eval-marker: after-stmt-count=40
-[INFO]   [!] Simplify :: Writing simplification validation
-[INFO]   [!] Stripping Unreachable
-[INFO]   [!] Removed 1 functions (1 remaining)
-[INFO]   [!] Translating to Boogie
-[INFO]   [!] Typecheck Passed
-[INFO]   Writing output
-
-real	0m1.473s
-user	0m5.581s
-sys	0m0.298s
-Running verification...out/basilbenchcondscondsgtirb/tv_veri_result.csv with 16 parallel solvers
-file,sizebytes,outcome,time
-out/basilbenchcondscondsgtirb/$GuardCleanup$main_4196260$split-1.smt2,19032,unsat,.031865695
-out/basilbenchcondscondsgtirb/$simplifyCFG$main_4196260$split-1.smt2,53551,unsat,.037252777
-out/basilbenchcondscondsgtirb/$CopyProp$main_4196260$split-1.smt2,41288,unsat,.038730180
-out/basilbenchcondscondsgtirb/$DSA$main_4196260$split-1.smt2,58012,unsat,.042213374
-out/basilbenchcondscondsgtirb/$Parameters$main_4196260$split-1.smt2,52308,unsat,.043521658
-out/basilbenchcondscondsgtirb/$AssumeCallPreserved$main_4196260$split-1.smt2,53695,unsat,.047114405
-
-  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+-----------+----------------+------------+-------------+--------+-----------
-                            case stmts. stmts after reduction% guards simp guards% queries unsat sat unknown    total time (h)        mean (s)  median (s)       stddev (s)     5th% (s)     95th% (s) procs TO procs unsat
-  +-----------------------------+------+-----------+----------+------+------------+-------+-----+---+-------+-----------------+---------------+-----------+----------------+------------+-------------+--------+-----------
-R0 out/basilbenchcondscondsgtirb     47          40         14      2          100       6     6   0       0 6.68605802778e-05 0.0401163481667 0.040471777 0.00535091079235 0.0332124655 0.04621621825        0           1
-
-FG assertions:
-simplified to true / simplified to false / total
-4               / 0                / 4
-
-________________________________________________________
-Executed in    1.77 secs      fish           external
-   usr time   54.15 millis    1.40 millis   52.75 millis
-   sys time   15.44 millis    0.15 millis   15.29 millis
+time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
 ```
+
+This can take a substantial amount of time (multiple hours)
+
+3. Run the solver comparison
+
+```
+time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/benchpress.sh
+```
+
+This can take a substantial amount of time (multiple hours)
+
+Both of these emit output to the folder 'out'.
 
 
 ### Exploring Container Contents
 
 The container can be inspected interactively with the following command:
 
-```
-podman exec -it basil-tv-artifact bash
+```bash
+podman run -v ./out:/home/opam/out:Z,U -it  \
+  ghcr.io/uq-pac/basil-tv-artifact:latest bash
 ```
 
 Now the script can be invoked manually on a specific file:
 
 ```
-bash scripts/run.sh basilbench/conds/conds.gtirb
+(env) opam@d5a03f21c22c:~$ bash scripts/run.sh basilbench/conds/conds.gtirb
 ```
 
 ## Complete results reproduction
@@ -251,21 +158,6 @@ in a shorter timeframe.
 processes around, it is a good idea to run `pkill cvc5 & pkill z3 & pkill
 tv-sanity` in the container to clean these up between runs.
 
-
-1. Enter an interactive shell:
-
-```bash
-user@host$ podman exec -it basil-tv-artifact bash
-```
-
-2. Reduce timeout
-
-```bash
-opam@container$ export TIMEOUT=10m
-```
-
-Optionally set number of threads via `JOBS` environment variable, but by default the number of cores available is used.
-
 3. Run the desired benchmarks, the gtirb files correspond to each row of the table in order:
 
 (run inside the container at home directory)
@@ -301,14 +193,6 @@ time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk.gtirb
 tblproc $(ls out/basilbenchbase-*/ -d)
 ```
 
-### Stopping the container
-
-Once the experiments are finished the container can be stopped and removed with
-
-```
-podman kill basil-tv-artifact
-```
-
 # Source Layout
 
 
@@ -327,6 +211,7 @@ BASIL             # BASIL decompiler source code
 basilbench        # Benchmark binaries
 scripts           # Benchmark scripts
 tblproc           # Benchmark scripts
+plots             # Benchmark scripts
 tv-sanity         # Interactive TV effect solver process
 ```
 
@@ -388,5 +273,56 @@ To compile and lift new benchmarks from c source code, [the script
 here](https://github.com/agle/cross-docker-scripts) can be used, this pulls a
 separate docker container which includes cross-compilers linux-elf aarch64
 (basil's only supported input) and ddisasm.
+
+---
+
+
+## Starting the container
+
+You can start the container and leave it running, and use opam exec (rather than podman run),
+for example if mounting out/ does not work
+
+```bash
+podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest infinity
+```
+
+```bash
+mkdir out
+podman run -it ghcr.io/uq-pac/basil-tv-artifact:latest /bin/bash
+```
+
+
+If the output is something along the lines of:
+
+```
+Error: creating container storage: the container name "basil-tv-artifact" is already in use by <sha>. You have to remove that container to be able to r
+euse that name: that name is already in use, or use --replace to instruct Podman to do so.
+```
+
+The container is already running and nothing needs to be done.
+
+(!) subsequent commands expect the container to have the name
+    `basil-tv-artifact` as set above
+
+## Initial smoke test
+
+Assuming the container has been started as above, the following commands run
+the basil decompiler and translation validator on the trivial example in Figure
+2.
+
+```bash
+time podman exec basil-tv-artifact bash scripts/run.sh basilbench/conds/conds.gtirb | tee -a preverify-output.log
+podman cp basil-tv-artifact:/home/opam/out .
+```
+
+
+### Stopping the container
+
+Once the experiments are finished the container can be stopped and removed with
+
+```
+podman kill basil-tv-artifact
+```
+
 
 

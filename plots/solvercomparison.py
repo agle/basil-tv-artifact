@@ -113,7 +113,7 @@ ax2.set(ylabel="time (s)", xlabel=None)
 
 
 fig.tight_layout()
-plt.savefig("plot.pdf")
+plt.savefig("out/plot.pdf")
 
 #ax.show()
 #for i in data['transform'].unique():
