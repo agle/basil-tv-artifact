@@ -61,7 +61,7 @@ for f in files:
             data[label(c)] = proc(r)
 
             u,s,to = util.agg_result(ack[c])
-            row = [c, u, s, to, ack[c + ".time"].sum() / 60.0]
+            row = [label(c), u, s, to, ack[c + ".time"].sum() / 60.0]
             aggdata.append(row)
 
 
