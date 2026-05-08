@@ -24,7 +24,7 @@ podman image load -i basil-tv-artifact-image.tar.gz
 ## Running Container
 
 
-1. To run the initial test to make sure the demo is working
+### 1. To run the initial test to make sure the demo is working
 
 ```
 export TASK=basilbench/conds/conds.gtirb ; time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it  \
@@ -55,7 +55,7 @@ smt query
 emitted by the translation validator
 
 
-2. Run an individual benchmark
+### 2. Run an individual benchmark
 
 An individual benchmark can be run by replacing the TASK variable in the above
 command with one of the below:
@@ -106,7 +106,7 @@ host $ podman run -v ./out:/home/opam/out:Z,U -it  \
 ```
 
 
-2. To run all the benchmarks
+### 3. To run all the benchmarks
 
 ```bash
 time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
@@ -130,7 +130,7 @@ By default the number of jobs used is set to the number of cores available (the 
 The timeout defaults to 60 minutes. These can be configured with the `JOBS` and `TIMEOUT` environment variables:
 
 ```bash
-time podman run -e JOBS=4 -e TIMEOUT=10s -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
+time podman run -e JOBS=2 -e TIMEOUT=10s -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
 ```
 
 `TIMEOUT` is passed to the command `timeout` which supports the following
@@ -142,11 +142,11 @@ format:
 
 Note that the solver already runs as portfolio so do not set `JOBS` higher than `nproc / 3`.
 
-3. Run the solver comparison
+### 4. Run the solver comparison
 
 ```
-time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/benchpress.sh
-open our/
+time podman run -e JOBS=1 -e TIMEOUT="1m" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/benchpress.sh
+open comparison_plot_cactus.pdf
 ```
 
 This can take a substantial amount of time (multiple hours), consider reducing the timeout to 10 seconds as several cases 
