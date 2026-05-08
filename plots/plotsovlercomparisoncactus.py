@@ -69,15 +69,16 @@ print(pd.DataFrame(aggdata, columns=["solver", "unsat", "sat", "unk", "time (min
 
 
 
-#params = {'text.usetex' : True,
-#          'font.size' : 11,
-#          'font.family' : 'times',
-#          }
-#plt.rcParams.update(params) 
+params = {'text.usetex' : True,
+          'font.size' : 11,
+          'font.family' : 'times',
+          }
+plt.rcParams.update(params) 
 
 
 fig,ax = plt.subplots(figsize=(5,3))
 
+ax.set_xscale('log');
 markers = ['x', '+', 'o', '1', 'o']
 i = 0
 for (s,df) in data.items():
@@ -86,11 +87,11 @@ for (s,df) in data.items():
 
 plt.grid(True)
 ax.set(title="Cumulative time for number of cuts solved",
-       ylabel="Cuts solved", xlabel="Cumulative time (s)")
+       ylabel="Cuts solved ", xlabel="Cumulative time (log) (s)")
 fig.tight_layout()
 ax.legend()
 
-plt.savefig("out/comparison_plot_cactus.pdf", 
+plt.savefig("comparison_plot_cactus.pdf", 
             dpi=1000, 
             bbox_inches='tight', 
             )

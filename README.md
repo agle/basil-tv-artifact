@@ -4,9 +4,8 @@
 This reproducibility package is publicly available at
 [github.com/UQ-PAC/basil-tv-artifact](https://github.com/UQ-PAC/basil-tv-artifact).
 
-It has been tested on a debian, ubuntu 25 and fedora x86_64 machine,
-podman and docker, respectively, on a machine with a 13th Gen Intel(R) Core(TM)
-i5-13600H.
+It has been tested on Fedora x86_64 using podman, on machine with a 13th Gen
+Intel(R) Core(TM) i7-12700.
 
 The following instructions use `podman`, all commands should also be compatible with
 the `docker` invocation in place of `podman`.
