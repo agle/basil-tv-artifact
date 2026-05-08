@@ -174,8 +174,7 @@ format:
 > A duration of 0 disables the associated timeout.
 
 Note that the solver already runs as portfolio so do not set `JOBS` higher than `nproc / 3`.
-Be aware that a large number of jobs and longer timeouts can easily lead to
-memory exhaustion.
+Be aware that a large number of jobs and longer timeouts can easily lead to memory exhaustion.
 
 ### 4. Run the solver comparison
 
