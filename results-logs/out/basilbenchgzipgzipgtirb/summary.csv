@@ -1,0 +1,2 @@
+case,procs TO,procs unsat,queries,unsat,sat,unknown,total time (min),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+out/basilbenchgzipgzipgtirb/,0,48,765,765,0,0,8.44440115,0.662305972549,0.057095,3.10178144939,0.01881,2.3250804,

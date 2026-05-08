@@ -1,0 +1,2 @@
+case,procs TO,procs unsat,queries,unsat,sat,unknown,total time (min),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+out/basilbenchcntlm-nodukcntlm-nodukgtirb/,0,110,1160,1160,0,0,15.7376031833,0.814013957759,0.0476235,3.03552482787,0.01827395,4.3035772,

@@ -23,6 +23,37 @@ podman image load -i basil-tv-artifact-image.tar.gz
 
 ## Running Container
 
+### 0. Reproducing table from logs
+
+The logs are stored in results-logs.
+
+The table can be made using:
+
+```
+podman run ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/repro-from-logs.sh 
+```
+
+```
++----+-------------------------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
+|    | prog                                            |   stmts |   Delta stmt. % |   guards |   simp. guards % | result U,S,TO   | procs U,S,TO   |   time (min) |
+|----+-------------------------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------|
+|  0 | out/basilbenchbase-catcatgtirb                  |    8104 |        -28.4921 |      380 |          97.3684 | (216, 0, 0)     | (34, 0, 0)     |      50.7885 |
+|  0 | out/basilbenchbase-datedategtirb                |   14137 |        -36.309  |      568 |          98.5915 | (300, 0, 0)     | (51, 0, 0)     |     111.172  |
+|  0 | out/basilbenchbase-stringsstringsgtirb          |   11563 |        -28.0896 |      498 |          98.3936 | (308, 0, 0)     | (51, 0, 0)     |      57.699  |
+|  0 | out/basilbenchcntlm-nodukcntlm-noduk_gtirb      |  122563 |        -56.2168 |     2414 |         100      | (952, 0, 0)     | (124, 0, 0)    |     396.249  |
+|  0 | out/basilbenchcntlm-nodukcntlm-nodukgtirb       |   97609 |        -42.5524 |     2622 |          99.7712 | (928, 0, 0)     | (110, 0, 0)    |     756.456  |
+|  0 | out/basilbenchgzipgzip_gtirb                    |   60031 |        -60.1772 |     1436 |          99.8607 | (696, 0, 0)     | (76, 0, 0)     |     152.577  |
+|  0 | out/basilbenchgzipgzipgtirb                     |   39929 |        -33.6823 |     1656 |          99.0942 | (612, 0, 0)     | (48, 0, 0)     |     443.768  |
+|  0 | out/smoke-basilbenchcntlm-nodukcntlm-nodukgtirb |   97609 |        -42.5524 |     2622 |          99.7712 | (0, 0, 1649)    | (0, 0, 110)    |     290.393  |
++----+-------------------------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
+```
+
+This simply calls the script `plots/summary.py` on each subdirectory of `results-logs/out`. These each contain 
+
+  1. A csv file containing the result of each smt solver run: `tv_veri_result.csv`
+  2. The output of the basil decompiler with extra bookmarking log messages enabled: `output`
+
+Similar log files are produced in the `./out/` host directory by the following tasks, which mount this folder into the container.
 
 ### 1. To run the initial test to make sure the demo is working
 

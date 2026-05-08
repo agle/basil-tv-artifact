@@ -15,5 +15,5 @@ basil-tv-artifact-image.tar.gz: Containerfile
 	bash build-image.sh
 
 artifact.zip: basil-tv-artifact-image.tar.gz 
-	zip artifact.zip basil-tv-artifact-image.tar.gz README.md
+	zip artifact.zip basil-tv-artifact-image.tar.gz README.md LICENSE.md
 	sha256sum artifact.zip

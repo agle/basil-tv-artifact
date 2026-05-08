@@ -62,6 +62,8 @@ COPY --chown=opam ./basilbench /home/opam/basilbench
 COPY --from=bitwuzla bitwuzla/usr/bin/bitwuzla /usr/bin/bitwuzla_patched
 COPY --from=bitwuzla-rbin Bitwuzla-Linux-x86_64-static/bin/bitwuzla /usr/bin/bitwuzla
 
+COPY results-logs results-logs
+
 RUN mkdir /home/opam/out
 RUN echo "eval $(opam env)" >> /home/opam/.bashrc
 RUN echo "source $(realpath env/bin/activate)" >> /home/opam/.bashrc

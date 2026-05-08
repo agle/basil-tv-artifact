@@ -1,0 +1,2 @@
+case,procs TO,procs unsat,queries,unsat,sat,unknown,total time (min),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+out/basilbenchbase-datedategtirb/,0,51,375,375,0,0,2.0746957,0.331951312,0.036878,1.04586314072,0.0166689,1.5872552,

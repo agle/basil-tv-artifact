@@ -2,6 +2,9 @@
 
 set -x
 
+
+podman run ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/repro-from-logs.sh 
+
 echo "run microtest "
 
 export TASK=basilbench/conds/conds.gtirb ; time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it  \

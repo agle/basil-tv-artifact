@@ -1,0 +1,2 @@
+case,procs TO,procs unsat,queries,unsat,sat,unknown,total time (min),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+out/basilbenchbase-catcatgtirb/,0,34,270,270,0,0,0.930898033333,0.20686622963,0.038282,0.542468052923,0.0160321,1.11318745,

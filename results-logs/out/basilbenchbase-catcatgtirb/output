@@ -1,0 +1,962 @@
+[INFO]   Basil
+         Version: 0.1.2-alpha-1157-gd350a7a27
+         Commit:  d350a7a27e3939a52085c5ef0c828793ad1ec44c
+[INFO]   [!] Loading Program
+[INFO]   [!] Using ELF data from GTIRB: basilbench/9base-6/cat/cat.gtirb
+[ERROR]   Lift failure d53b4404 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:130)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:120)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:120)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:55)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:94)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.BitmapIndexedSetNode.foreach(HashSet.scala:951)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:958)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:161)
+            ir.IRLoading$.load(IRLoading.scala:94)
+            util.RunUtils$.$anonfun$3(RunUtils.scala:82)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:82)
+            util.RunUtils$.run(RunUtils.scala:60)
+            basil.main.Main$.$anonfun$16(Main.scala:537)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:246)
+            basil.main.Main$.main(Main.scala:538)
+            basil.main.Main.main(Main.scala) [ins@OfflineLifter.scala:140]
+[ERROR]   Lift failure d53b4420 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:130)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:120)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:120)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:55)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:94)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:951)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:161)
+            ir.IRLoading$.load(IRLoading.scala:94)
+            util.RunUtils$.$anonfun$3(RunUtils.scala:82)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:82)
+            util.RunUtils$.run(RunUtils.scala:60)
+            basil.main.Main$.$anonfun$16(Main.scala:537)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:246)
+            basil.main.Main$.main(Main.scala:538)
+            basil.main.Main.main(Main.scala) [ins@OfflineLifter.scala:140]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:130)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:120)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:120)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:55)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:94)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:951)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:161)
+            ir.IRLoading$.load(IRLoading.scala:94)
+            util.RunUtils$.$anonfun$3(RunUtils.scala:82)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:82)
+            util.RunUtils$.run(RunUtils.scala:60)
+            basil.main.Main$.$anonfun$16(Main.scala:537)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:246)
+            basil.main.Main$.main(Main.scala:538)
+            basil.main.Main.main(Main.scala) [ins@OfflineLifter.scala:140]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:130)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:120)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:120)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:55)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:94)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:951)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:161)
+            ir.IRLoading$.load(IRLoading.scala:94)
+            util.RunUtils$.$anonfun$3(RunUtils.scala:82)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:82)
+            util.RunUtils$.run(RunUtils.scala:60)
+            basil.main.Main$.$anonfun$16(Main.scala:537)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:246)
+            basil.main.Main$.main(Main.scala:538)
+            basil.main.Main.main(Main.scala) [ins@OfflineLifter.scala:140]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:130)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:120)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:120)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:55)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:94)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:951)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:161)
+            ir.IRLoading$.load(IRLoading.scala:94)
+            util.RunUtils$.$anonfun$3(RunUtils.scala:82)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:82)
+            util.RunUtils$.run(RunUtils.scala:60)
+            basil.main.Main$.$anonfun$16(Main.scala:537)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:246)
+            basil.main.Main$.main(Main.scala:538)
+            basil.main.Main.main(Main.scala) [ins@OfflineLifter.scala:140]
+[ERROR]   Lift failure d53b4421 : java.lang.Exception: not supported
+          lifter.aslpOffline$package$.v_split_fun_57428(aslpOffline.scala:828)
+            lifter.aslpOffline$package$.f_A64_decoder(aslpOffline.scala:24)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$1(OfflineLifter.scala:130)
+            translating.offlineLifter.Lifter$.liftBlockBytes$$anonfun$adapted$1(OfflineLifter.scala:120)
+            scala.collection.immutable.Vector1.map(Vector.scala:2155)
+            scala.collection.immutable.Vector1.map(Vector.scala:386)
+            translating.offlineLifter.Lifter$.liftBlockBytes(OfflineLifter.scala:120)
+            translating.OfflineLifterInsnLoader$BlockPos.toStatements(InsnLoader.scala:55)
+            translating.OfflineLifterInsnLoader.decodeBlock(InsnLoader.scala:94)
+            translating.GTIRBToIR.createIR$$anonfun$4$$anonfun$1(GTIRBToIR.scala:178)
+            scala.collection.immutable.HashSet.foreach(HashSet.scala:951)
+            translating.GTIRBToIR.createIR$$anonfun$4(GTIRBToIR.scala:175)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)
+            scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)
+            scala.collection.IterableOnceOps.foreach(IterableOnce.scala:619)
+            scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:617)
+            scala.collection.AbstractIterable.foreach(Iterable.scala:935)
+            scala.collection.IterableOps$WithFilter.foreach(Iterable.scala:905)
+            translating.GTIRBToIR.createIR(GTIRBToIR.scala:173)
+            ir.IRLoading$.loadGTIRB(IRLoading.scala:161)
+            ir.IRLoading$.load(IRLoading.scala:94)
+            util.RunUtils$.$anonfun$3(RunUtils.scala:82)
+            scala.Option.getOrElse(Option.scala:201)
+            util.RunUtils$.loadAndTranslate(RunUtils.scala:82)
+            util.RunUtils$.run(RunUtils.scala:60)
+            basil.main.Main$.$anonfun$16(Main.scala:537)
+            scala.util.DynamicVariable.withValue(DynamicVariable.scala:59)
+            gtirb.GTIRBReadELF$.withWarnings(GTIRBReadELF.scala:246)
+            basil.main.Main$.main(Main.scala:538)
+            basil.main.Main.main(Main.scala) [ins@OfflineLifter.scala:140]
+[INFO]   [!] Inserting PC-tracking requires/ensures
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Removing external function calls
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 89 functions (49 remaining)
+[INFO]   [!] Removed unreachable blocks
+[INFO]   [!] Typecheck Passed
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 0 functions (50 remaining)
+[DEBUG]   tv-eval-marker: before-stmt-count=8104 [validatedSimplifyPipeline@SimplifyPipeline.scala:374]
+[DEBUG]   tv-eval-marker: before-guard-total-count=380 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: before-guard-simple-count=144 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: before-guard-complex-unique-count=236 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: before-guard-complex-VarsTooMany-count=56 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: before-guard-complex-HasFlagRegisters-count=236 [reportToLog$default$2@CountGuardStatements.scala:65]
+[INFO]   Splitting exits_4198688 into 2 elements
+[INFO]   Generating TV for : $Parameters$exits_4198688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$exits_4198688$split-1.smt2
+[INFO]   Generating TV for : $Parameters$exits_4198688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$exits_4198688$split-2.smt2
+[INFO]   Splitting fmtlocaleinit_4209552 into 1 elements
+[INFO]   Generating TV for : $Parameters$fmtlocaleinit_4209552$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$fmtlocaleinit_4209552$split-1.smt2
+[INFO]   Splitting fmtfdinit_4209364 into 1 elements
+[INFO]   Generating TV for : $Parameters$fmtfdinit_4209364$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$fmtfdinit_4209364$split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4209456 into 1 elements
+[INFO]   Generating TV for : $Parameters$__fmtFdFlush_4209456$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtFdFlush_4209456$split-1.smt2
+[INFO]   Splitting __flagfmt_4208112 into 1 elements
+[INFO]   Generating TV for : $Parameters$__flagfmt_4208112$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__flagfmt_4208112$split-1.smt2
+[INFO]   Splitting __fmtpad_4202756 into 2 elements
+[INFO]   Generating TV for : $Parameters$__fmtpad_4202756$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtpad_4202756$split-1.smt2
+[INFO]   Generating TV for : $Parameters$__fmtpad_4202756$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtpad_4202756$split-2.smt2
+[INFO]   Splitting __fmtflush_4202032 into 1 elements
+[INFO]   Generating TV for : $Parameters$__fmtflush_4202032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtflush_4202032$split-1.smt2
+[INFO]   Splitting fullrune_4210160 into 1 elements
+[INFO]   Generating TV for : $Parameters$fullrune_4210160$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$fullrune_4210160$split-1.smt2
+[INFO]   Splitting chartorune_4209760 into 1 elements
+[INFO]   Generating TV for : $Parameters$chartorune_4209760$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$chartorune_4209760$split-1.smt2
+[INFO]   Splitting __rfmtpad_4203024 into 2 elements
+[INFO]   Generating TV for : $Parameters$__rfmtpad_4203024$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__rfmtpad_4203024$split-1.smt2
+[INFO]   Generating TV for : $Parameters$__rfmtpad_4203024$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__rfmtpad_4203024$split-2.smt2
+[INFO]   Splitting runetochar_4209936 into 1 elements
+[INFO]   Generating TV for : $Parameters$runetochar_4209936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$runetochar_4209936$split-1.smt2
+[INFO]   Splitting __fmtcpy_4203296 into 3 elements
+[INFO]   Generating TV for : $Parameters$__fmtcpy_4203296$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtcpy_4203296$split-1.smt2
+[INFO]   Generating TV for : $Parameters$__fmtcpy_4203296$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtcpy_4203296$split-2.smt2
+[INFO]   Generating TV for : $Parameters$__fmtcpy_4203296$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtcpy_4203296$split-3.smt2
+[INFO]   Splitting __badfmt_4208400 into 1 elements
+[INFO]   Generating TV for : $Parameters$__badfmt_4208400$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__badfmt_4208400$split-1.smt2
+[INFO]   Splitting getcallerpc_4201920 into 1 elements
+[INFO]   Generating TV for : $Parameters$getcallerpc_4201920$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$getcallerpc_4201920$split-1.smt2
+[INFO]   Splitting unlock_4199332 into 1 elements
+[INFO]   Generating TV for : $Parameters$unlock_4199332$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$unlock_4199332$split-1.smt2
+[INFO]   Splitting __fmtunlock_4209744 into 1 elements
+[INFO]   Generating TV for : $Parameters$__fmtunlock_4209744$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtunlock_4209744$split-1.smt2
+[INFO]   Splitting __fmtinstall_4208464 into 2 elements
+[INFO]   Generating TV for : $Parameters$__fmtinstall_4208464$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtinstall_4208464$split-1.smt2
+[INFO]   Generating TV for : $Parameters$__fmtinstall_4208464$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtinstall_4208464$split-2.smt2
+[INFO]   Splitting lock_4199120 into 1 elements
+[INFO]   Generating TV for : $Parameters$lock_4199120$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$lock_4199120$split-1.smt2
+[INFO]   Splitting __fmtlock_4209728 into 1 elements
+[INFO]   Generating TV for : $Parameters$__fmtlock_4209728$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtlock_4209728$split-1.smt2
+[INFO]   Splitting __fmtdispatch_4208688 into 8 elements
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-1.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-2.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-3.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-4.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-5.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-6
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-6.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-7
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-7.smt2
+[INFO]   Generating TV for : $Parameters$__fmtdispatch_4208688$split-8
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$__fmtdispatch_4208688$split-8.smt2
+[INFO]   Splitting dofmt_4202176 into 5 elements
+[INFO]   Generating TV for : $Parameters$dofmt_4202176$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$dofmt_4202176$split-1.smt2
+[INFO]   Generating TV for : $Parameters$dofmt_4202176$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$dofmt_4202176$split-2.smt2
+[INFO]   Generating TV for : $Parameters$dofmt_4202176$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$dofmt_4202176$split-3.smt2
+[INFO]   Generating TV for : $Parameters$dofmt_4202176$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$dofmt_4202176$split-4.smt2
+[INFO]   Generating TV for : $Parameters$dofmt_4202176$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$dofmt_4202176$split-5.smt2
+[INFO]   Splitting vfprint_4201072 into 1 elements
+[INFO]   Generating TV for : $Parameters$vfprint_4201072$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$vfprint_4201072$split-1.smt2
+[INFO]   Splitting fprint_4200960 into 1 elements
+[INFO]   Generating TV for : $Parameters$fprint_4200960$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$fprint_4200960$split-1.smt2
+[INFO]   Splitting vseprint_4201184 into 1 elements
+[INFO]   Generating TV for : $Parameters$vseprint_4201184$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$vseprint_4201184$split-1.smt2
+[INFO]   Splitting sysfatal_4200560 into 1 elements
+[INFO]   Generating TV for : $Parameters$sysfatal_4200560$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$sysfatal_4200560$split-1.smt2
+[INFO]   Splitting p9write_4200816 into 2 elements
+[INFO]   Generating TV for : $Parameters$p9write_4200816$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$p9write_4200816$split-1.smt2
+[INFO]   Generating TV for : $Parameters$p9write_4200816$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$p9write_4200816$split-2.smt2
+[INFO]   Splitting cat_4198032 into 2 elements
+[INFO]   Generating TV for : $Parameters$cat_4198032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$cat_4198032$split-1.smt2
+[INFO]   Generating TV for : $Parameters$cat_4198032$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$cat_4198032$split-2.smt2
+[INFO]   Splitting strecpy_4201936 into 1 elements
+[INFO]   Generating TV for : $Parameters$strecpy_4201936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$strecpy_4201936$split-1.smt2
+[INFO]   Splitting rerrstr_4201312 into 1 elements
+[INFO]   Generating TV for : $Parameters$rerrstr_4201312$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$rerrstr_4201312$split-1.smt2
+[INFO]   Splitting errstr_4201540 into 1 elements
+[INFO]   Generating TV for : $Parameters$errstr_4201540$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$errstr_4201540$split-1.smt2
+[INFO]   Splitting werrstr_4201780 into 1 elements
+[INFO]   Generating TV for : $Parameters$werrstr_4201780$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$werrstr_4201780$split-1.smt2
+[INFO]   Splitting p9open_4198832 into 1 elements
+[INFO]   Generating TV for : $Parameters$p9open_4198832$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$p9open_4198832$split-1.smt2
+[INFO]   Splitting p9main_4198208 into 2 elements
+[INFO]   Generating TV for : $Parameters$p9main_4198208$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$p9main_4198208$split-1.smt2
+[INFO]   Generating TV for : $Parameters$p9main_4198208$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$p9main_4198208$split-2.smt2
+[INFO]   Splitting main_4197696 into 1 elements
+[INFO]   Generating TV for : $Parameters$main_4197696$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$Parameters$main_4197696$split-1.smt2
+[INFO]   Splitting exits_4198688 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$exits_4198688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$exits_4198688$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$exits_4198688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$exits_4198688$split-2.smt2
+[INFO]   Splitting fmtlocaleinit_4209552 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$fmtlocaleinit_4209552$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$fmtlocaleinit_4209552$split-1.smt2
+[INFO]   Splitting fmtfdinit_4209364 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$fmtfdinit_4209364$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$fmtfdinit_4209364$split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4209456 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtFdFlush_4209456$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtFdFlush_4209456$split-1.smt2
+[INFO]   Splitting __flagfmt_4208112 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__flagfmt_4208112$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__flagfmt_4208112$split-1.smt2
+[INFO]   Splitting __fmtpad_4202756 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtpad_4202756$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtpad_4202756$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtpad_4202756$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtpad_4202756$split-2.smt2
+[INFO]   Splitting __fmtflush_4202032 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtflush_4202032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtflush_4202032$split-1.smt2
+[INFO]   Splitting fullrune_4210160 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$fullrune_4210160$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$fullrune_4210160$split-1.smt2
+[INFO]   Splitting chartorune_4209760 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$chartorune_4209760$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$chartorune_4209760$split-1.smt2
+[INFO]   Splitting __rfmtpad_4203024 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__rfmtpad_4203024$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__rfmtpad_4203024$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__rfmtpad_4203024$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__rfmtpad_4203024$split-2.smt2
+[INFO]   Splitting runetochar_4209936 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$runetochar_4209936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$runetochar_4209936$split-1.smt2
+[INFO]   Splitting __fmtcpy_4203296 into 3 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtcpy_4203296$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtcpy_4203296$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtcpy_4203296$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtcpy_4203296$split-2.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtcpy_4203296$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtcpy_4203296$split-3.smt2
+[INFO]   Splitting __badfmt_4208400 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__badfmt_4208400$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__badfmt_4208400$split-1.smt2
+[INFO]   Splitting getcallerpc_4201920 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$getcallerpc_4201920$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$getcallerpc_4201920$split-1.smt2
+[INFO]   Splitting unlock_4199332 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$unlock_4199332$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$unlock_4199332$split-1.smt2
+[INFO]   Splitting __fmtunlock_4209744 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtunlock_4209744$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtunlock_4209744$split-1.smt2
+[INFO]   Splitting __fmtinstall_4208464 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtinstall_4208464$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtinstall_4208464$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtinstall_4208464$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtinstall_4208464$split-2.smt2
+[INFO]   Splitting lock_4199120 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$lock_4199120$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$lock_4199120$split-1.smt2
+[INFO]   Splitting __fmtlock_4209728 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtlock_4209728$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtlock_4209728$split-1.smt2
+[INFO]   Splitting __fmtdispatch_4208688 into 8 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-2.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-3.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-4.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-5.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-6
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-6.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-7
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-7.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$__fmtdispatch_4208688$split-8
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$__fmtdispatch_4208688$split-8.smt2
+[INFO]   Splitting dofmt_4202176 into 5 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$dofmt_4202176$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$dofmt_4202176$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$dofmt_4202176$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$dofmt_4202176$split-2.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$dofmt_4202176$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$dofmt_4202176$split-3.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$dofmt_4202176$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$dofmt_4202176$split-4.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$dofmt_4202176$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$dofmt_4202176$split-5.smt2
+[INFO]   Splitting vfprint_4201072 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$vfprint_4201072$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$vfprint_4201072$split-1.smt2
+[INFO]   Splitting fprint_4200960 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$fprint_4200960$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$fprint_4200960$split-1.smt2
+[INFO]   Splitting vseprint_4201184 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$vseprint_4201184$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$vseprint_4201184$split-1.smt2
+[INFO]   Splitting sysfatal_4200560 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$sysfatal_4200560$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$sysfatal_4200560$split-1.smt2
+[INFO]   Splitting p9write_4200816 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$p9write_4200816$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$p9write_4200816$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$p9write_4200816$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$p9write_4200816$split-2.smt2
+[INFO]   Splitting cat_4198032 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$cat_4198032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$cat_4198032$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$cat_4198032$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$cat_4198032$split-2.smt2
+[INFO]   Splitting strecpy_4201936 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$strecpy_4201936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$strecpy_4201936$split-1.smt2
+[INFO]   Splitting rerrstr_4201312 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$rerrstr_4201312$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$rerrstr_4201312$split-1.smt2
+[INFO]   Splitting errstr_4201540 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$errstr_4201540$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$errstr_4201540$split-1.smt2
+[INFO]   Splitting werrstr_4201780 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$werrstr_4201780$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$werrstr_4201780$split-1.smt2
+[INFO]   Splitting p9open_4198832 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$p9open_4198832$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$p9open_4198832$split-1.smt2
+[INFO]   Splitting p9main_4198208 into 2 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$p9main_4198208$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$p9main_4198208$split-1.smt2
+[INFO]   Generating TV for : $AssumeCallPreserved$p9main_4198208$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$p9main_4198208$split-2.smt2
+[INFO]   Splitting main_4197696 into 1 elements
+[INFO]   Generating TV for : $AssumeCallPreserved$main_4197696$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$AssumeCallPreserved$main_4197696$split-1.smt2
+[INFO]   Splitting exits_4198688 into 2 elements
+[INFO]   Generating TV for : $DSA$exits_4198688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$exits_4198688$split-1.smt2
+[INFO]   Generating TV for : $DSA$exits_4198688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$exits_4198688$split-2.smt2
+[INFO]   Splitting fmtlocaleinit_4209552 into 1 elements
+[INFO]   Generating TV for : $DSA$fmtlocaleinit_4209552$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$fmtlocaleinit_4209552$split-1.smt2
+[INFO]   Splitting fmtfdinit_4209364 into 1 elements
+[INFO]   Generating TV for : $DSA$fmtfdinit_4209364$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$fmtfdinit_4209364$split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4209456 into 1 elements
+[INFO]   Generating TV for : $DSA$__fmtFdFlush_4209456$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtFdFlush_4209456$split-1.smt2
+[INFO]   Splitting __flagfmt_4208112 into 1 elements
+[INFO]   Generating TV for : $DSA$__flagfmt_4208112$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__flagfmt_4208112$split-1.smt2
+[INFO]   Splitting __fmtpad_4202756 into 2 elements
+[INFO]   Generating TV for : $DSA$__fmtpad_4202756$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtpad_4202756$split-1.smt2
+[INFO]   Generating TV for : $DSA$__fmtpad_4202756$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtpad_4202756$split-2.smt2
+[INFO]   Splitting __fmtflush_4202032 into 1 elements
+[INFO]   Generating TV for : $DSA$__fmtflush_4202032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtflush_4202032$split-1.smt2
+[INFO]   Splitting fullrune_4210160 into 1 elements
+[INFO]   Generating TV for : $DSA$fullrune_4210160$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$fullrune_4210160$split-1.smt2
+[INFO]   Splitting chartorune_4209760 into 1 elements
+[INFO]   Generating TV for : $DSA$chartorune_4209760$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$chartorune_4209760$split-1.smt2
+[INFO]   Splitting __rfmtpad_4203024 into 2 elements
+[INFO]   Generating TV for : $DSA$__rfmtpad_4203024$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__rfmtpad_4203024$split-1.smt2
+[INFO]   Generating TV for : $DSA$__rfmtpad_4203024$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__rfmtpad_4203024$split-2.smt2
+[INFO]   Splitting runetochar_4209936 into 1 elements
+[INFO]   Generating TV for : $DSA$runetochar_4209936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$runetochar_4209936$split-1.smt2
+[INFO]   Splitting __fmtcpy_4203296 into 3 elements
+[INFO]   Generating TV for : $DSA$__fmtcpy_4203296$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtcpy_4203296$split-1.smt2
+[INFO]   Generating TV for : $DSA$__fmtcpy_4203296$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtcpy_4203296$split-2.smt2
+[INFO]   Generating TV for : $DSA$__fmtcpy_4203296$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtcpy_4203296$split-3.smt2
+[INFO]   Splitting __badfmt_4208400 into 1 elements
+[INFO]   Generating TV for : $DSA$__badfmt_4208400$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__badfmt_4208400$split-1.smt2
+[INFO]   Splitting getcallerpc_4201920 into 1 elements
+[INFO]   Generating TV for : $DSA$getcallerpc_4201920$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$getcallerpc_4201920$split-1.smt2
+[INFO]   Splitting unlock_4199332 into 1 elements
+[INFO]   Generating TV for : $DSA$unlock_4199332$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$unlock_4199332$split-1.smt2
+[INFO]   Splitting __fmtunlock_4209744 into 1 elements
+[INFO]   Generating TV for : $DSA$__fmtunlock_4209744$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtunlock_4209744$split-1.smt2
+[INFO]   Splitting __fmtinstall_4208464 into 2 elements
+[INFO]   Generating TV for : $DSA$__fmtinstall_4208464$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtinstall_4208464$split-1.smt2
+[INFO]   Generating TV for : $DSA$__fmtinstall_4208464$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtinstall_4208464$split-2.smt2
+[INFO]   Splitting lock_4199120 into 1 elements
+[INFO]   Generating TV for : $DSA$lock_4199120$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$lock_4199120$split-1.smt2
+[INFO]   Splitting __fmtlock_4209728 into 1 elements
+[INFO]   Generating TV for : $DSA$__fmtlock_4209728$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtlock_4209728$split-1.smt2
+[INFO]   Splitting __fmtdispatch_4208688 into 8 elements
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-1.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-2.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-3.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-4.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-5.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-6
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-6.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-7
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-7.smt2
+[INFO]   Generating TV for : $DSA$__fmtdispatch_4208688$split-8
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$__fmtdispatch_4208688$split-8.smt2
+[INFO]   Splitting dofmt_4202176 into 5 elements
+[INFO]   Generating TV for : $DSA$dofmt_4202176$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$dofmt_4202176$split-1.smt2
+[INFO]   Generating TV for : $DSA$dofmt_4202176$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$dofmt_4202176$split-2.smt2
+[INFO]   Generating TV for : $DSA$dofmt_4202176$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$dofmt_4202176$split-3.smt2
+[INFO]   Generating TV for : $DSA$dofmt_4202176$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$dofmt_4202176$split-4.smt2
+[INFO]   Generating TV for : $DSA$dofmt_4202176$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$dofmt_4202176$split-5.smt2
+[INFO]   Splitting vfprint_4201072 into 1 elements
+[INFO]   Generating TV for : $DSA$vfprint_4201072$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$vfprint_4201072$split-1.smt2
+[INFO]   Splitting fprint_4200960 into 1 elements
+[INFO]   Generating TV for : $DSA$fprint_4200960$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$fprint_4200960$split-1.smt2
+[INFO]   Splitting vseprint_4201184 into 1 elements
+[INFO]   Generating TV for : $DSA$vseprint_4201184$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$vseprint_4201184$split-1.smt2
+[INFO]   Splitting sysfatal_4200560 into 1 elements
+[INFO]   Generating TV for : $DSA$sysfatal_4200560$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$sysfatal_4200560$split-1.smt2
+[INFO]   Splitting p9write_4200816 into 2 elements
+[INFO]   Generating TV for : $DSA$p9write_4200816$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$p9write_4200816$split-1.smt2
+[INFO]   Generating TV for : $DSA$p9write_4200816$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$p9write_4200816$split-2.smt2
+[INFO]   Splitting cat_4198032 into 2 elements
+[INFO]   Generating TV for : $DSA$cat_4198032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$cat_4198032$split-1.smt2
+[INFO]   Generating TV for : $DSA$cat_4198032$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$cat_4198032$split-2.smt2
+[INFO]   Splitting strecpy_4201936 into 1 elements
+[INFO]   Generating TV for : $DSA$strecpy_4201936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$strecpy_4201936$split-1.smt2
+[INFO]   Splitting rerrstr_4201312 into 1 elements
+[INFO]   Generating TV for : $DSA$rerrstr_4201312$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$rerrstr_4201312$split-1.smt2
+[INFO]   Splitting errstr_4201540 into 1 elements
+[INFO]   Generating TV for : $DSA$errstr_4201540$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$errstr_4201540$split-1.smt2
+[INFO]   Splitting werrstr_4201780 into 1 elements
+[INFO]   Generating TV for : $DSA$werrstr_4201780$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$werrstr_4201780$split-1.smt2
+[INFO]   Splitting p9open_4198832 into 1 elements
+[INFO]   Generating TV for : $DSA$p9open_4198832$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$p9open_4198832$split-1.smt2
+[INFO]   Splitting p9main_4198208 into 2 elements
+[INFO]   Generating TV for : $DSA$p9main_4198208$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$p9main_4198208$split-1.smt2
+[INFO]   Generating TV for : $DSA$p9main_4198208$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$p9main_4198208$split-2.smt2
+[INFO]   Splitting main_4197696 into 1 elements
+[INFO]   Generating TV for : $DSA$main_4197696$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$DSA$main_4197696$split-1.smt2
+[INFO]   Splitting exits_4198688 into 2 elements
+[INFO]   Generating TV for : $CopyProp$exits_4198688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$exits_4198688$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$exits_4198688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$exits_4198688$split-2.smt2
+[INFO]   Splitting fmtlocaleinit_4209552 into 1 elements
+[INFO]   Generating TV for : $CopyProp$fmtlocaleinit_4209552$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$fmtlocaleinit_4209552$split-1.smt2
+[INFO]   Splitting fmtfdinit_4209364 into 1 elements
+[INFO]   Generating TV for : $CopyProp$fmtfdinit_4209364$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$fmtfdinit_4209364$split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4209456 into 1 elements
+[INFO]   Generating TV for : $CopyProp$__fmtFdFlush_4209456$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtFdFlush_4209456$split-1.smt2
+[INFO]   Splitting __flagfmt_4208112 into 1 elements
+[INFO]   Generating TV for : $CopyProp$__flagfmt_4208112$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__flagfmt_4208112$split-1.smt2
+[INFO]   Splitting __fmtpad_4202756 into 2 elements
+[INFO]   Generating TV for : $CopyProp$__fmtpad_4202756$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtpad_4202756$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtpad_4202756$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtpad_4202756$split-2.smt2
+[INFO]   Splitting __fmtflush_4202032 into 1 elements
+[INFO]   Generating TV for : $CopyProp$__fmtflush_4202032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtflush_4202032$split-1.smt2
+[INFO]   Splitting fullrune_4210160 into 1 elements
+[INFO]   Generating TV for : $CopyProp$fullrune_4210160$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$fullrune_4210160$split-1.smt2
+[INFO]   Splitting chartorune_4209760 into 1 elements
+[INFO]   Generating TV for : $CopyProp$chartorune_4209760$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$chartorune_4209760$split-1.smt2
+[INFO]   Splitting __rfmtpad_4203024 into 2 elements
+[INFO]   Generating TV for : $CopyProp$__rfmtpad_4203024$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__rfmtpad_4203024$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$__rfmtpad_4203024$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__rfmtpad_4203024$split-2.smt2
+[INFO]   Splitting runetochar_4209936 into 1 elements
+[INFO]   Generating TV for : $CopyProp$runetochar_4209936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$runetochar_4209936$split-1.smt2
+[INFO]   Splitting __fmtcpy_4203296 into 3 elements
+[INFO]   Generating TV for : $CopyProp$__fmtcpy_4203296$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtcpy_4203296$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtcpy_4203296$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtcpy_4203296$split-2.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtcpy_4203296$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtcpy_4203296$split-3.smt2
+[INFO]   Splitting __badfmt_4208400 into 1 elements
+[INFO]   Generating TV for : $CopyProp$__badfmt_4208400$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__badfmt_4208400$split-1.smt2
+[INFO]   Splitting getcallerpc_4201920 into 1 elements
+[INFO]   Generating TV for : $CopyProp$getcallerpc_4201920$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$getcallerpc_4201920$split-1.smt2
+[INFO]   Splitting unlock_4199332 into 1 elements
+[INFO]   Generating TV for : $CopyProp$unlock_4199332$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$unlock_4199332$split-1.smt2
+[INFO]   Splitting __fmtunlock_4209744 into 1 elements
+[INFO]   Generating TV for : $CopyProp$__fmtunlock_4209744$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtunlock_4209744$split-1.smt2
+[INFO]   Splitting __fmtinstall_4208464 into 2 elements
+[INFO]   Generating TV for : $CopyProp$__fmtinstall_4208464$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtinstall_4208464$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtinstall_4208464$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtinstall_4208464$split-2.smt2
+[INFO]   Splitting lock_4199120 into 1 elements
+[INFO]   Generating TV for : $CopyProp$lock_4199120$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$lock_4199120$split-1.smt2
+[INFO]   Splitting __fmtlock_4209728 into 1 elements
+[INFO]   Generating TV for : $CopyProp$__fmtlock_4209728$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtlock_4209728$split-1.smt2
+[INFO]   Splitting __fmtdispatch_4208688 into 8 elements
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-2.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-3.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-4.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-5.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-6
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-6.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-7
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-7.smt2
+[INFO]   Generating TV for : $CopyProp$__fmtdispatch_4208688$split-8
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$__fmtdispatch_4208688$split-8.smt2
+[INFO]   Splitting dofmt_4202176 into 5 elements
+[INFO]   Generating TV for : $CopyProp$dofmt_4202176$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$dofmt_4202176$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$dofmt_4202176$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$dofmt_4202176$split-2.smt2
+[INFO]   Generating TV for : $CopyProp$dofmt_4202176$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$dofmt_4202176$split-3.smt2
+[INFO]   Generating TV for : $CopyProp$dofmt_4202176$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$dofmt_4202176$split-4.smt2
+[INFO]   Generating TV for : $CopyProp$dofmt_4202176$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$dofmt_4202176$split-5.smt2
+[INFO]   Splitting vfprint_4201072 into 1 elements
+[INFO]   Generating TV for : $CopyProp$vfprint_4201072$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$vfprint_4201072$split-1.smt2
+[INFO]   Splitting fprint_4200960 into 1 elements
+[INFO]   Generating TV for : $CopyProp$fprint_4200960$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$fprint_4200960$split-1.smt2
+[INFO]   Splitting vseprint_4201184 into 1 elements
+[INFO]   Generating TV for : $CopyProp$vseprint_4201184$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$vseprint_4201184$split-1.smt2
+[INFO]   Splitting sysfatal_4200560 into 1 elements
+[INFO]   Generating TV for : $CopyProp$sysfatal_4200560$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$sysfatal_4200560$split-1.smt2
+[INFO]   Splitting p9write_4200816 into 2 elements
+[INFO]   Generating TV for : $CopyProp$p9write_4200816$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$p9write_4200816$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$p9write_4200816$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$p9write_4200816$split-2.smt2
+[INFO]   Splitting cat_4198032 into 2 elements
+[INFO]   Generating TV for : $CopyProp$cat_4198032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$cat_4198032$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$cat_4198032$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$cat_4198032$split-2.smt2
+[INFO]   Splitting strecpy_4201936 into 1 elements
+[INFO]   Generating TV for : $CopyProp$strecpy_4201936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$strecpy_4201936$split-1.smt2
+[INFO]   Splitting rerrstr_4201312 into 1 elements
+[INFO]   Generating TV for : $CopyProp$rerrstr_4201312$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$rerrstr_4201312$split-1.smt2
+[INFO]   Splitting errstr_4201540 into 1 elements
+[INFO]   Generating TV for : $CopyProp$errstr_4201540$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$errstr_4201540$split-1.smt2
+[INFO]   Splitting werrstr_4201780 into 1 elements
+[INFO]   Generating TV for : $CopyProp$werrstr_4201780$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$werrstr_4201780$split-1.smt2
+[INFO]   Splitting p9open_4198832 into 1 elements
+[INFO]   Generating TV for : $CopyProp$p9open_4198832$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$p9open_4198832$split-1.smt2
+[INFO]   Splitting p9main_4198208 into 2 elements
+[INFO]   Generating TV for : $CopyProp$p9main_4198208$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$p9main_4198208$split-1.smt2
+[INFO]   Generating TV for : $CopyProp$p9main_4198208$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$p9main_4198208$split-2.smt2
+[INFO]   Splitting main_4197696 into 1 elements
+[INFO]   Generating TV for : $CopyProp$main_4197696$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$CopyProp$main_4197696$split-1.smt2
+HashMap(rerrstr_4201312 -> Map(ZF_31:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R0_53:bv64), bvneg(bvshl(extract(32, 0, R1_42:bv64), 0x0:bv32))), 0x0:bv32)), ZF_28:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R0_43:bv64), 0xfffffffc:bv32), 0x0:bv32)), ZF_25:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R0_34:bv64), 0xfffffffc:bv32), 0x0:bv32))), exitcode_4198816 -> Map(), runetochar_4209936 -> HashMap(VF_1:bv1 -> bvnot(booltobv1(eq(sign_extend(64, bvadd(R3_2:bv64, 0xffffffffffffff81:bv64)), bvadd(sign_extend(64, R3_2:bv64), 0xffffffffffffffffffffffffffffff81:bv128)))), ZF_4:bv1 -> booltobv1(eq(bvadd(R3_2:bv64, 0xfffffffffffff801:bv64), 0x0:bv64)), VF_4:bv1 -> bvnot(booltobv1(eq(sign_extend(64, bvadd(R3_2:bv64, 0xfffffffffffff801:bv64)), bvadd(sign_extend(64, R3_2:bv64), 0xfffffffffffffffffffffffffffff801:bv128)))), NF_1:bv1 -> extract(64, 63, bvadd(R3_2:bv64, 0xffffffffffffff81:bv64)), ZF_1:bv1 -> booltobv1(eq(bvadd(R3_2:bv64, 0xffffffffffffff81:bv64), 0x0:bv64)), NF_4:bv1 -> extract(64, 63, bvadd(R3_2:bv64, 0xfffffffffffff801:bv64))), __rfmtpad_4203024 -> HashMap(CF_6:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(var2_4203168_bv64_2:bv64, 0x2:bv64), bvneg(bvshl(var2_4203176_bv64_2:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(var2_4203168_bv64_2:bv64, 0x2:bv64)), zero_extend(64, bvnot(bvshl(var2_4203176_bv64_2:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_16:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R21_4:bv64), bvneg(bvshl(extract(32, 0, R20_23:bv64), 0x0:bv32))), 0x0:bv32)), ZF_4:bv1 -> booltobv1(eq(bvadd(bvadd(R2_5:bv64, 0x2:bv64), bvneg(bvshl(R6_5:bv64, 0x0:bv64))), 0x0:bv64)), NF_1:bv1 -> extract(32, 31, extract(32, 0, R1_in:bv64)), CF_2:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R2_5:bv64, 0x2:bv64), bvneg(bvshl(R6_5:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R2_5:bv64, 0x2:bv64)), zero_extend(64, bvnot(bvshl(R6_5:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_10:bv1 -> booltobv1(eq(bvadd(bvadd(var2_4203168_bv64_2:bv64, 0x2:bv64), bvneg(bvshl(var2_4203176_bv64_2:bv64, 0x0:bv64))), 0x0:bv64)), ZF_7:bv1 -> booltobv1(eq(extract(32, 0, R5_8:bv64), 0x0:bv32)), ZF_13:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R21_4:bv64), bvneg(bvshl(extract(32, 0, R20_20:bv64), 0x0:bv32))), 0x0:bv32)), ZF_1:bv1 -> booltobv1(eq(extract(32, 0, R1_in:bv64), 0x0:bv32))), fmtfdinit_4209364 -> Map(), strcpy -> Map(), fcntl64 -> Map(), remove -> Map(), __fmtunlock_4209744 -> Map(), __fmtlock_4209728 -> Map(), vfprint_4201072 -> Map(NF_1:bv1 -> extract(32, 31, extract(32, 0, R0_5:bv64)), ZF_1:bv1 -> booltobv1(eq(extract(32, 0, R0_5:bv64), 0x0:bv32)), ZF_4:bv1 -> booltobv1(eq(extract(32, 0, R0_8:bv64), 0x0:bv32))), __fmtinstall_4208464 -> HashMap(CF_5:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R4_4:bv64, 0xffffffffffbdf8f8:bv64)), bvadd(zero_extend(64, bvadd(R4_4:bv64, 0x8:bv64)), 0xffffffffffbdf8f0:bv128)))), ZF_4:bv1 -> booltobv1(eq(R1_in:bv64, 0x0:bv64)), CF_1:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R3_2:bv64), 0xffff0002:bv32)), bvadd(zero_extend(32, extract(32, 0, R3_2:bv64)), 0xffff0002:bv64)))), ZF_7:bv1 -> booltobv1(eq(bvadd(R4_4:bv64, 0xffffffffffbdf8f8:bv64), 0x0:bv64)), ZF_13:bv1 -> booltobv1(eq(bvadd(bvadd(R4_4:bv64, 0x8:bv64), bvneg(bvshl(bvadd(R2_14:bv64, 0x10:bv64), 0x0:bv64))), 0x0:bv64)), ZF_1:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R3_2:bv64), 0xffff0002:bv32), 0x0:bv32)), ZF_19:bv1 -> booltobv1(eq(bvadd(R2_26:bv64, bvneg(bvshl(bvadd(R4_4:bv64, 0x8:bv64), 0x0:bv64))), 0x0:bv64)), ZF_16:bv1 -> booltobv1(eq(bvadd(R2_22:bv64, 0xffffffffffbdf4f0:bv64), 0x0:bv64)), ZF_10:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R3_15:bv64), bvneg(bvshl(extract(32, 0, R0_in:bv64), 0x0:bv32))), 0x0:bv32)), CF_9:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R4_4:bv64, 0x8:bv64), bvneg(bvshl(bvadd(R2_14:bv64, 0x10:bv64), 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R4_4:bv64, 0x8:bv64)), zero_extend(64, bvnot(bvshl(bvadd(R2_14:bv64, 0x10:bv64), 0x0:bv64)))), 0x1:bv128))))), werrstr_4201780 -> Map(), __fmtflush_4202032 -> Map(CF_2:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(var3_4202112_bv64_2:bv64, bvneg(bvshl(R20_13:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, var3_4202112_bv64_2:bv64), zero_extend(64, bvnot(bvshl(R20_13:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_1:bv1 -> booltobv1(eq(extract(32, 0, R6_2:bv64), 0x0:bv32))), write -> Map(), __errno_location -> Map(), read -> Map(), p9open_4198832 -> Map(ZF_31:bv1 -> booltobv1(eq(extract(32, 0, R22_32:bv64), 0x0:bv32))), lock_4199120 -> Map(), strecpy_4201936 -> Map(CF_7:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R0_in:bv64, bvneg(bvshl(R1_in:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, R0_in:bv64), zero_extend(64, bvnot(bvshl(R1_in:bv64, 0x0:bv64)))), 0x1:bv128))))), indirect_call_launchpad -> Map(), fmtlocaleinit_4209552 -> Map(ZF_7:bv1 -> booltobv1(eq(R3_in:bv64, 0x0:bv64)), ZF_4:bv1 -> booltobv1(eq(R2_in:bv64, 0x0:bv64)), ZF_1:bv1 -> booltobv1(eq(extract(32, 0, R5_2:bv64), 0x0:bv32))), __fixargv0_4198400 -> Map(), __fmtdispatch_4208688 -> HashMap(CF_20:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R2_43:bv64, 0x8:bv64), bvneg(bvshl(bvadd(R1_46:bv64, 0x10:bv64), 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R2_43:bv64, 0x8:bv64)), zero_extend(64, bvnot(bvshl(bvadd(R1_46:bv64, 0x10:bv64), 0x0:bv64)))), 0x1:bv128)))), CF_16:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R2_43:bv64, 0xffffffffffbdf8f8:bv64)), bvadd(zero_extend(64, bvadd(R2_43:bv64, 0x8:bv64)), 0xffffffffffbdf8f0:bv128)))), ZF_34:bv1 -> booltobv1(eq(extract(32, 0, R0_71:bv64), 0x0:bv32)), ZF_25:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R19_10:bv64), bvneg(bvshl(extract(32, 0, R0_37:bv64), 0x0:bv32))), 0x0:bv32)), NF_13:bv1 -> extract(32, 31, extract(32, 0, R0_71:bv64)), ZF_31:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R19_62:bv64), bvneg(bvshl(extract(32, 0, R0_53:bv64), 0x0:bv32))), 0x0:bv32)), ZF_45:bv1 -> booltobv1(eq(extract(32, 0, R22_3:bv64), 0x0:bv32)), CF_28:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R1_107:bv64), 0xfffffff7:bv32)), bvadd(zero_extend(32, extract(32, 0, R1_107:bv64)), 0xfffffff7:bv64)))), ZF_39:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_102:bv64), 0xfffffff7:bv32), 0x0:bv32)), ZF_28:bv1 -> booltobv1(eq(bvadd(bvadd(R2_43:bv64, 0x8:bv64), bvneg(bvshl(bvadd(R1_46:bv64, 0x10:bv64), 0x0:bv64))), 0x0:bv64)), CF_25:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R1_102:bv64), 0xfffffff7:bv32)), bvadd(zero_extend(32, extract(32, 0, R1_102:bv64)), 0xfffffff7:bv64)))), ZF_10:bv1 -> booltobv1(eq(extract(32, 0, R3_19:bv64), 0x0:bv32)), ZF_7:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R19_10:bv64), 0xffffffd6:bv32), 0x0:bv32)), ZF_13:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R19_33:bv64), 0xffffffd2:bv32), 0x0:bv32)), NF_3:bv1 -> extract(32, 31, extract(32, 0, R3_19:bv64)), ZF_19:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R0_30:bv64), 0xfffffff8:bv32), 0x0:bv32)), ZF_16:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R19_10:bv64), 0xffffffd0:bv32), 0x0:bv32)), ZF_22:bv1 -> booltobv1(eq(bvadd(R2_43:bv64, 0xffffffffffbdf8f8:bv64), 0x0:bv64)), CF_13:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R0_30:bv64), 0xfffffff8:bv32)), bvadd(zero_extend(32, extract(32, 0, R0_30:bv64)), 0xfffffff8:bv64)))), ZF_1:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R19_6:bv64), 0xffffffd2:bv32), 0x0:bv32)), ZF_42:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_107:bv64), 0xfffffff7:bv32), 0x0:bv32))), __fmtFdFlush_4209456 -> Map(ZF_10:bv1 -> booltobv1(eq(bvadd(R1_13:bv64, bvneg(bvshl(R20_8:bv64, 0x0:bv64))), 0x0:bv64)), ZF_7:bv1 -> booltobv1(eq(bvadd(extract(32, 0, var3_4209472_bv64_8:bv64), bvneg(bvshl(extract(32, 0, var2_4209472_bv64_8:bv64), 0x0:bv32))), 0x0:bv32))), p9write_4200816 -> HashMap(NF_10:bv1 -> extract(64, 63, R0_11:bv64), ZF_16:bv1 -> booltobv1(eq(bvadd(R20_8:bv64, bvneg(bvshl(R19_17:bv64, 0x0:bv64))), 0x0:bv64)), VF_14:bv1 -> bvnot(booltobv1(eq(sign_extend(64, bvadd(R20_8:bv64, bvneg(bvshl(R19_17:bv64, 0x0:bv64)))), bvadd(sign_extend(64, R20_8:bv64), bvneg(sign_extend(64, bvshl(R19_17:bv64, 0x0:bv64))))))), NF_14:bv1 -> extract(64, 63, bvadd(R20_8:bv64, bvneg(bvshl(R19_17:bv64, 0x0:bv64)))), ZF_7:bv1 -> booltobv1(eq(R2_in:bv64, 0x0:bv64)), ZF_13:bv1 -> booltobv1(eq(R19_9:bv64, 0x0:bv64)), ZF_10:bv1 -> booltobv1(eq(R0_11:bv64, 0x0:bv64)), NF_7:bv1 -> extract(64, 63, R2_in:bv64)), unlock_4199332 -> Map(), sysfatal_4200560 -> Map(ZF_1:bv1 -> booltobv1(eq(var2_4200756_bv64_2:bv64, 0x0:bv64))), __badfmt_4208400 -> Map(), __fmtpad_4202756 -> HashMap(CF_6:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(var2_4202904_bv64_2:bv64, 0x1:bv64), bvneg(bvshl(var3_4202904_bv64_2:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(var2_4202904_bv64_2:bv64, 0x1:bv64)), zero_extend(64, bvnot(bvshl(var3_4202904_bv64_2:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_16:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R21_4:bv64), bvneg(bvshl(extract(32, 0, R20_23:bv64), 0x0:bv32))), 0x0:bv32)), ZF_4:bv1 -> booltobv1(eq(bvadd(bvadd(R2_5:bv64, 0x1:bv64), bvneg(bvshl(R4_5:bv64, 0x0:bv64))), 0x0:bv64)), NF_1:bv1 -> extract(32, 31, extract(32, 0, R1_in:bv64)), CF_2:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R2_5:bv64, 0x1:bv64), bvneg(bvshl(R4_5:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R2_5:bv64, 0x1:bv64)), zero_extend(64, bvnot(bvshl(R4_5:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_10:bv1 -> booltobv1(eq(bvadd(bvadd(var2_4202904_bv64_2:bv64, 0x1:bv64), bvneg(bvshl(var3_4202904_bv64_2:bv64, 0x0:bv64))), 0x0:bv64)), ZF_7:bv1 -> booltobv1(eq(extract(32, 0, R6_7:bv64), 0x0:bv32)), ZF_13:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R21_4:bv64), bvneg(bvshl(extract(32, 0, R20_20:bv64), 0x0:bv32))), 0x0:bv32)), ZF_1:bv1 -> booltobv1(eq(extract(32, 0, R1_in:bv64), 0x0:bv32))), cat_4198032 -> Map(ZF_12:bv1 -> booltobv1(eq(bvadd(R0_21:bv64, bvneg(bvshl(R19_17:bv64, 0x0:bv64))), 0x0:bv64)), NF_7:bv1 -> extract(64, 63, R19_8:bv64), ZF_7:bv1 -> booltobv1(eq(R19_8:bv64, 0x0:bv64))), fullrune_4210160 -> HashMap(ZF_4:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R2_4:bv64), 0xffffff81:bv32), 0x0:bv32)), VF_4:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R2_4:bv64), 0xffffff81:bv32)), bvadd(sign_extend(32, extract(32, 0, R2_4:bv64)), 0xffffffffffffff81:bv64)))), NF_1:bv1 -> extract(32, 31, extract(32, 0, R1_in:bv64)), ZF_7:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_in:bv64), 0xffffffff:bv32), 0x0:bv32)), ZF_1:bv1 -> booltobv1(eq(extract(32, 0, R1_in:bv64), 0x0:bv32)), NF_4:bv1 -> extract(32, 31, bvadd(extract(32, 0, R2_4:bv64), 0xffffff81:bv32))), exits_4198688 -> Map(ZF_22:bv1 -> booltobv1(eq(bvadd(R19_24:bv64, 0xffffffffffbdfbe8:bv64), 0x0:bv64)), ZF_19:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R2_25:bv64), bvneg(bvshl(extract(32, 0, R21_20:bv64), 0x0:bv32))), 0x0:bv32))), __fmtcpy_4203296 -> HashMap(CF_20:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R23_69:bv64, bvneg(bvshl(bvadd(R27_79:bv64, 0x3:bv64), 0x0:bv64)))), bvadd(bvadd(zero_extend(64, R23_69:bv64), zero_extend(64, bvnot(bvshl(bvadd(R27_79:bv64, 0x3:bv64), 0x0:bv64)))), 0x1:bv128)))), CF_16:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R23_69:bv64, bvneg(bvshl(bvadd(R27_79:bv64, 0x3:bv64), 0x0:bv64)))), bvadd(bvadd(zero_extend(64, R23_69:bv64), zero_extend(64, bvnot(bvshl(bvadd(R27_79:bv64, 0x3:bv64), 0x0:bv64)))), 0x1:bv128)))), ZF_34:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R4_118:bv64), 0xffffff81:bv32), 0x0:bv32)), VF_7:bv1 -> bvnot(booltobv1(eq(sign_extend(64, bvadd(R1_8:bv64, 0xfffffffffffffffe:bv64)), bvadd(sign_extend(64, R1_8:bv64), 0xfffffffffffffffffffffffffffffffe:bv128)))), ZF_25:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R4_86:bv64), 0xffffff81:bv32), 0x0:bv32)), VF_1:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R24_2:bv64), bvneg(bvshl(extract(32, 0, R0_4:bv64), 0x0:bv32)))), bvadd(sign_extend(32, extract(32, 0, R24_2:bv64)), bvneg(sign_extend(32, bvshl(extract(32, 0, R0_4:bv64), 0x0:bv32))))))), ZF_4:bv1 -> booltobv1(eq(extract(32, 0, R24_15:bv64), 0x0:bv32)), CF_23:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R23_69:bv64, bvneg(bvshl(R0_82:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, R23_69:bv64), zero_extend(64, bvnot(bvshl(R0_82:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_29:bv1 -> booltobv1(eq(bvadd(R1_50:bv64, 0xfffffffffffffffe:bv64), 0x0:bv64)), NF_14:bv1 -> extract(32, 31, extract(32, 0, R24_15:bv64)), ZF_37:bv1 -> booltobv1(eq(bvadd(var2_4203720_bv32_2:bv32, 0xffffffff:bv32), 0x0:bv32)), ZF_7:bv1 -> booltobv1(eq(bvadd(R1_8:bv64, 0xfffffffffffffffe:bv64), 0x0:bv64)), CF_26:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R4_118:bv64), 0xffffff81:bv32)), bvadd(zero_extend(32, extract(32, 0, R4_118:bv64)), 0xffffff81:bv64)))), CF_7:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R20_23:bv64, 0x2:bv64), bvneg(bvshl(R27_30:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R20_23:bv64, 0x2:bv64)), zero_extend(64, bvnot(bvshl(R27_30:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_19:bv1 -> booltobv1(eq(bvadd(var2_4203560_bv32_2:bv32, 0xffffffff:bv32), 0x0:bv32)), ZF_16:bv1 -> booltobv1(eq(bvadd(var2_4203448_bv32_2:bv32, 0xffffffff:bv32), 0x0:bv32)), CF_4:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R20_23:bv64, 0x2:bv64), bvneg(bvshl(R27_30:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R20_23:bv64, 0x2:bv64)), zero_extend(64, bvnot(bvshl(R27_30:bv64, 0x0:bv64)))), 0x1:bv128)))), VF_19:bv1 -> bvnot(booltobv1(eq(sign_extend(64, bvadd(R1_50:bv64, 0xfffffffffffffffe:bv64)), bvadd(sign_extend(64, R1_50:bv64), 0xfffffffffffffffffffffffffffffffe:bv128)))), NF_1:bv1 -> extract(32, 31, bvadd(extract(32, 0, R24_2:bv64), bvneg(bvshl(extract(32, 0, R0_4:bv64), 0x0:bv32)))), ZF_10:bv1 -> booltobv1(eq(bvadd(bvadd(R20_23:bv64, 0x2:bv64), bvneg(bvshl(R27_30:bv64, 0x0:bv64))), 0x0:bv64)), NF_7:bv1 -> extract(64, 63, bvadd(R1_8:bv64, 0xfffffffffffffffe:bv64)), NF_19:bv1 -> extract(64, 63, bvadd(R1_50:bv64, 0xfffffffffffffffe:bv64)), ZF_13:bv1 -> booltobv1(eq(bvadd(bvadd(R20_23:bv64, 0x2:bv64), bvneg(bvshl(R27_30:bv64, 0x0:bv64))), 0x0:bv64)), ZF_22:bv1 -> booltobv1(eq(extract(32, 0, R24_15:bv64), 0x0:bv32)), CF_13:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R4_86:bv64), 0xffffff81:bv32)), bvadd(zero_extend(32, extract(32, 0, R4_86:bv64)), 0xffffff81:bv64)))), ZF_1:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R24_2:bv64), bvneg(bvshl(extract(32, 0, R0_4:bv64), 0x0:bv32))), 0x0:bv32)), NF_4:bv1 -> extract(32, 31, extract(32, 0, R24_15:bv64))), chartorune_4209760 -> HashMap(NF_5:bv1 -> extract(32, 31, bvadd(extract(32, 0, R2_2:bv64), 0xffffff21:bv32)), VF_1:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R2_2:bv64), 0xffffff81:bv32)), bvadd(sign_extend(32, extract(32, 0, R2_2:bv64)), 0xffffffffffffff81:bv64)))), VF_8:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R2_2:bv64), 0xffffff41:bv32)), bvadd(sign_extend(32, extract(32, 0, R2_2:bv64)), 0xffffffffffffff41:bv64)))), ZF_24:bv1 -> booltobv1(eq(bvand(extract(32, 0, R2_25:bv64), 0xf800:bv32), 0x0:bv32)), VF_5:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R2_2:bv64), 0xffffff21:bv32)), bvadd(sign_extend(32, extract(32, 0, R2_2:bv64)), 0xffffffffffffff21:bv64)))), NF_1:bv1 -> extract(32, 31, bvadd(extract(32, 0, R2_2:bv64), 0xffffff81:bv32)), CF_2:bv1 -> bvnot(booltobv1(eq(zero_extend(32, bvadd(extract(32, 0, R4_5:bv64), 0xffffffc1:bv32)), bvadd(zero_extend(32, extract(32, 0, R4_5:bv64)), 0xffffffc1:bv64)))), ZF_10:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R2_2:bv64), 0xffffff41:bv32), 0x0:bv32)), ZF_7:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R2_2:bv64), 0xffffff21:bv32), 0x0:bv32)), ZF_13:bv1 -> booltobv1(eq(bvand(extract(32, 0, R2_11:bv64), 0x780:bv32), 0x0:bv32)), ZF_1:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R2_2:bv64), 0xffffff81:bv32), 0x0:bv32)), ZF_4:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R4_5:bv64), 0xffffffc1:bv32), 0x0:bv32)), NF_8:bv1 -> extract(32, 31, bvadd(extract(32, 0, R2_2:bv64), 0xffffff41:bv32))), strerror -> Map(), runelen_4210048 -> Map(ZF_1:bv1 -> booltobv1(eq(bvand(R0_in:bv64, 0xff80:bv64), 0x0:bv64)), ZF_4:bv1 -> booltobv1(eq(bvand(R0_in:bv64, 0xf800:bv64), 0x0:bv64))), fprint_4200960 -> Map(), vseprint_4201184 -> Map(CF_1:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R1_in:bv64, bvneg(bvshl(R0_in:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, R1_in:bv64), zero_extend(64, bvnot(bvshl(R0_in:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_1:bv1 -> booltobv1(eq(bvadd(R1_in:bv64, bvneg(bvshl(R0_in:bv64, 0x0:bv64))), 0x0:bv64))), main_4197696 -> Map(), getpid -> Map(), exit -> Map(), open64 -> Map(), getcallerpc_4201920 -> Map(), p9main_4198208 -> Map(ZF_7:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R0_in:bv64), 0xffffffff:bv32), 0x0:bv32)), NF_7:bv1 -> extract(32, 31, bvadd(extract(32, 0, R0_in:bv64), 0xffffffff:bv32)), VF_7:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R0_in:bv64), 0xffffffff:bv32)), bvadd(sign_extend(32, extract(32, 0, R0_in:bv64)), 0xffffffffffffffff:bv64)))), ZF_12:bv1 -> booltobv1(eq(bvadd(bvadd(R19_20:bv64, 0x8:bv64), bvneg(bvshl(R21_20:bv64, 0x0:bv64))), 0x0:bv64))), errstr_4201540 -> Map(), memccpy -> Map(), dofmt_4202176 -> HashMap(CF_6:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R19_8:bv64, 0x2:bv64), bvneg(bvshl(R25_7:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R19_8:bv64, 0x2:bv64)), zero_extend(64, bvnot(bvshl(R25_7:bv64, 0x0:bv64)))), 0x1:bv128)))), NF_2:bv1 -> extract(32, 31, bvadd(extract(32, 0, R22_7:bv64), 0xffffff81:bv32)), ZF_16:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R21_33:bv64), 0xffffff81:bv32), 0x0:bv32)), VF_2:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R22_7:bv64), 0xffffff81:bv32)), bvadd(sign_extend(32, extract(32, 0, R22_7:bv64)), 0xffffffffffffff81:bv64)))), ZF_20:bv1 -> booltobv1(eq(bvadd(R4_57:bv64, bvneg(bvshl(bvadd(R3_60:bv64, 0x1:bv64), 0x0:bv64))), 0x0:bv64)), VF_8:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R21_33:bv64), 0xffffff81:bv32)), bvadd(sign_extend(32, extract(32, 0, R21_33:bv64)), 0xffffffffffffff81:bv64)))), CF_3:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R19_8:bv64, 0x2:bv64), bvneg(bvshl(R25_7:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R19_8:bv64, 0x2:bv64)), zero_extend(64, bvnot(bvshl(R25_7:bv64, 0x0:bv64)))), 0x1:bv128)))), CF_15:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(bvadd(R19_38:bv64, 0x1:bv64), bvneg(bvshl(R25_31:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, bvadd(R19_38:bv64, 0x1:bv64)), zero_extend(64, bvnot(bvshl(R25_31:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_10:bv1 -> booltobv1(eq(bvadd(bvadd(R19_8:bv64, 0x2:bv64), bvneg(bvshl(R25_7:bv64, 0x0:bv64))), 0x0:bv64)), ZF_7:bv1 -> booltobv1(eq(bvadd(bvadd(R19_8:bv64, 0x2:bv64), bvneg(bvshl(R25_7:bv64, 0x0:bv64))), 0x0:bv64)), ZF_13:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R21_33:bv64), 0xffffffdb:bv32), 0x0:bv32)), ZF_1:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R22_7:bv64), 0xffffffdb:bv32), 0x0:bv32)), ZF_23:bv1 -> booltobv1(eq(bvadd(bvadd(R19_38:bv64, 0x1:bv64), bvneg(bvshl(R25_31:bv64, 0x0:bv64))), 0x0:bv64)), CF_11:bv1 -> bvnot(booltobv1(eq(zero_extend(64, bvadd(R25_31:bv64, bvneg(bvshl(R0_34:bv64, 0x0:bv64)))), bvadd(bvadd(zero_extend(64, R25_31:bv64), zero_extend(64, bvnot(bvshl(R0_34:bv64, 0x0:bv64)))), 0x1:bv128)))), ZF_4:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R22_7:bv64), 0xffffff81:bv32), 0x0:bv32)), NF_8:bv1 -> extract(32, 31, bvadd(extract(32, 0, R21_33:bv64), 0xffffff81:bv32))), __flagfmt_4208112 -> HashMap(ZF_34:bv1 -> booltobv1(eq(bvand(var2_4208200_bv64_2:bv64, 0x200:bv64), 0x0:bv64)), ZF_23:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffff94:bv32), 0x0:bv32)), ZF_11:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffe0:bv32), 0x0:bv32)), ZF_40:bv1 -> booltobv1(eq(bvand(var2_4208336_bv64_2:bv64, 0x400:bv64), 0x0:bv64)), ZF_14:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffdd:bv32), 0x0:bv32)), ZF_37:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffff8b:bv32), 0x0:bv32)), NF_1:bv1 -> extract(32, 31, bvadd(extract(32, 0, R1_2:bv64), 0xffffffd3:bv32)), ZF_28:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffb4:bv32), 0x0:bv32)), VF_6:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R1_2:bv64), 0xffffffd9:bv32)), bvadd(sign_extend(32, extract(32, 0, R1_2:bv64)), 0xffffffffffffffd9:bv64)))), ZF_1:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffd3:bv32), 0x0:bv32)), NF_15:bv1 -> extract(32, 31, bvadd(extract(32, 0, R1_2:bv64), 0xffffff94:bv32)), ZF_6:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffd9:bv32), 0x0:bv32)), NF_6:bv1 -> extract(32, 31, bvadd(extract(32, 0, R1_2:bv64), 0xffffffd9:bv32)), VF_15:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R1_2:bv64), 0xffffff94:bv32)), bvadd(sign_extend(32, extract(32, 0, R1_2:bv64)), 0xffffffffffffff94:bv64)))), ZF_17:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffd5:bv32), 0x0:bv32)), VF_1:bv1 -> bvnot(booltobv1(eq(sign_extend(32, bvadd(extract(32, 0, R1_2:bv64), 0xffffffd3:bv32)), bvadd(sign_extend(32, extract(32, 0, R1_2:bv64)), 0xffffffffffffffd3:bv64)))), ZF_31:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffff98:bv32), 0x0:bv32)), ZF_20:bv1 -> booltobv1(eq(bvadd(extract(32, 0, R1_2:bv64), 0xffffffd4:bv32), 0x0:bv32))), close -> Map())
+[INFO]   Splitting exits_4198688 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$exits_4198688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$exits_4198688$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$exits_4198688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$exits_4198688$split-2.smt2
+[INFO]   Splitting fmtlocaleinit_4209552 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$fmtlocaleinit_4209552$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$fmtlocaleinit_4209552$split-1.smt2
+[INFO]   Splitting fmtfdinit_4209364 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$fmtfdinit_4209364$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$fmtfdinit_4209364$split-1.smt2
+[INFO]   Splitting __fmtFdFlush_4209456 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtFdFlush_4209456$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtFdFlush_4209456$split-1.smt2
+[INFO]   Splitting __flagfmt_4208112 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$__flagfmt_4208112$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__flagfmt_4208112$split-1.smt2
+[INFO]   Splitting __fmtpad_4202756 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtpad_4202756$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtpad_4202756$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtpad_4202756$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtpad_4202756$split-2.smt2
+[INFO]   Splitting __fmtflush_4202032 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtflush_4202032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtflush_4202032$split-1.smt2
+[INFO]   Splitting fullrune_4210160 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$fullrune_4210160$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$fullrune_4210160$split-1.smt2
+[INFO]   Splitting chartorune_4209760 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$chartorune_4209760$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$chartorune_4209760$split-1.smt2
+[INFO]   Splitting __rfmtpad_4203024 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$__rfmtpad_4203024$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__rfmtpad_4203024$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$__rfmtpad_4203024$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__rfmtpad_4203024$split-2.smt2
+[INFO]   Splitting runetochar_4209936 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$runetochar_4209936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$runetochar_4209936$split-1.smt2
+[INFO]   Splitting __fmtcpy_4203296 into 3 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtcpy_4203296$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtcpy_4203296$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtcpy_4203296$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtcpy_4203296$split-2.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtcpy_4203296$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtcpy_4203296$split-3.smt2
+[INFO]   Splitting __badfmt_4208400 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$__badfmt_4208400$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__badfmt_4208400$split-1.smt2
+[INFO]   Splitting getcallerpc_4201920 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$getcallerpc_4201920$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$getcallerpc_4201920$split-1.smt2
+[INFO]   Splitting unlock_4199332 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$unlock_4199332$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$unlock_4199332$split-1.smt2
+[INFO]   Splitting __fmtunlock_4209744 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtunlock_4209744$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtunlock_4209744$split-1.smt2
+[INFO]   Splitting __fmtinstall_4208464 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtinstall_4208464$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtinstall_4208464$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtinstall_4208464$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtinstall_4208464$split-2.smt2
+[INFO]   Splitting lock_4199120 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$lock_4199120$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$lock_4199120$split-1.smt2
+[INFO]   Splitting __fmtlock_4209728 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtlock_4209728$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtlock_4209728$split-1.smt2
+[INFO]   Splitting __fmtdispatch_4208688 into 8 elements
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-2.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-3.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-4.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-5.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-6
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-6.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-7
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-7.smt2
+[INFO]   Generating TV for : $GuardCleanup$__fmtdispatch_4208688$split-8
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$__fmtdispatch_4208688$split-8.smt2
+[INFO]   Splitting dofmt_4202176 into 5 elements
+[INFO]   Generating TV for : $GuardCleanup$dofmt_4202176$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$dofmt_4202176$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$dofmt_4202176$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$dofmt_4202176$split-2.smt2
+[INFO]   Generating TV for : $GuardCleanup$dofmt_4202176$split-3
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$dofmt_4202176$split-3.smt2
+[INFO]   Generating TV for : $GuardCleanup$dofmt_4202176$split-4
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$dofmt_4202176$split-4.smt2
+[INFO]   Generating TV for : $GuardCleanup$dofmt_4202176$split-5
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$dofmt_4202176$split-5.smt2
+[INFO]   Splitting vfprint_4201072 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$vfprint_4201072$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$vfprint_4201072$split-1.smt2
+[INFO]   Splitting fprint_4200960 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$fprint_4200960$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$fprint_4200960$split-1.smt2
+[INFO]   Splitting vseprint_4201184 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$vseprint_4201184$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$vseprint_4201184$split-1.smt2
+[INFO]   Splitting sysfatal_4200560 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$sysfatal_4200560$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$sysfatal_4200560$split-1.smt2
+[INFO]   Splitting p9write_4200816 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$p9write_4200816$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$p9write_4200816$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$p9write_4200816$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$p9write_4200816$split-2.smt2
+[INFO]   Splitting cat_4198032 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$cat_4198032$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$cat_4198032$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$cat_4198032$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$cat_4198032$split-2.smt2
+[INFO]   Splitting strecpy_4201936 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$strecpy_4201936$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$strecpy_4201936$split-1.smt2
+[INFO]   Splitting rerrstr_4201312 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$rerrstr_4201312$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$rerrstr_4201312$split-1.smt2
+[INFO]   Splitting errstr_4201540 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$errstr_4201540$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$errstr_4201540$split-1.smt2
+[INFO]   Splitting werrstr_4201780 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$werrstr_4201780$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$werrstr_4201780$split-1.smt2
+[INFO]   Splitting p9open_4198832 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$p9open_4198832$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$p9open_4198832$split-1.smt2
+[INFO]   Splitting p9main_4198208 into 2 elements
+[INFO]   Generating TV for : $GuardCleanup$p9main_4198208$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$p9main_4198208$split-1.smt2
+[INFO]   Generating TV for : $GuardCleanup$p9main_4198208$split-2
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$p9main_4198208$split-2.smt2
+[INFO]   Splitting main_4197696 into 1 elements
+[INFO]   Generating TV for : $GuardCleanup$main_4197696$split-1
+[INFO]   Write query out/basilbenchbase-catcatgtirb/$GuardCleanup$main_4197696$split-1.smt2
+[DEBUG]   tv-eval-marker: after-guard-total-count=378 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: after-guard-simple-count=370 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: after-guard-complex-unique-count=8 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: after-guard-complex-OpsTooMany-count=4 [reportToLog$default$2@CountGuardStatements.scala:65]
+[DEBUG]   tv-eval-marker: after-guard-complex-VarsTooMany-count=4 [reportToLog$default$2@CountGuardStatements.scala:65]
+List((assume boolor(eq(zero_extend(64, bvadd(R2_43:bv64, 0xffffffffffbdf8f8:bv64)), bvadd(zero_extend(64, bvadd(R2_43:bv64, 0x8:bv64)), 0xffffffffffbdf8f0:bv128)), eq(R2_43:bv64, 0x420708:bv64))None,List(OpsTooMany(List(||, ==, add, ==)))), (assume booland(boolnot(eq(zero_extend(64, bvadd(R2_43:bv64, 0xffffffffffbdf8f8:bv64)), bvadd(zero_extend(64, bvadd(R2_43:bv64, 0x8:bv64)), 0xffffffffffbdf8f0:bv128))), boolnot(eq(R2_43:bv64, 0x420708:bv64)))None,List(OpsTooMany(List(&&, !, ==, add, !, ==)))), (assume boolor(eq(zero_extend(64, bvadd(R4_4:bv64, 0xffffffffffbdf8f8:bv64)), bvadd(zero_extend(64, bvadd(R4_4:bv64, 0x8:bv64)), 0xffffffffffbdf8f0:bv128)), eq(R4_4:bv64, 0x420708:bv64))None,List(OpsTooMany(List(||, ==, add, ==)))), (assume booland(boolnot(eq(zero_extend(64, bvadd(R4_4:bv64, 0xffffffffffbdf8f8:bv64)), bvadd(zero_extend(64, bvadd(R4_4:bv64, 0x8:bv64)), 0xffffffffffbdf8f0:bv128))), boolnot(eq(R4_4:bv64, 0x420708:bv64)))None,List(OpsTooMany(List(&&, !, ==, add, !, ==)))), (assume boolor(boolnot(eq(NF_19:bv1, VF_19:bv1)), eq(ZF_23:bv1, 0x1:bv1))None,List(VarsTooMany(Set(NF_19:bv1, VF_19:bv1, ZF_23:bv1)))), (assume booland(eq(NF_21:bv1, VF_21:bv1), boolnot(eq(ZF_27:bv1, 0x1:bv1)))None,List(VarsTooMany(Set(NF_21:bv1, VF_21:bv1, ZF_27:bv1)))), (assume booland(eq(NF_13:bv1, VF_13:bv1), boolnot(eq(ZF_15:bv1, 0x1:bv1)))None,List(VarsTooMany(Set(NF_13:bv1, VF_13:bv1, ZF_15:bv1)))), (assume boolor(boolnot(eq(NF_13:bv1, VF_13:bv1)), eq(ZF_15:bv1, 0x1:bv1))None,List(VarsTooMany(Set(NF_13:bv1, VF_13:bv1, ZF_15:bv1)))))
+[DEBUG]   tv-eval-marker: after-stmt-count=5795 [validatedSimplifyPipeline@SimplifyPipeline.scala:419]
+[INFO]   [!] Simplify :: Writing simplification validation
+[INFO]   Wrote simplification proof 100 / 3171
+[INFO]   Wrote simplification proof 200 / 3171
+[INFO]   Wrote simplification proof 300 / 3171
+[INFO]   Wrote simplification proof 400 / 3171
+[INFO]   Wrote simplification proof 500 / 3171
+[INFO]   Wrote simplification proof 600 / 3171
+[INFO]   Wrote simplification proof 700 / 3171
+[INFO]   Wrote simplification proof 800 / 3171
+[INFO]   Wrote simplification proof 900 / 3171
+[INFO]   Wrote simplification proof 1000 / 3171
+[INFO]   Wrote simplification proof 1100 / 3171
+[INFO]   Wrote simplification proof 1200 / 3171
+[INFO]   Wrote simplification proof 1300 / 3171
+[INFO]   Wrote simplification proof 1400 / 3171
+[INFO]   Wrote simplification proof 1500 / 3171
+[INFO]   Wrote simplification proof 1600 / 3171
+[INFO]   Wrote simplification proof 1700 / 3171
+[INFO]   Wrote simplification proof 1800 / 3171
+[INFO]   Wrote simplification proof 1900 / 3171
+[INFO]   Wrote simplification proof 2000 / 3171
+[INFO]   Wrote simplification proof 2100 / 3171
+[INFO]   Wrote simplification proof 2200 / 3171
+[INFO]   Wrote simplification proof 2300 / 3171
+[INFO]   Wrote simplification proof 2400 / 3171
+[INFO]   Wrote simplification proof 2500 / 3171
+[INFO]   Wrote simplification proof 2600 / 3171
+[INFO]   Wrote simplification proof 2700 / 3171
+[INFO]   Wrote simplification proof 2800 / 3171
+[INFO]   Wrote simplification proof 2900 / 3171
+[INFO]   Wrote simplification proof 3000 / 3171
+[INFO]   Wrote simplification proof 3100 / 3171
+[INFO]   [!] Stripping Unreachable
+[INFO]   [!] Removed 0 functions (50 remaining)
+[INFO]   [!] Translating to Boogie
+[INFO]   [!] Typecheck Passed
+[INFO]   Writing output

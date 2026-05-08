@@ -1,0 +1,2 @@
+case,procs TO,procs unsat,queries,unsat,sat,unknown,total time (min),mean (s),median (s),stddev (s),5th% (s),95th% (s),
+out/basilbenchbase-stringsstringsgtirb/,0,51,385,385,0,0,1.05858383333,0.164974103896,0.036098,0.470151331506,0.0163556,0.9250706,

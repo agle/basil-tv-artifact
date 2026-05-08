@@ -42,6 +42,7 @@ for i in files:
 
     with open(i + "/output", 'r') as f:
         i = i.removesuffix("/")
+        label = "out/" + (i.removesuffix("/").split("out/")[-1])
         linfo =  {'before-stmt-count': 1, 'before-guard-total-count': 0, 'before-guard-simple-count': 0, 
                   'before-guard-complex-unique-count': 0, 'before-guard-complex-HasFlagRegisters-count': 0, 
                 'after-guard-total-count': 1, 'after-guard-simple-count': 1, 'after-guard-complex-unique-count': 0, 
@@ -60,7 +61,7 @@ for i in files:
         stmtdelta = 100.0 * (linfo['after-stmt-count'] - stmtbefore) / stmtbefore
 
 
-        guardinfo[i] = (stmtbefore, stmtdelta, gbefore, gsimp)
+        guardinfo[label] = (stmtbefore, stmtdelta, gbefore, gsimp)
 
 
 
