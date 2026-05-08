@@ -6,7 +6,7 @@ i=$1
 #oname=$2
 oname="out/$(echo "$i" | sed  -E 's/[\.-\/]//g')"
 mkdir -p $oname
-jar=BASIL/out/assembly.dest/out.jar
+jar=BASIL/basil.jar
 
 
 if [[ $JOBS ]]; then
@@ -19,11 +19,8 @@ eval $(opam env)
 
 time java -jar $jar -i $i --lifter --pc assert --vl log.tv-eval --trim-early --simplify-tv $oname --dump-il $oname 2>&1 | tee $oname/output
 
-odir="$oname/tv_veri_result.csv"
-echo "Running verification...$odir with $jobs parallel solvers"
-echo "file,sizebytes,outcome,time" | tee $odir
-find $oname -type f -name '*.smt2' -print0 | xargs -0  -P $jobs -I% bash scripts/runcvc5.sh % $odir
-
+export PROVER=tv-sanity
+bash scripts/runprovers.sh $oname "tv_veri_result.csv"
 
 echo ""
 

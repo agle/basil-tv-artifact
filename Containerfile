@@ -30,17 +30,17 @@ FROM docker.io/ocaml/opam:debian-ocaml-5.3
 #COPY --from=tools /tools-path.sh /
 
 USER root
-RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y cvc5 z3 pkg-config libgmp-dev python3 gnuplot zlib1g-dev bc openjdk-25-jre-headless libjemalloc-dev libsqlite3-dev libcurl4-gnutls-dev
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y cvc5 z3 pkg-config libgmp-dev python3 zlib1g-dev bc openjdk-25-jre-headless
 USER opam
 RUN opam install dune && eval $(opam env)
 RUN opam install parsexp sexplib0
 
-RUN git clone https://github.com/sneeuwballen/benchpress.git
-#RUN cd benchpress && git checkout b0033cb1f900161f9e3212b47242899f59827895 && opam install .
-RUN cd benchpress && opam install .
+#RUN git clone https://github.com/sneeuwballen/benchpress.git
+##RUN cd benchpress && git checkout b0033cb1f900161f9e3212b47242899f59827895 && opam install .
+#RUN cd benchpress && opam install .
 
 COPY --chown=opam ./BASIL /home/opam/BASIL
-RUN cd /home/opam/BASIL && ./mill assembly
+RUN cd /home/opam/BASIL && ./mill assembly && mv out/assembly.dest/out.jar basil.jar && rm -rf out
 
 COPY --chown=opam ./tv-sanity /home/opam/tv-sanity
 RUN cd /home/opam/tv-sanity && eval $(opam env) && dune build --profile=release && dune install

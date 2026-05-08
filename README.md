@@ -28,7 +28,7 @@ podman image load -i basil-tv-artifact-image.tar.gz
 1. To run the initial test to make sure the demo is working
 
 ```
-export TASK=basilbench/conds/conds.gtirb ; time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U.rw -it  \
+export TASK=basilbench/conds/conds.gtirb ; time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it  \
   ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh $TASK
 ```
 
@@ -82,12 +82,12 @@ This can take a substantial amount of time (multiple hours)
 
 ```
 time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/benchpress.sh
+open our/
 ```
 
 This can take a substantial amount of time (multiple hours)
 
 Both of these emit output to the folder 'out'.
-
 
 ### Exploring Container Contents
 
@@ -323,6 +323,17 @@ Once the experiments are finished the container can be stopped and removed with
 ```
 podman kill basil-tv-artifact
 ```
+
+
+## Assembly sizes
+
+   gtirb-pprinter basilbench/9base-6/cat/cat.gtirb > basilbench/9base-6/cat/cat.gtirb.asm
+   gtirb-pprinter basilbench/9base-6/strings/strings.gtirb > basilbench/9base-6/strings/strings.gtirb.asm
+   gtirb-pprinter basilbench/9base-6/date/date.gtirb > basilbench/9base-6/date/date.gtirb.asm
+   gtirb-pprinter basilbench/gzip/gzip_O0.gtirb > basilbench/gzip/gzip_O0.gtirb.asm
+   gtirb-pprinter basilbench/gzip/gzip.gtirb > basilbench/gzip/gzip.gtirb.asm
+   gtirb-pprinter basilbench/cntlm-noduk/cntlm-noduk.gtirb > basilbench/cntlm-noduk/cntlm-noduk.gtirb.asm
+   gtirb-pprinter basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb > basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb.asm
 
 
 

@@ -18,12 +18,13 @@ size=$(stat -c "%s" "$file")
 if [[ $TIMEOUT ]]; then
   hard_timeout=$TIMEOUT
 else
-  hard_timeout="30m"
+  hard_timeout="1m"
 fi
 
+prover="${SOLVER:-tv-sanity}" 
 
 simp_start=$(date +%s.%N)
-simp_outcome=$(timeout $hard_timeout tv-sanity "$file" | tail -n 1)
+simp_outcome=$(timeout --signal=9 $hard_timeout $prover "$file" | tail -n 1)
 simp_end=$(date +%s.%N)
 simp_runtime=$(echo "$simp_end - $simp_start" | bc)
 
