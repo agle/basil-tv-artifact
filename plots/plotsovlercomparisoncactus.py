@@ -78,16 +78,16 @@ plt.rcParams.update(params)
 
 fig,ax = plt.subplots(figsize=(5,3))
 
-ax.set_xscale('log');
+ax.set_yscale('log');
 markers = ['x', '+', 'o', '1', 'o']
 i = 0
 for (s,df) in data.items():
-    ax.plot(df['cumulative'], df['solved'], label=s,linestyle=None,linewidth=1)
+    ax.plot(df['solved'], df['cumulative'],   label=s,linestyle=None,linewidth=1)
     i += 1
 
 plt.grid(True)
 ax.set(title="Cumulative time for number of cuts solved",
-       ylabel="Cuts solved ", xlabel="Cumulative time (log) (s)")
+       xlabel="Cuts solved ", ylabel="Cumulative time (log) (s)")
 fig.tight_layout()
 ax.legend()
 
