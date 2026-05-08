@@ -12,7 +12,7 @@ jar=BASIL/basil.jar
 mkdir -p out/cntlm-axiom out/cntlm-ackermann
 
 TASK="basilbench/cntlm-noduk/cntlm-noduk.gtirb"
-TASK="basilbench/9base-6/cat/cat.gtirb"
+#TASK="basilbench/9base-6/cat/cat.gtirb"
 
 java -jar $jar -i $TASK --lifter  --pc assert --trim-early --simplify-tv out/cntlm-axiom/ --simplify-tv-effects axiom
 java -jar $jar -i $TASK --lifter  --pc assert --trim-early --simplify-tv out/cntlm-ackermann/ --simplify-tv-effects ackermann
@@ -22,9 +22,9 @@ java -jar $jar -i $TASK --lifter  --pc assert --trim-early --simplify-tv out/cnt
 rm -f out/cntlm-axiom/*Parameters*
 rm -f out/cntlm-ackermann/*Parameters*
 
-JOBS=1 SOLVER=tv-sanity bash scripts/runprovers.sh out/cntlm-ackermann tvsanity
-JOBS=1 SOLVER="tv-sanity --no-spec --disable-bw-patched" bash scripts/runprovers.sh out/cntlm-ackermann baseline
-JOBS=1 SOLVER="cvc5 --force-logic UFBV" bash scripts/runprovers.sh out/cntlm-axiom axiom
+TIMEOUT=10s JOBS=1 SOLVER=tv-sanity bash scripts/runprovers.sh out/cntlm-ackermann tvsanity
+TIMEOUT=10s JOBS=1 SOLVER="tv-sanity --no-spec --disable-bw-patched" bash scripts/runprovers.sh out/cntlm-ackermann baseline
+TIMEOUT=10s JOBS=1 SOLVER="cvc5 --force-logic UFBV" bash scripts/runprovers.sh out/cntlm-axiom axiom
 
 #opam exec -- benchpress run -j$jobs -c  scripts/benchpressconf.sexp --task goodsolvers --csv out/ackermann.csv --progress
 #opam exec -- benchpress run -j$jobs -c  scripts/benchpressconf.sexp --task axiom --csv out/axiom.csv --progress

@@ -69,14 +69,79 @@ command with one of the below:
   basilbench/cntlm-noduk/cntlm-noduk.gtirb
   basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb
 
+E.g.,
+
+```bash
+export TASK=basilbench/9base-6/cat/cat.gtirb
+time podman run -e JOBS="2" -e TIMEOUT="1m" -v ./out:/home/opam/out:Z,U,rw -it  \
+  ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh $TASK
+```
+
+Outputs the following in one around minute on a computer with a 12th Gen Intel(R) Core(TM) i7-12700:
+
+```
++----+--------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
+|    | prog                           |   stmts |   Delta stmt. % |   guards |   simp. guards % | result U,S,TO   | procs U,S,TO   |   time (min) |
+|----+--------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------|
+|  0 | out/basilbenchbase-catcatgtirb |    8104 |        -28.4921 |      380 |          97.3684 | (216, 0, 0)     | (34, 0, 0)     |       76.063 |
++----+--------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
+
+________________________________________________________
+Executed in   56.34 secs    fish           external
+   usr time    0.35 secs    0.04 millis    0.35 secs
+   sys time    1.92 secs    1.02 millis    1.92 secs
+
+
+```
+
+
+They can also be run by calling the run script inside the container:
+
+
+```bash
+host $ podman run -v ./out:/home/opam/out:Z,U -it  \
+  ghcr.io/uq-pac/basil-tv-artifact:latest bash
+(env) opam@5f7e449e29df $ export TASK=basilbench/9base-6/cat/cat.gtirb
+(env) opam@5f7e449e29df $ time bash scripts/run.sh $TASK
+
+```
+
 
 2. To run all the benchmarks
 
-```
+```bash
 time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
 ```
 
 This can take a substantial amount of time (multiple hours)
+
+Internally, what this script does is:
+
+1. Run basil on all the benchmark binaries (`$dirname` will have a name of the
+   format `out/<benchmark name>`)
+  - Dump the final IL output in the file `$dirname-output.il`
+  - Dump all the SMT queries in `$dirname/*.smt2`
+  - Dump intermediate IL files in `$dirname/*.il`
+2. Run the post-processor and SMT solver on each `.smt` file and collect results in
+   `$dirname/tv_veri_results.csv`. This takes a substantial amount of time.
+
+### Configuring the number of jobs/timeout
+
+By default the number of jobs used is set to the number of cores available (the result of `nproc`).
+The timeout defaults to 60 minutes. These can be configured with the `JOBS` and `TIMEOUT` environment variables:
+
+```bash
+time podman run -e JOBS=4 -e TIMEOUT=10s -v ./out:/home/opam/out:Z,U,rw -it ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/runnow.sh
+```
+
+`TIMEOUT` is passed to the command `timeout` which supports the following
+format:
+
+> DURATION is a floating point number with an optional suffix:
+> 's' for seconds (the default), 'm' for minutes, 'h' for hours or 'd' for days.
+> A duration of 0 disables the associated timeout.
+
+Note that the solver already runs as portfolio so do not set `JOBS` higher than `nproc / 3`.
 
 3. Run the solver comparison
 
@@ -85,7 +150,8 @@ time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,
 open our/
 ```
 
-This can take a substantial amount of time (multiple hours)
+This can take a substantial amount of time (multiple hours), consider reducing the timeout to 10 seconds as several cases 
+in the axiom benchmark do time-out.
 
 Both of these emit output to the folder 'out'.
 
@@ -104,94 +170,6 @@ Now the script can be invoked manually on a specific file:
 (env) opam@d5a03f21c22c:~$ bash scripts/run.sh basilbench/conds/conds.gtirb
 ```
 
-## Complete results reproduction
-
-The main experiment is started with the script `scripts/runnow.sh` in the
-container. From a shell on the host system (i.e. not an interactive shell in
-the container), the script can be run via:
-
-
-```bash
-time podman exec basil-tv-artifact bash scripts/runnow.sh | tee -a experiment-output.log
-podman cp basil-tv-artifact:/home/opam/out .
-```
-
-This will run in the container in the foreground, it is a very long-running
-process. By default it uses the maximum number of threads available, but will
-likely take more than **24 hours** to complete, with 8 threads on a modern computer.
-
-Internally, what this script does is:
-
-1. Run basil on all the benchmark binaries (`$dirname` will have a name of the
-   format `out/<benchmark name>`)
-  - Dump the final IL output in the file `$dirname-output.il`
-  - Dump all the SMT queries in `$dirname/*.smt2`
-  - Dump intermediate IL files in `$dirname/*.il`
-2. Run the post-processor and SMT solver on each `.smt` file and collect results in
-   `$dirname/tv_veri_results.csv`. This takes a substantial amount of time.
-
-### Configuring the number of jobs/timeout
-
-By default the number of jobs used is set to the number of cores available (the result of `nproc`).
-The timeout defaults to 60 minutes. These can be configured with the `JOBS` and `TIMEOUT` environment variables:
-
-```
-time podman exec -e JOBS=2 -e TIMEOUT=60m basil-tv-artifact bash scripts/runnow.sh | tee -a experiment-output.log
-```
-
-
-`TIMEOUT` is passed to the command `timeout` which supports the following
-format:
-
-> DURATION is a floating point number with an optional suffix:
-> 's' for seconds (the default), 'm' for minutes, 'h' for hours or 'd' for days.
-> A duration of 0 disables the associated timeout.
-
-Example:
-
-## Short partial peproduction
-
-We can run each benchmark program individually to run a subset of the benchmark
-in a shorter timeframe.
-
-(!) if a process is interrupted with ctrl-c / sigint it may leave smt solver
-processes around, it is a good idea to run `pkill cvc5 & pkill z3 & pkill
-tv-sanity` in the container to clean these up between runs.
-
-3. Run the desired benchmarks, the gtirb files correspond to each row of the table in order:
-
-(run inside the container at home directory)
-
-```
-# cat -O2 (~6 min with 16 jobs)
-time bash scripts/run.sh basilbench/9base-6/cat/cat.gtirb
-
-# strings -O2 (~6 min with 16 jobs)
-time bash scripts/run.sh basilbench/9base-6/strings/strings.gtirb
-
-# date -O2
-time bash scripts/run.sh basilbench/9base-6/date/date.gtirb
-
-# gzip -O0
-time bash scripts/run.sh basilbench/gzip/gzip_O0.gtirb
-
-# gzip -O2
-time bash scripts/run.sh basilbench/gzip/gzip.gtirb
-
-# cntlm -O0
-time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk_O0.gtirb
-
-# cntlm -O2
-time bash scripts/run.sh basilbench/cntlm-noduk/cntlm-noduk.gtirb
-```
-
-4. (optionally) build aggregate table
-
-(run inside the container at home directory)
-
-```
-tblproc $(ls out/basilbenchbase-*/ -d)
-```
 
 # Source Layout
 
@@ -263,7 +241,11 @@ podman build . -t ghcr.io/uq-pac/basil-tv-artifact:latest
 
 The above instructions can then be used to run benchmark tasks
 
-### Benchmarks
+
+# Extras 
+
+
+### Benchmark Programs
 
 Benchmark programs are located in `./basilbench`, these are pre-compiled and
 lifted. The compiler and disassembly toolchain is not included in the main
@@ -279,8 +261,9 @@ separate docker container which includes cross-compilers linux-elf aarch64
 
 ## Starting the container
 
-You can start the container and leave it running, and use opam exec (rather than podman run),
-for example if mounting out/ does not work
+You can start the container and leave it running, and use podman exec (rather than podman run),
+so you can enter and detach without removing the continer,
+for example if mounting `./out` does not work
 
 ```bash
 podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest infinity
