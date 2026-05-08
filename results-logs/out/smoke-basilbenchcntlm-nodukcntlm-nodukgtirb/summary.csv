@@ -1,2 +1,0 @@
-case,procs TO,procs unsat,queries,unsat,sat,unknown,total time (min),mean (s),median (s),stddev (s),5th% (s),95th% (s),
-out/smoke-basilbenchcntlm-nodukcntlm-nodukgtirb,110,0,1799,0,0,1799,5.20383928333,0.173557730406,0.077211,0.515117654913,0.0495529,0.4305703,

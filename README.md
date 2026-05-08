@@ -44,7 +44,6 @@ podman run ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/repro-from-logs.
 |  0 | out/basilbenchcntlm-nodukcntlm-nodukgtirb       |   97609 |        -42.5524 |     2622 |          99.7712 | (928, 0, 0)     | (110, 0, 0)    |     756.456  |
 |  0 | out/basilbenchgzipgzip_gtirb                    |   60031 |        -60.1772 |     1436 |          99.8607 | (696, 0, 0)     | (76, 0, 0)     |     152.577  |
 |  0 | out/basilbenchgzipgzipgtirb                     |   39929 |        -33.6823 |     1656 |          99.0942 | (612, 0, 0)     | (48, 0, 0)     |     443.768  |
-|  0 | out/smoke-basilbenchcntlm-nodukcntlm-nodukgtirb |   97609 |        -42.5524 |     2622 |          99.7712 | (0, 0, 1649)    | (0, 0, 110)    |     290.393  |
 +----+-------------------------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
 ```
 

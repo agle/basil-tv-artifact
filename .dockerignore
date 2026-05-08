@@ -1,0 +1,13 @@
+basilbench/bzip2/
+basilbench/lua/
+basilbench/oggenc/
+basilbench/ph7/
+basilbench/sqlite3/
+basilbench/9base6/awk
+basilbench/9base6/ascii
+basilbench/9base6/bc
+basilbench/9base6/getflags
+basilbench/9base6/yacc
+basilbench/9base6/uniq
+basilbench/9base6/unicode
+
