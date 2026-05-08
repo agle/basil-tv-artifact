@@ -4,7 +4,7 @@ eval $(opam env)
 if [[ $JOBS ]]; then
   jobs=$JOBS
 else
-  jobs=$(nproc)
+  jobs=2
 fi
 
 jar=BASIL/basil.jar
@@ -22,9 +22,9 @@ java -jar $jar -i $TASK --lifter  --pc assert --trim-early --simplify-tv out/cnt
 rm -f out/cntlm-axiom/*Parameters*
 rm -f out/cntlm-ackermann/*Parameters*
 
-TIMEOUT=10s JOBS=1 SOLVER=tv-sanity bash scripts/runprovers.sh out/cntlm-ackermann tvsanity
-TIMEOUT=10s JOBS=1 SOLVER="tv-sanity --no-spec --disable-bw-patched" bash scripts/runprovers.sh out/cntlm-ackermann baseline
-TIMEOUT=10s JOBS=1 SOLVER="cvc5 --force-logic UFBV" bash scripts/runprovers.sh out/cntlm-axiom axiom
+SOLVER=tv-sanity bash scripts/runprovers.sh out/cntlm-ackermann tvsanity
+SOLVER="tv-sanity --no-spec --disable-bw-patched" bash scripts/runprovers.sh out/cntlm-ackermann baseline
+SOLVER="cvc5 --force-logic UFBV" bash scripts/runprovers.sh out/cntlm-axiom axiom
 
 #opam exec -- benchpress run -j$jobs -c  scripts/benchpressconf.sexp --task goodsolvers --csv out/ackermann.csv --progress
 #opam exec -- benchpress run -j$jobs -c  scripts/benchpressconf.sexp --task axiom --csv out/axiom.csv --progress
