@@ -28,6 +28,6 @@ find $oname -type f -name '*Perturb*.smt2' ! -name '*nop-*'  -print0  | xargs -0
 tblproc "$oname"
 
 export PROVER=tv-sanity
-bash scripts/runprovers.sh $odir "tv_veri_result.csv"
+bash scripts/runprovers.sh $odir "tv_veri_result"
 
 bash scripts/pc-tracking.sh

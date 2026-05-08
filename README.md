@@ -274,6 +274,16 @@ The above instructions can then be used to run benchmark tasks
 # Extras 
 
 
+### TV with perturbation transform
+
+The test that runs tv on a transform which randomly modifies the program is 
+enabled by running the script `scripts/runbroken.sh`
+
+### CFG assertion PC Simplification counts
+
+The script `scripts/pc-tracking.sh` greps for  assertions which have been simplified to true
+by the decompiler and prints counts.
+
 ### Benchmark Programs
 
 Benchmark programs are located in `./basilbench`, these are pre-compiled and
