@@ -176,6 +176,8 @@ format:
 Note that the solver already runs as portfolio so do not set `JOBS` higher than `nproc / 3`.
 Be aware that a large number of jobs and longer timeouts can easily lead to memory exhaustion.
 
+> On an M4 Mac with `JOBS=4 TIMEOUT=5s` this task took around 25 minutes.
+
 ### 4. Run the solver comparison
 
 ```

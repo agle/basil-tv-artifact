@@ -11,7 +11,7 @@ stats.csv: BASIL/out/assembly.dest/out.jar
 BASIL/out/assembly.dest/out.jar:
 	cd BASIL && ./mill assembly
 
-basil-tv-artifact-image.tar.gz: Containerfile
+basil-tv-artifact-image.tar.gz: Containerfile $(shell find scripts) $(shell find plots)
 	bash build-image.sh
 
 artifact.zip: basil-tv-artifact-image.tar.gz 
