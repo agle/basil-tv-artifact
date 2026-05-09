@@ -39,14 +39,14 @@ def proc(df):
     data: list[dict] = df.to_dict(orient='records')
 
     # this line moves all timeouts to the right of each transform block.
-    # data.sort(key=lambda row: (transform_order.index(row['transform']), row['result'] == 'timeout'))
+    data.sort(key=lambda row: (transform_order.index(row['transform']), row['result'] == 'timeout'))
 
     # data = [row & {'time'}]
 
     df = pd.DataFrame.from_records(data)
 
     # df = df.sort_values(by='time')
-    # df.loc[(df['result'] == 'timeout'), 'time'] = 0
+    df.loc[(df['result'] == 'timeout'), 'time'] = 0
     df['cumulative'] = df['time'].cumsum()
     #    df = df.drop(columns=['result', 'time'])
     df['solved'] = range(len(df))
