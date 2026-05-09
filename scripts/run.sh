@@ -29,4 +29,3 @@ python3 plots/summary.py $oname
 
 echo ""
 
-bash scripts/pc-tracking.sh

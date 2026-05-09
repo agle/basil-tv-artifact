@@ -80,13 +80,10 @@ for i in files:
             #if result != 'unsat':
             #    continue
             time = float(secs[3])
-            if False:
-                j = j+ 1
-                continue
             ex = name.split("$")[0]
             tf = name.split("$")[1]
-            if tf == "AssumeCallPreserved":
-                continue
+            #if tf == "AssumeCallPreserved":
+            #    continue
             proc = name.split("$")[2]
             spl = name.split("$")[3]
             data.append(([name,ex, proc, spl, tf, result, time ]))
@@ -204,7 +201,7 @@ def agg_proc(series):
 
 def summary_table():
     df = data
-    summary = pd.DataFrame({"prog": [], "stmts": [] , "Delta stmt. %": [] , "guards" : [], "simp. guards %": [], "result U,S,TO":[],"procs U,S,TO": [], "time (min)": []})
+    summary = pd.DataFrame({"prog": [], "stmts": [] , "Delta stmt. %": [] , "guards" : [], "simp. guards %": [], "result U,S,TO":[],"procs U,S,TO": [], "time (min)": [], 'time U (min)': []})
     for label,df in  df.groupby(['program']):
         label = label[0].removesuffix("/")
         res=df.agg({'result': agg_result, 'time': 'sum' })
@@ -212,11 +209,14 @@ def summary_table():
         by_proc = df.groupby(['proc']).agg({'result': agg_result})
         proc_res = by_proc.agg({'result': agg_proc})['result']
 
+        utime=df[df['result'] == 'unsat'].agg({'time': 'sum' })['time'] / 60.0
+
+
         (stmtbefore, stmtdelta, gbefore, gsimp) = guardinfo[label]
 
         row = pd.DataFrame({"prog": [label], "stmts": [stmtbefore] , "Delta stmt. %": [stmtdelta] , 
                             "guards" : [gbefore], "simp. guards %": [gsimp], 
-                            "result U,S,TO":[res['result']], "procs U,S,TO": [proc_res], "time (min)": [res['time']]} )
+                            "result U,S,TO":[res['result']], "procs U,S,TO": [proc_res], "time (min)": [res['time']], 'time U (min)': [utime] } )
         summary=pd.concat([summary, row])
     print(tabulate.tabulate(summary, headers='keys', tablefmt='psql'))
 
