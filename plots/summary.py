@@ -208,6 +208,7 @@ def summary_table():
     for label,df in  df.groupby(['program']):
         label = label[0].removesuffix("/")
         res=df.agg({'result': agg_result, 'time': 'sum' })
+        res.time /= 60
         by_proc = df.groupby(['proc']).agg({'result': agg_result})
         proc_res = by_proc.agg({'result': agg_proc})['result']
 
