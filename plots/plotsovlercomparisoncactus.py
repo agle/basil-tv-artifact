@@ -32,11 +32,11 @@ def proc(df):
         df.columns[1]: "time",
     }, inplace=True)
 
-    df = df[df['result'] == 'unsat']
-    df = df.sort_values(by='time')
+#    df = df.sort_values(by='time')
+    df['solved'] = range(len(df))
     df['cumulative'] = df['time'].cumsum()
     #    df = df.drop(columns=['result', 'time'])
-    df['solved'] = range(len(df))
+#    df = df[df['result'] == 'unsat']
 
     #    df = df[df['cumulative'] <= 2500]
 
@@ -78,7 +78,16 @@ plt.rcParams.update(params)
 
 fig,ax = plt.subplots(figsize=(5,3))
 
-ax.set_yscale('log');
+xticks=[0,      232,      464,      696,      928]
+xticks=[0,    116, 232, 348,      464, 580,  696,  812, 928]
+xlabels= ["0", "ACP", "", "CopyProp", "", "DSA", "", "GuardCleanup", ""]
+ax.set_xticks(xticks, labels=xlabels)
+
+ax.set_ylim(top=1000)
+ax.axvspan(0, 232, color='grey', alpha=0.3)
+ax.axvspan(465, 696, color='grey', alpha=0.3)
+
+#ax.set_yscale('log');
 markers = ['x', '+', 'o', '1', 'o']
 i = 0
 for (s,df) in data.items():
@@ -87,7 +96,7 @@ for (s,df) in data.items():
 
 plt.grid(True)
 ax.set(title="Cumulative time for number of cuts solved",
-       xlabel="Cuts solved ", ylabel="Cumulative time (log) (s)")
+       xlabel="Progress (no. cuts solved) ", ylabel="Cumulative time (s)")
 fig.tight_layout()
 ax.legend()
 

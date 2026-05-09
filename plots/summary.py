@@ -201,7 +201,7 @@ def agg_proc(series):
 
 def summary_table():
     df = data
-    summary = pd.DataFrame({"prog": [], "stmts": [] , "Delta stmt. %": [] , "guards" : [], "simp. guards %": [], "result U,S,TO":[],"procs U,S,TO": [], "time (min)": [], 'time U (min)': []})
+    summary = pd.DataFrame({"prog": [], "stmts": [] , "Delta stmt. %": [] , "guards" : [], "simp. guards %": [], "result U,S,TO":[],"procs U,S,TO": [], "time (min)": [], 'time U (min)': [], 'time U max': []})
     for label,df in  df.groupby(['program']):
         label = label[0].removesuffix("/")
         res=df.agg({'result': agg_result, 'time': 'sum' })
@@ -210,13 +210,15 @@ def summary_table():
         proc_res = by_proc.agg({'result': agg_proc})['result']
 
         utime=df[df['result'] == 'unsat'].agg({'time': 'sum' })['time'] / 60.0
+        umax=df[df['result'] == 'unsat'].agg({'time': 'max' })['time'] / 60.0
 
 
         (stmtbefore, stmtdelta, gbefore, gsimp) = guardinfo[label]
 
         row = pd.DataFrame({"prog": [label], "stmts": [stmtbefore] , "Delta stmt. %": [stmtdelta] , 
                             "guards" : [gbefore], "simp. guards %": [gsimp], 
-                            "result U,S,TO":[res['result']], "procs U,S,TO": [proc_res], "time (min)": [res['time']], 'time U (min)': [utime] } )
+                            "result U,S,TO":[res['result']], "procs U,S,TO": [proc_res], 
+                            "time (min)": [res['time']], 'time U (min)': [utime] , 'time U max': [umax]} )
         summary=pd.concat([summary, row])
     print(tabulate.tabulate(summary, headers='keys', tablefmt='psql'))
 

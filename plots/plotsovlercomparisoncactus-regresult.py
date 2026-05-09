@@ -26,7 +26,7 @@ def proc(df):
 
     df = df[df['outcome'] == 'unsat']
     print(df)
-    df = df.sort_values(by='time')
+#    df = df.sort_values(by='time')
     df['cumulative'] = df['time'].cumsum()
     #    df = df.drop(columns=['result', 'time'])
     df['solved'] = range(len(df))
