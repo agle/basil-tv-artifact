@@ -109,7 +109,7 @@ params = {'text.usetex' : True,
           }
 plt.rcParams.update(params)
 
-fig,ax = plt.subplots(figsize=(5,3))
+fig,ax = plt.subplots(figsize=(5,2.5))
 
 # ax.set_yscale('log');
 markers = ['x', '+', 'o', '1', 'o']
@@ -129,7 +129,7 @@ assert items > 0
 plt.grid(True)
 plt.xticks(np.arange(0, items+1, step=items_per_transform), labels=[])
 plt.xticks(np.arange(items_per_transform//2, items, step=items_per_transform), minor=True, labels=transform_labels, size='x-small')
-upper_time = 480
+upper_time = 500
 plt.yticks(np.arange(0, upper_time, step=60), minor=True)
 plt.yticks(np.arange(0, upper_time, step=120))
 plt.ylim(0, upper_time)
