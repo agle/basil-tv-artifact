@@ -27,8 +27,8 @@ data = {}
 aggdata = {}
 aggrules = {}
 
-transform_order = ['AssumeCallPreserved', 'CopyProp', 'DSA', 'GuardCleanup']
-transform_labels = ['CallPreseved', 'CopyProp', 'DSA', 'GuardCleanup']
+transform_order = ['DSA', 'CopyProp', 'GuardCleanup']
+transform_labels = ['DSA', 'CopyProp', 'GuardCleanup']
 
 def proc(df):
     df.rename(columns={
@@ -37,6 +37,8 @@ def proc(df):
     }, inplace=True)
 
     data: list[dict] = df.to_dict(orient='records')
+
+    data = [row for row in data if row['transform'] in transform_order]
 
     # this line moves all timeouts to the right of each transform block.
     data.sort(key=lambda row: (transform_order.index(row['transform']), row['result'] == 'timeout'))
@@ -107,8 +109,6 @@ params = {'text.usetex' : True,
           }
 plt.rcParams.update(params)
 
-print(data)
-
 fig,ax = plt.subplots(figsize=(5,3))
 
 # ax.set_yscale('log');
@@ -120,9 +120,11 @@ for (s,df) in data.items():
     ax.plot(df['solved'], df['cumulative'],   label=s,linestyle=None,linewidth=1)
     i += 1
 
-    items_per_transform = len(df[(df['transform'] == 'DSA')])
+    items_per_transform = len(df[(df['transform'] == 'GuardCleanup')])
     items = len(df)
+    print(frozenset(df['transform']))
 assert items_per_transform > 0
+assert items > 0
 
 plt.grid(True)
 plt.xticks(np.arange(0, items+1, step=items_per_transform), labels=[])
