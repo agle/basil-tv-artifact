@@ -60,17 +60,18 @@ Similar log files are produced in the `./out/` host directory by the following t
 ### 1. To run the initial test to make sure the demo is working
 
 ```
+mkdir -p out
 export TASK=basilbench/conds/conds.gtirb ; time podman run -e JOBS="$JOBS" -e TIMEOUT="$TIMEOUT" -v ./out:/home/opam/out:Z,U,rw -it  \
   ghcr.io/uq-pac/basil-tv-artifact:latest bash scripts/run.sh $TASK
 ```
 
-The jobs evironment variable corresponds to the number of concurrent TV queries
+The jobs environment variable corresponds to the number of concurrent TV queries
 to solve. It is generally recommended to limit jobs to 1 or 2, as each job
 already runs a portfolio of 3 solvers.
 
 Timeout defaults to "1m" meaning 1m, this could be reduced to 10s to reduce total time.
 
-- Check that the results have appeard in the directory out/
+- Check that the results have appeared in the directory out/
 - It should output the following table:
 
       +----+-------------------------------+---------+-----------------+----------+------------------+-----------------+----------------+--------------+
@@ -82,8 +83,7 @@ Timeout defaults to "1m" meaning 1m, this could be reduced to 10s to reduce tota
 The out folder on the host should contain the following files:
 
 - `out/basilbenchcondscondsgtirb/summary.csv` --- row summary table corresponding to this benchmark
-- `out/basilbenchcondscondsgtirb/tv_veri_result.csv` --- result of every
-smt query
+- `out/basilbenchcondscondsgtirb/tv_veri_result.csv` --- result of every SMT query
 - `out/basilbenchcondscondsgtirb/*.smt2` --- all the verification tasks
 emitted by the translation validator
 
@@ -185,8 +185,8 @@ time podman run -e JOBS=1 -e TIMEOUT="1m" -v ./out:/home/opam/out:Z,U,rw -it ghc
 open comparison_plot_cactus.pdf
 ```
 
-This can take a substantial amount of time (multiple hours), consider reducing the timeout to 10 seconds as several cases 
-in the axiom benchmark do time-out.
+This can take a substantial amount of time (multiple hours), consider reducing the timeout to 10 seconds as several cases
+in the axiom benchmark do time-out. <-- is the expected runtime with reduced timeout?
 
 Both of these emit output to the folder 'out'.
 
@@ -277,7 +277,7 @@ podman build . -t ghcr.io/uq-pac/basil-tv-artifact:latest
 The above instructions can then be used to run benchmark tasks
 
 
-# Extras 
+# Extras
 
 
 ### TV with perturbation transform
@@ -307,8 +307,8 @@ separate docker container which includes cross-compilers linux-elf aarch64
 ## Starting the container
 
 You can start the container and leave it running, and use podman exec (rather than podman run),
-so you can enter and detach without removing the continer,
-for example if mounting `./out` does not work
+so you can enter and detach without removing the container,
+for example if mounting `./out` does not work <-- what's this paragraph and does it connect to the code blocks below?
 
 ```bash
 podman run -d --rm --name basil-tv-artifact ghcr.io/uq-pac/basil-tv-artifact:latest infinity
